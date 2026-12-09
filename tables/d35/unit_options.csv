@@ -1,0 +1,2291 @@
+model,country,base_ft,stratum,bau,am_lab,am,am_sys,species_change
+PICUS,AT,AUT_MIX05,zone 3,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_MIX05,zone 3,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_MIX05,zone 3,BAU_Mgt_1,AM3,AM3,Strip shelterwood,TRUE
+PICUS,AT,AUT_MIX05,zone 3,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb-FagSy,zone 3,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb-FagSy,zone 3,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb-FagSy,zone 3,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb2,zone 3,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 3,BAU_Mgt_2,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 3,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 3,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 3,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb2,zone 3,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_CONBLS02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,TRUE
+PICUS,AT,AUT_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_MIX05,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_MIX05,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 2,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 2,BAU_Mgt_2,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 2,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 2,BAU_Mgt_2,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 2,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 2,BAU_Mgt_2,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb-LarDe,zone 2,BAU_Mgt_1,AM1,AM1,Clear-cut,TRUE
+PICUS,AT,AUT_CONBLS02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_MIX05,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_MIX05,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb1,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb2,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb4,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_PicAb-LarDe,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,AT,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,TRUE
+PICUS,AT,AUT_MIX05,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,TRUE
+PICUS,AT,AUT_CONBLS02,zone 1,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_MIX05,zone 1,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_MIX05,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_PicAb1,zone 1,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_PicAb1,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb1,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb2,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb2,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_PicAb4,zone 1,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,AT,AUT_PicAb4,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb4,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,AT,AUT_PicAb-LarDe,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,BE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_MIX02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 2,BAU_Mgt1,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 3,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 3,BAU_Mgt1,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 3,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_BLS12,zone 3,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_BLSCON02,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_BLSCON02,zone 2,BAU_Mgt1,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_BLSCON02,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_BLSCON02,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt1,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt2,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt1,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt2,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt1,AM4 (PinSy),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_CON05,zone 2,BAU_Mgt2,AM4 (PinSy),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_CON06,zone 2,BAU_Mgt1,AM1 (SCSW),AM1,Strip shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_CON06,zone 2,BAU_Mgt1,AM2 (SCSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,BG,BGR_CON06,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_CON08,zone 3,BAU_Mgt1,AM1 (SCSW),AM1,Strip shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_CON08,zone 3,BAU_Mgt1,AM2 (SCSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,BG,BGR_CON08,zone 3,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_CONBLS04,zone 2,BAU_Mgt1,AM1 (SCSW),AM1,Strip shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_CONBLS04,zone 2,BAU_Mgt1,AM2 (SCSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,BG,BGR_CONBLS04,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_PicAb5,zone 2,BAU_Mgt1,AM1 (SC),AM1,Strip cut,FALSE
+3D-CMCC-FEM,BG,BGR_PicAb5,zone 2,BAU_Mgt1,AM2 (SCSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,BG,BGR_PicAb5,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_PicAb5,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt1,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt2,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt1,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt2,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt1,AM4 (PinSy),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_PinNi,zone 1,BAU_Mgt2,AM4 (PinSy),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt1,AM2 (SC),AM2,Strip cut,TRUE
+3D-CMCC-FEM,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,BG,BGR_PinSy-PicAb,zone 2,BAU_Mgt1,AM1 (SCSW),AM1,Strip shelterwood,FALSE
+3D-CMCC-FEM,BG,BGR_PinSy-PicAb,zone 2,BAU_Mgt1,AM2 (SCSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,BG,BGR_PinSy-PicAb,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_BLS12,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_BLS12,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_BLS12,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_BLS12,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_BLSCON02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_BLSCON02,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_BLSCON02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_BLSCON02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_CONBLS04,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_PinNi-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_PinSy-PinNi,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,BG,BGR_BLS12,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_BLSCON02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,BG,BGR_CON06,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,BG,BGR_BLS12,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_BLSCON02,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_CONBLS04,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_PinNi-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_PinSy-PinNi,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,BG,BGR_CON06,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,BG,BGR_BLS12,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_BLSCON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_CONBLS04,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_PinNi-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_PinSy-PinNi,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_CON06,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,BG,BGR_BLS12,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_BLSCON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CON05,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CONBLS01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CONBLS04,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_MIX01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_PinNi,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_PinNi-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_PinSy-PinNi,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,BG,BGR_CON06,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,BDEN_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_BLS05,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_MIX03,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_MIX05,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CON01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,CZE_PinSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,CZ,BDEN_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,CZ,CZE_FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_3,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,CZ,BDEN_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,BDEN_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_BLS05,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CON01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_MIX03,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_MIX05,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_PinSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,CZ,CZE_FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_3,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,CZ,BDEN_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,BDEN_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_BLS05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_MIX03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_MIX05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_PinSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,CZ,CZE_FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_3,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,CZ,BDEN_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,BDEN_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_BLS05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CON02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CONBLS01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_CONBLS02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_MIX01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_MIX02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_MIX03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_MIX05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb-LarDe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb-PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb1,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb2,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb3,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb4,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb5,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PicAb6,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_PinSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,CZ,CZE_FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb-FagSy,zone 2,BAU_Mgt_3,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb1,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,CZ,CZE_PicAb6,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_CON01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_CON02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_3,AM1,AM1,Clear-cut,FALSE
+PICUS,DE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy-LarDe,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,DE,BDEN_CONBLS01,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,DE,BDEN_MIX02,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,DE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_CON01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_CON02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy-LarDe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_3,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DE,BDEN_CONBLS01,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_MIX02,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,DE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_CON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_CON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy-LarDe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_3,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DE,BDEN_CONBLS01,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_MIX02,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,DE,BDEN_BLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_CON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_CON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_CONBLS02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy-FraEx,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy-LarDe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-BetPe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-DouFi,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-FagSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb1,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb2,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb3,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb4,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PicAb5,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_3,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DE,BDEN_CONBLS01,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_MIX02,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PicAb1,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PicAb5,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DE,BDEN_PinSy,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,DK,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DK,BDEN_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,DK,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DK,BDEN_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,DK,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DK,BDEN_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,DK,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,DK,BDEN_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,ES,ESP_BLS01,zone 1,BAU_Mgt1,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,ES,ESP_BLS01,zone 1,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,ES,ESP_BLS01,zone 1,BAU_Mgt1,AM4 (04),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_BLS01,zone 1,BAU_Mgt2,AM4 (04),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_BLS02,zone 1,BAU_Mgt1,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,ES,ESP_BLS02,zone 1,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,ES,ESP_BLSCON03,zone 1,BAU_Mgt2,AM1 (CC),AM1,Clear-cut,TRUE
+3D-CMCC-FEM,ES,ESP_BLSCON03,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_BLSCON03,zone 1,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_BLSCON08,zone 2,BAU_Mgt2,AM1 (CC),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,ES,ESP_BLSCON08,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_BLSCON08,zone 2,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_PinMed-QueRo,zone 1,BAU_Mgt1,AM1 (CC),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,ES,ESP_PinMed-QueRo,zone 1,BAU_Mgt1,AM2 (CC),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,ES,ESP_PinMed-QueRo,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_PinMed-QueRo,zone 1,BAU_Mgt1,AM4 (02),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_QueMed-JunSp,zone 1,BAU_Mgt1,AM1 (CC),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,ES,ESP_QueMed-JunSp,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_QueMed-PinMed,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_QueMed-PinNi,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_QueMed-PinNi,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,ES,ESP_QueMed-QueSu,zone 1,BAU_Mgt1,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt1,AM1 (Cop),AM1,Coppice conversion to high forest,FALSE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt1,AM2 (02),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt1,AM3 (Cop),AM3,Coppice conversion to high forest,TRUE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt1,AM3 (SS),AM3,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt1,AM4 (02),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt1,AM4 (05),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,ES,ESP_QuePe,zone 2,BAU_Mgt3,AM4 (05),AM4,Shelterwood,TRUE
+PREBAS,FI,FIN_BLS01,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS01,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS01,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS01,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS01,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS01,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS01,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS01,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS02,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS02,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS02,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS02,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS03,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS03,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLS03,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLS03,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON01,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON01,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON01,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON01,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON02,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON02,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON02,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON02,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON02,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON02,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON02,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON02,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON03,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON03,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON03,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON03,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON03,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON03,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON03,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON03,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON04,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON04,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON04,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON04,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON05,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON05,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON05,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON05,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON05,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON05,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BLSCON05,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BLSCON05,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-BetPu,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-BetPu,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-BetPu,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-BetPu,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-BetPu,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-BetPu,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-BetPu,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-BetPu,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-PicAb,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-PicAb,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-PicAb,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-PicAb,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-PinSy,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-PinSy,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPe-PinSy,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPe-PinSy,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PicAb,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PicAb,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PicAb,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PicAb,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PicAb,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PicAb,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PicAb,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PicAb,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PinSy,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PinSy,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PinSy,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PinSy,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PinSy,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PinSy,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_BetPu-PinSy,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_BetPu-PinSy,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON01,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON01,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON01,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON01,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON01,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON01,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON01,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON01,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON02,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON02,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON02,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON02,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON02,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON02,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON02,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON02,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON03,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON03,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON03,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON03,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON03,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON03,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON03,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON03,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON04,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON04,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON04,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON04,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON04,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON04,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON04,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON04,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON05,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON05,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON05,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON05,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CON05,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CON05,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CON05,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CON05,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS01,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS01,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS01,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS01,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS01,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS01,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS01,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS01,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS02,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS02,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS02,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS02,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS02,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS02,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS02,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS02,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS03,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS03,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS03,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS03,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS03,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS03,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS03,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS03,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS04,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS04,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS04,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS04,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS04,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS04,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS04,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS04,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS05,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS05,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS05,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS05,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS05,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS05,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_CONBLS05,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_CONBLS05,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX01,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX01,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX01,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX01,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX01,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX01,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX01,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX01,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX02,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX02,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX02,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX02,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX02,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX02,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX02,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX02,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX03,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX03,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX03,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX03,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX03,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX03,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX03,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX03,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX04,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX04,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX04,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX04,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX04,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX04,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX04,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX04,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX05,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX05,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_MIX05,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_MIX05,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-BetPe,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-BetPe,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-BetPe,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-BetPe,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-BetPu,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-BetPu,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-BetPu,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-BetPu,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-BetPu,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-BetPu,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-BetPu,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-BetPu,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-PinSy,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-PinSy,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-PinSy,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-PinSy,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-PinSy,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-PinSy,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb-PinSy,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb-PinSy,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb1,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb1,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb1,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb1,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb1,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb1,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb1,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb1,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb3,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb3,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb3,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb3,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb3,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb3,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb3,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb3,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb4,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb4,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb4,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb4,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb4,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb4,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb4,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb4,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb5,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb5,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb5,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb5,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb5,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb5,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb5,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb5,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb6,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb6,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb6,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb6,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb6,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb6,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PicAb6,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PicAb6,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-BetPe,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-BetPe,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-BetPe,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-BetPe,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-BetPu,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-BetPu,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-BetPu,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-BetPu,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-BetPu,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-BetPu,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-BetPu,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-BetPu,south,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-PicAb,north,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-PicAb,north,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-PicAb,north,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-PicAb,north,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-PicAb,south,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-PicAb,south,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,FI,FIN_PinSy-PicAb,south,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,FI,FIN_PinSy-PicAb,south,BAU,AM4,AM4,Clear-cut,TRUE
+PICUS,FR,FRA_AbiAl-PicAb,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_AbiAl-PicAb,zone 3,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_AbiAl-PicAb,zone 3,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLS02,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLS02,zone 3,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS02,zone 3,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLS02,zone 3,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS12,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLS12,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS12,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLS12,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLSCON11,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLSCON11,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLSCON11,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLSCON11,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CON02,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON07,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CON07,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON07,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON07,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON09,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CON09,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON09,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON09,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS09,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CONBLS09,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS09,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS09,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_FagSy,zone 3,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy,zone 3,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy,zone 3,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-AbiAl,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_FagSy-AbiAl,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-AbiAl,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy-AbiAl,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-AbiAl,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_FagSy-AbiAl,zone 3,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-AbiAl,zone 3,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy-AbiAl,zone 3,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 3,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinMed,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_CONBLS05,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_MIX04,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PicAb3,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PicAb5,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PinNi,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,FR,FRA_CON05,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON08,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_2,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy-QuePe,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_2,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_2,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_2,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLS02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLSCON03,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLSCON04,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CON02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CONBLS02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CON08,zone 2,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX04,zone 2,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_AbiAl-PicAb,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CONBLS07,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_MIX12,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PicAb1,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PicAb3,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PicAb4,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_PicAb5,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_CONBLS06,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,FR,FRA_BLS02,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLSCON03,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLSCON04,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON02,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON05,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS06,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-QuePe,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON08,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_CONBLS02,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_CONBLS05,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_MIX04,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PicAb-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PicAb3,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PicAb5,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinMed,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinNi,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,FR,FRA_AbiAl-PicAb,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON08,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS07,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX04,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX12,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb1,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb3,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb4,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb5,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLSCON03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLSCON04,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON08,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS06,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy-QuePe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_FagSy-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX12,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinMed,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinNi,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX04,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb3,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb5,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON08,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CONBLS07,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_MIX04,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb1,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb3,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb4,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_PicAb5,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_AbiAl-PicAb,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,FR,FRA_CON08,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS03,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS06,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX03,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX04,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX08,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb3,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb5,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinNi,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinSy-QuePu,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLS07,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLSCON03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_BLSCON04,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-QuePe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_FagSy-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CarBe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-CasSa,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_QuePe-QueRo,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinMed,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PinMed-QueRo,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CON08,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_CONBLS07,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX04,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_MIX12,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-AbiAl-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb1,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb3,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb4,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,FR,FRA_PicAb5,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_BLS02,zone 1,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS02,zone 1,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS02,zone 1,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS02,zone 1,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt2,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS04,zone 2,BAU_Mgt3,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt1,AM1 (Cop2),AM1,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt1,AM2 (Cop2),AM2,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt1,AM3 (Cop2),AM3,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 1,BAU_Mgt1,AM4 (Cop2),AM4,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt1,AM1 (Cop2),AM1,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt1,AM2 (Cop2),AM2,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt1,AM3 (Cop2),AM3,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 2,BAU_Mgt1,AM4 (Cop2),AM4,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt1,AM1 (Cop2),AM1,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt1,AM2 (Cop2),AM2,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt1,AM3 (Cop2),AM3,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLS05,zone 3,BAU_Mgt1,AM4 (Cop2),AM4,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLSCON01,zone 3,BAU_Mgt1,AM1 (Cop2),AM1,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLSCON01,zone 3,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_BLSCON01,zone 3,BAU_Mgt1,AM2 (Cop2),AM2,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_BLSCON01,zone 3,BAU_Mgt1,AM3 (Cop2),AM3,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_BLSCON01,zone 3,BAU_Mgt1,AM4 (Cop2),AM4,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 2,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 2,BAU_Mgt3,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 2,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 2,BAU_Mgt3,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt1,AM1 (CC),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt2,AM1 (CC),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt3,AM1 (CC),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt1,AM2 (CC),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt2,AM2 (CC),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt3,AM2 (CC),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt3,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON01,zone 3,BAU_Mgt3,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON03,zone 3,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON03,zone 3,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_CON03,zone 3,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_CON03,zone 3,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt1,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt2,AM1 (Cop2),AM1,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt2,AM2 (Cop2),AM2,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt2,AM3 (Cop2),AM3,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 1,BAU_Mgt2,AM4 (Cop2),AM4,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt1,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt2,AM1 (Cop2),AM1,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt2,AM2 (Cop2),AM2,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt2,AM3 (Cop2),AM3,Coppice,FALSE
+3D-CMCC-FEM,IT,ITA_FagSy,zone 2,BAU_Mgt2,AM4 (Cop2),AM4,Coppice,TRUE
+3D-CMCC-FEM,IT,ITA_MIX02,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_MIX02,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_MIX02,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_MIX02,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 2,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 2,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 3,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 3,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 3,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_PicAb1,zone 3,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt2,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 1,BAU_Mgt3,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt2,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 2,BAU_Mgt3,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt2,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueCe,zone 3,BAU_Mgt3,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt2,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 1,BAU_Mgt3,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt2,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt3,AM1 (SS),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt2,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt3,AM2 (SS),AM2,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt2,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt3,AM3 (SS),AM3,Shelterwood,FALSE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt2,AM4 (SS),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,IT,ITA_QueMed,zone 2,BAU_Mgt3,AM4 (SS),AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_3,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_3,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_3,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_3,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_2,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_3,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 3,BAU_Mgt_3,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_2,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_CON03,zone 3,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_CONBLS01,zone 3,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_CONBLS01,zone 3,BAU_Mgt_2,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_CONBLS01,zone 3,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_CONBLS01,zone 3,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_MIX02,zone 3,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_MIX02,zone 3,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_2,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_PicAb1,zone 3,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_3,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_3,AM1,AM1,Shelterwood,FALSE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_3,AM1,AM1,Clear-cut,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_3,AM2,AM2,Shelterwood,TRUE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_3,AM2,AM2,Clear-cut,TRUE
+PICUS,IT,ITA_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_2,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLS02,zone 1,BAU_Mgt_3,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_2,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_3,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_MIX02,zone 2,BAU_Mgt_1,AM3,AM3,Shelterwood,FALSE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_3,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_CONBLS01,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_CONBLS01,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,IT,ITA_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_1,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_2,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_BLSCON01,zone 2,BAU_Mgt_3,AM4,AM4,Shelterwood,TRUE
+PICUS,IT,ITA_MIX02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CON01,zone 2,BAU_Mgt_3,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CON03,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CONBLS01,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_CONBLS01,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,IT,ITA_PicAb1,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_CONBLS07,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_MIX09,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb5,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PicAb6,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_CONBLS07,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_MIX09,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb5,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PicAb6,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_CONBLS07,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_MIX09,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb5,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PicAb6,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_CON06,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_CONBLS02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_CONBLS07,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_MIX06,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_MIX07,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_MIX09,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb-BetPe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb-PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb5,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PicAb6,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,LT,EST_PinSy-PicAb,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,NL,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,NL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,NL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,NL,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,NL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,NL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,NL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,NL,BDEN_FagSy-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,NL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PREBAS,NO,NOR_BetPu,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_BetPu,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_BetPu,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_BetPu,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_BetPu-PinSy,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_BetPu-PinSy,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_BetPu-PinSy,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_BetPu-PinSy,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_CON02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_CON02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_CON02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_CON02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_CONBLS02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_CONBLS02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_CONBLS02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_CONBLS02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_CONBLS04,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_CONBLS04,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_CONBLS04,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_CONBLS04,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_MIX03,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_MIX03,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_PicAb-BetPu,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_PicAb-BetPu,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_PicAb-BetPu,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_PicAb-BetPu,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_PicAb1,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_PicAb1,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_PicAb1,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_PicAb1,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_PinSy,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_PinSy,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_PinSy,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_PinSy,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,NO,NOR_PinSy-BetPu,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,NO,NOR_PinSy-BetPu,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,NO,NOR_PinSy-BetPu,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,NO,NOR_PinSy-BetPu,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PICUS,PL,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_CON01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_CON02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,PL,BDEN_BLS01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_FagSy-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,PL,BDEN_BLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_CON01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_CON02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_FagSy-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,PL,BDEN_BLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_CON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_CON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_FagSy-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,PL,BDEN_BLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_BLSCON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_CON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_CON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_CONBLS01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_CONBLS02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_FagSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_FagSy-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_FagSy-QuePe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_MIX02,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PicAb-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PicAb3,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy-BetPe,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,BDEN_PinSy-QueRo,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,PL,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,PT,ESP_EucSp,zone 1,BAU_Mgt1,AM2 (Euc),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,PT,ESP_EucSp,zone 1,BAU_Mgt2,AM2 (Euc),AM2,Clear-cut,TRUE
+3D-CMCC-FEM,PT,ESP_EucSp,zone 1,BAU_Mgt1,AM3 (Euc),AM3,Clear-cut,TRUE
+3D-CMCC-FEM,PT,ESP_EucSp,zone 1,BAU_Mgt2,AM3 (Euc),AM3,Clear-cut,TRUE
+3D-CMCC-FEM,PT,ESP_EucSp,zone 1,BAU_Mgt1,AM4 (Euc),AM4,Shelterwood,TRUE
+3D-CMCC-FEM,PT,ESP_EucSp,zone 1,BAU_Mgt2,AM4 (Euc),AM4,Shelterwood,TRUE
+PICUS,RO,BGR_CON05,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_CON05,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,BGR_CON05,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,BGR_CON05,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,BGR_PinSy-FagSy,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX02,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PinSy,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PinSy,zone 2,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_PinSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PinSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PinSy,zone 3,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PinSy,zone 3,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_PinSy,zone 3,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PinSy,zone 3,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,AUT_LarDe-PicAb,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CON02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CONBLS02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_PinNi,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_CONBLS03,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,BGR_PinNi,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_CONBLS03,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_1,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_2,AM2,AM2,Shelterwood,TRUE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,AUT_LarDe-PicAb,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_CON02,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_CONBLS02,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,BGR_PinNi,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CONBLS03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_LarDe-PicAb,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CON02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_CONBLS02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,BGR_CONBLS03,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb3,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,BGR_PinNi,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CONBLS03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_CONBLS02,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_LarDe-PicAb,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_PicAb-AbiAl,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,AUT_PicAb4,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CON01,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CON02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CONBLS01,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_CONBLS02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_FagSy-PicAb,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_MIX01,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb-FagSy,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb3,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,RO,CZE_PicAb6,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PREBAS,SE,SWE_BLS01,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS01,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS03,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS03,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS03,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS03,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS04,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS04,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS04,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS04,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS05,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS05,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS05,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS05,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS06,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS06,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS06,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS06,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS07,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS07,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLS07,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLS07,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLSCON01,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLSCON01,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLSCON01,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLSCON01,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLSCON02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLSCON02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLSCON02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLSCON02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BLSCON03,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BLSCON03,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BLSCON03,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BLSCON03,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BetPu,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BetPu,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BetPu,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BetPu,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BetSp,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BetSp,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BetSp,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BetSp,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BetSp-BetPu,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BetSp-BetPu,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BetSp-BetPu,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BetSp-BetPu,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_BetSp-PicAb,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_BetSp-PicAb,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_BetSp-PicAb,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_BetSp-PicAb,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CON01,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CON01,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CON01,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CON01,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CON02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CON02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CON02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CON02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CON03,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CON03,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CON03,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CON03,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS01,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS01,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS01,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS01,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS03,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS03,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS03,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS03,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS04,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS04,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_CONBLS04,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_CONBLS04,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX01,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX01,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX01,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX01,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX02,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX02,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX02,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX02,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX03,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX03,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX03,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX03,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX04,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX04,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX04,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX04,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX05,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX05,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_MIX05,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_MIX05,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb-BetSp,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb-BetSp,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb-BetSp,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb-BetSp,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb-PinSy,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb-PinSy,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb-PinSy,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb-PinSy,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb1,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb1,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb1,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb1,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb3,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb3,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb3,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb3,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb4,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb4,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb4,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb4,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb5,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb5,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PicAb5,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PicAb5,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PinCo,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PinCo,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PinCo,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PinCo,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PinSy,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PinSy,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PinSy,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PinSy,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PinSy-BetSp,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PinSy-BetSp,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PinSy-BetSp,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PinSy-BetSp,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PinSy-PicAb,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PinSy-PicAb,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PinSy-PicAb,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PinSy-PicAb,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_PopTr,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_PopTr,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_PopTr,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_PopTr,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+PREBAS,SE,SWE_QueSp,all zones,BAU,AM1,AM1,Clear-cut,FALSE
+PREBAS,SE,SWE_QueSp,all zones,BAU,AM2,AM2,Clear-cut,TRUE
+PREBAS,SE,SWE_QueSp,all zones,BAU,AM3,AM3,Clear-cut,FALSE
+PREBAS,SE,SWE_QueSp,all zones,BAU,AM4,AM4,Clear-cut,TRUE
+3D-CMCC-FEM,SI,ABCS_BLSCON02,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_BLSCON02,zone 2,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_BLSCON02,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_BLSCON02,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt1,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt2,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt2,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_CON01,zone 1,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt2,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt2,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy,zone 1,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 1,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 1,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 2,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy-AbiAl,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy-QuePe,zone 1,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy-QuePe,zone 1,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_FagSy-QuePe,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_FagSy-QuePe,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 1,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 1,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 2,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_MIX04,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt2,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt2,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb-AbiAl,zone 2,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt1,AM1 (SW90),AM1,Shelterwood,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt1,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt2,AM1 (CC70),AM1,Clear-cut,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt1,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt2,AM2 (GSC),AM2,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,ABCS_PicAb1,zone 2,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt1,AM1 (SSW),AM1,Strip shelterwood,FALSE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt2,AM1 (SSW),AM1,Strip shelterwood,FALSE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt1,AM2 (SSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt2,AM2 (SSW),AM2,Strip shelterwood,TRUE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt1,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt2,AM3 (GSC),AM3,Group selection or target-diameter,FALSE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt1,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+3D-CMCC-FEM,SI,AUT_PicAb3,zone 1,BAU_Mgt2,AM4 (GSC),AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_BLSCON02,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SI,ABCS_BLSCON02,zone 2,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_BLSCON02,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_BLSCON02,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SI,ABCS_FagSy-AcePs,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_2,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_FagSy-AcePs,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_1,AM2,AM2,Strip shelterwood,TRUE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_2,AM2,AM2,Strip shelterwood,TRUE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_FagSy-AcePs,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_CON01,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_FagSy-AcePs,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_PicAb-FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SI,ABCS_CON01,zone 2,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_CON01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_MIX01,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_MIX02,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_1,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_2,AM1,AM1,Clear-cut,FALSE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,CZE_BLS05,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_2,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,CZE_MIX03,zone 1,BAU_Mgt_1,AM1,AM1,Shelterwood,FALSE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_1,AM1,AM1,Strip cut,FALSE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_2,AM1,AM1,Strip cut,FALSE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_2,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_2,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,CZE_BLSCON02,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_1,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_2,AM1,AM1,Strip shelterwood,FALSE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_BLS05,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_CON01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_MIX01,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_MIX02,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_MIX03,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_1,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_2,AM2,AM2,Clear-cut,TRUE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,SK,CZE_BLSCON02,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_1,AM2,AM2,Strip cut,TRUE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_2,AM2,AM2,Strip cut,TRUE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_BLS05,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_CON01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_MIX01,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_MIX02,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_MIX03,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_1,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_2,AM3,AM3,Group selection or target-diameter,FALSE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,CZE_BLSCON02,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_1,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_2,AM3,AM3,Strip shelterwood,FALSE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,AUT_MIX05,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,AUT_PicAb1,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_BLS05,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_BLSCON02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_CON01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_CONBLS01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_FagSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_FagSy-PicAb,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_MIX01,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_MIX02,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_MIX03,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb-PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb1,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb3,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb4,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PicAb6,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_1,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,CZE_PinSy,zone 1,BAU_Mgt_2,AM4,AM4,Group selection or target-diameter,TRUE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,AUT_FagSy,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,AUT_MIX05,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,AUT_PicAb1,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,CZE_BLSCON02,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_1,AM4,AM4,Strip shelterwood,TRUE
+PICUS,SK,CZE_FagSy,zone 2,BAU_Mgt_2,AM4,AM4,Strip shelterwood,TRUE

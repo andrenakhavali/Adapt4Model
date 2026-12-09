@@ -1,0 +1,431 @@
+code	latin_name	synonym	species_group	species_group_name	forest_type_group_name	tree_group	shrub
+100	Picea sp		Picea sp	PicSp	CONREST	CON	0
+101	Picea abies		Picea abies	PicAb	PicAb	CON	0
+102	Picea mariana	Picea nigra	Picea sp	PicSp	CONREST	CON	0
+103	Picea omorika		Picea sp	PicSp	CONREST	CON	0
+104	Picea sitchensis		Picea sitchensis	PicSi	CONREST	CON	0
+105	Picea pungens		Picea sp	PicSp	CONREST	CON	0
+106	Picea glauca		Picea sp	PicSp	CONREST	CON	0
+107	Picea orientalis		Picea sp	PicSp	CONREST	CON	0
+200	Abies sp		Abies sp	AbiSp	CONREST	CON	0
+201	Abies alba		Abies alba	AbiAl	AbiAl	CON	0
+202	Abies grandis		Abies grandis	AbiGr	CONREST	CON	0
+203	Abies procera		Abies sp	AbiSp	CONREST	CON	0
+204	Abies pinsapo		Abies sp	AbiSp	CONREST	CON	0
+205	Abies nebrodensis		Abies sp	AbiSp	CONREST	CON	0
+206	Abies cephalonica		Abies sp	AbiSp	CONREST	CON	0
+207	Abies nordmannia		Abies sp	AbiSp	CONREST	CON	0
+208	Abies concolor		Abies sp	AbiSp	CONREST	CON	0
+209	Abies borisii regis		Abies sp	AbiSp	CONREST	CON	0
+300	Larix sp		Larix sp	LarSp	CONREST	CON	0
+301	Larix decidua		Larix decidua	LarDe	LarDe	CON	0
+302	Larix kaempferi	Larix eurolepis, Larix leptolepis, Larix hybrids	Larix kaempferi	LarKa	CONREST	CON	0
+400	Pinus sp		Pinus sp	PinSp	CONREST	CON	0
+401	Pinus sylvestris		Pinus sylvestris	PinSy	PinSy	CON	0
+402	Pinus nigra	Pinus nigra subsp. austriaca, Pinus nigra subsp. Laricio, Pinus nigra v. Arnold, Pinus laricio, Pinus nigra subsp. Salzmani, Pinus nigra var. Banatica	Pinus nigra	PinNi	PinNi	CON	0
+403	Pinus cembra		Pinus cembra	PinCe	CONREST	CON	0
+404	Pinus strobus		Pinus strobus	PinSt	CONREST	CON	0
+405	Pinus contorta		Pinus contorta	PinCo	CONREST	CON	0
+406	Pinus mugo	Pinus pumilio	Pinus sp	PinSp	CONREST	CON	0
+407	Pinus uncinata	Pinus uliginosa	Pinus uncinata	PinUn	CONREST	CON	0
+408	Pinus banksiana		Pinus sp	PinSp	CONREST	CON	0
+409	Pinus radiata		Pinus radiata	PinRa	CONREST	CON	0
+410	Pinus canariensis		Pinus sp	PinSp	CONREST	CON	0
+411	Pinus halepensis		Pinus (med)	PinMed	CONREST	CON	0
+412	Pinus pinaster		Pinus (med)	PinMed	CONREST	CON	0
+413	Pinus pinea		Pinus (med)	PinMed	CONREST	CON	0
+414	Pinus brutia		Pinus sp	PinSp	CONREST	CON	0
+415	Pinus leucodermis	Pinus heldreichii	Pinus sp	PinSp	CONREST	CON	0
+416	Pinus taeda		Pinus sp	PinSp	CONREST	CON	0
+417	Pinus ponderosa		Pinus sp	PinSp	CONREST	CON	0
+418	Pinus peuce		Pinus sp	PinSp	CONREST	CON	0
+419	Pinus wallichiana	Pinus excelsa	Pinus sp	PinSp	CONREST	CON	0
+501	Pseudotsuga menziesii		Pseudotsuga menziesii	DouFi	DouFi	CON	0
+601	Taxus baccata		Taxus baccata	TaxBa	CONREST	CON	0
+700	Juniperus sp		Juniperus sp	JunSp	CONREST	CON	0
+701	Juniperus communis	Juniperus alpina, Juniperus nana	Juniperus sp	JunSp	CONREST	CON	0
+702	Juniperus cedrus		Juniperus sp	JunSp	CONREST	CON	0
+703	Juniperus oxycedrus		Juniperus sp	JunSp	CONREST	CON	0
+704	Juniperus phoenicea		Juniperus sp	JunSp	CONREST	CON	0
+705	Juniperus sabina		Juniperus sp	JunSp	CONREST	CON	0
+706	Juniperus thurifera		Juniperus sp	JunSp	CONREST	CON	0
+707	Juniperus turbinata		Juniperus sp	JunSp	CONREST	CON	0
+708	Juniperus virginiana		Juniperus sp	JunSp	CONREST	CON	0
+709	Juniperus excelsa		Juniperus sp	JunSp	CONREST	CON	0
+710	Juniperus foetidissima		Juniperus sp	JunSp	CONREST	CON	0
+800	Tsuga sp		Tsuga heterophylla	TsuHe	CONREST	CON	0
+801	Tsuga heterophylla		Tsuga heterophylla	TsuHe	CONREST	CON	0
+802	Tsuga canadensis		Tsuga heterophylla	TsuHe	CONREST	CON	0
+900	Cedrus sp		Cedrus libani	CedLi	CONREST	CON	0
+901	Cedrus libani		Cedrus libani	CedLi	CONREST	CON	0
+902	Cedrus deodara		Cedrus deodara	CedDe	CONREST	CON	0
+903	Cedrus atlantica		Cedrus libani	CedLi	CONREST	CON	0
+1001	Sequoia sempervirens		Sequoia sempervirens	SeqSe	CONREST	CON	0
+1101	Chamaecyparis lawsoniana		Chamaecyparis lawsoniana	ChaLa	CONREST	CON	0
+1200	Thuja sp		Thuja sp	ThuSp	CONREST	CON	0
+1201	Thuja plicata		Thuja plicata	ThuPl	CONREST	CON	0
+1202	Thuja occidentalis		Thuja sp	ThuSp	CONREST	CON	0
+1203	Thuja orientalis		Thuja sp	ThuSp	CONREST	CON	0
+1300	Cupressus sp		Cupressus sp	CupSp	CONREST	CON	0
+1301	Cupressus arizonica		Cupressus sp	CupSp	CONREST	CON	0
+1302	Cupressus lusitanica		Cupressus sp	CupSp	CONREST	CON	0
+1303	Cupressus macrocarpa		Cupressus sp	CupSp	CONREST	CON	0
+1304	Cupressus sempervirens		Cupressus sempervirens	CupSe	CONREST	CON	0
+1401	Tetraclinis articulata		Tetraclinis articulata	TetAr	CONREST	CON	0
+1501	Taxodium distichum		Taxodium distichum	TaxDi	CONREST	CON	0
+1601	Cryptomeria japonica		Cryptomeria japonica	CryJa	CONREST	CON	0
+1701	Metasequoia glyptostroboides		Metasequoia glyptostroboides	MetGl	CONREST	CON	0
+5001	Fagus sylvatica		Fagus sylvatica	FagSy	FagSy	BLS	0
+5002	Fagus orientalis		Fagus orientalis	FagOr	BLSREST	BLS	0
+5100	Quercus sp		Quercus sp	QueSp	BLSREST	BLS	0
+5101	Quercus robur	Quercus robur subsp. Slavonica, Quercus pedunculiflora	Quercus robur	QueRo	QueRo	BLS	0
+5102	Quercus petraea		Quercus petraea	QuePe	BLSREST	BLS	0
+5103	Quercus cerris		Quercus cerris	QueCe	BLSREST	BLS	0
+5104	Quercus rubra		Quercus rubra	QueRu	BLSREST	BLS	0
+5105	Quercus canariensis		Quercus med	QueMed	BLSREST	BLS	0
+5106	Quercus faginea		Quercus med	QueMed	BLSREST	BLS	0
+5107	Quercus ilex		Quercus med	QueMed	BLSREST	BLS	0
+5108	Quercus lusitanica		Quercus med	QueMed	BLSREST	BLS	0
+5109	Quercus pubescens		Quercus pubescens	QuePu	BLSREST	BLS	0
+5110	Quercus pyrenaica		Quercus pyrenaica	QuePy	BLSREST	BLS	0
+5111	Quercus suber		Quercus suber	QueSu	BLSREST	BLS	0
+5112	Quercus frainetto		Quercus frainetto	QueFr	BLSREST	BLS	0
+5113	Quercus trojana		Quercus med	QueMed	BLSREST	BLS	0
+5114	Quercus macrolepis		Quercus med	QueMed	BLSREST	BLS	0
+5115	Quercus crenata		Quercus suber	QueSu	BLSREST	BLS	0
+5116	Quercus coccifera		Quercus med	QueMed	BLSREST	BLS	0
+5117	Quercus palustris		Quercus rest	QueRes	BLSREST	BLS	0
+5118	Quercus macrolepis	Quercus ithaburensis	Quercus med	QueMed	BLSREST	BLS	0
+5119	Quercus hartwissiana		Quercus rest	QueRes	BLSREST	BLS	0
+5201	Carpinus betulus		Carpinus betulus	CarBe	BLSREST	BLS	0
+5202	Carpinus orientalis		Carpinus orientalis	CarOr	BLSREST	BLS	0
+5300	Fraxinus sp		Fraxinus sp	FraSp	BLSREST	BLS	0
+5301	Fraxinus excelsior		Fraxinus excelsior	FraEx	BLSREST	BLS	0
+5302	Fraxinus angustifolia	Fraxinus oxycarpa	Fraxinus sp	FraSp	BLSREST	BLS	0
+5303	Fraxinus ornus		Fraxinus sp	FraSp	BLSREST	BLS	0
+5304	Fraxinus americana		Fraxinus americana	FraAm	BLSREST	BLS	0
+5305	Fraxinus pennsylvanica		Fraxinus americana	FraAm	BLSREST	BLS	0
+5306	Fraxinus pallisae		Fraxinus sp	FraSp	BLSREST	BLS	0
+5400	Acer sp		Acer sp	AceSp	BLSREST	BLS	0
+5401	Acer platanoides		Acer platanoides	AcePl	BLSREST	BLS	0
+5402	Acer pseudoplatanus		Acer pseudoplatanus	AcePs	BLSREST	BLS	0
+5403	Acer campestre		Acer campestre	AceCa	BLSREST	BLS	0
+5404	Acer negundo		Acer sp	AceSp	BLSREST	BLS	0
+5405	Acer monspessulanum		Acer sp	AceSp	BLSREST	BLS	0
+5406	Acer opalus	Acer obtusatum	Acer sp	AceSp	BLSREST	BLS	0
+5407	Acer lobelii		Acer sp	AceSp	BLSREST	BLS	0
+5408	Acer saccharinum	Acer dasycarpum	Acer saccharinum	AceSa	BLSREST	BLS	0
+5409	Acer tataricum		Acer sp	AceSp	BLSREST	BLS	0
+5410	Acer heldreichii		Acer sp	AceSp	BLSREST	BLS	0
+5411	Acer hyrcanum		Acer sp	AceSp	BLSREST	BLS	0
+5500	Ulmus sp		Ulmus sp	UlmSp	BLSREST	BLS	0
+5501	Ulmus laevis		Ulmus laevis	UlmLa	BLSREST	BLS	0
+5502	Ulmus glabra		Ulmus glabra	UlmGl	BLSREST	BLS	0
+5503	Ulmus minor	Ulmus campestris Ulmus foliacea 	Ulmus sp	UlmSp	BLSREST	BLS	0
+5504	Ulmus procera		Ulmus sp	UlmSp	BLSREST	BLS	0
+5505	Ulmus pumila		Ulmus sp	UlmSp	BLSREST	BLS	0
+5601	Castanea sativa		Castanea sativa	CasSa	BLSREST	BLS	0
+5701	Robinia pseudoacacia		Robinia pseudoacacia	RobPs	BLSREST	BLS	0
+5800	Prunus sp		Prunus sp	PruSp	BLSREST	BLS	0
+5801	Prunus avium	Cerasus avium	Prunus avium	PruAv	BLSREST	BLS	0
+5802	Prunus padus		Prunus padus	PruPa	BLSREST	BLS	0
+5803	Prunus serotina		Prunus serotina	PruSe	BLSREST	BLS	0
+5804	Prunus mahaleb	Cerasus mahaleb	Prunus sp	PruSp	BLSREST	BLS	0
+5805	Prunus spinosa		Prunus sp	PruSp	BLSREST	BLS	0
+5806	Prunus lusitanica		Prunus sp	PruSp	BLSREST	BLS	0
+5807	Prunus cerasifera		Prunus sp	PruSp	BLSREST	BLS	0
+5808	Prunus cocomilia		Prunus sp	PruSp	BLSREST	BLS	0
+5809	Prunus brigantiaca		Prunus sp	PruSp	BLSREST	BLS	0
+5810	Prunus laurocerasus		Prunus sp	PruSp	BLSREST	BLS	0
+5811	Prunus armeniaca		Prunus sp	PruSp	BLSREST	BLS	0
+5812	Prunus dulcis		Prunus sp	PruSp	BLSREST	BLS	0
+5813	Prunus domestica	Prunus amygdalus	Prunus sp	PruSp	BLSREST	BLS	0
+5814	Prunus persica		Prunus sp	PruSp	BLSREST	BLS	0
+5815	Prunus brigantina		Prunus sp	PruSp	BLSREST	BLS	0
+5816	Prunus cerasus		Prunus sp	PruSp	BLSREST	BLS	0
+5817	Prunus tenella	Amygdalus nana	Prunus sp	PruSp	BLSREST	BLS	0
+5900	Sorbus sp		Sorbus sp	SorSp	BLSREST	BLS	0
+5901	Sorbus torminalis		Sorbus torminalis	SorTo	BLSREST	BLS	0
+5902	Sorbus aucuparia		Sorbus aucuparia	SorAu	BLSREST	BLS	0
+5903	Sorbus intermedia		Sorbus sp	SorSp	BLSREST	BLS	0
+5904	Sorbus aria	Sorbus austriaca	Sorbus aria	SorAr	BLSREST	BLS	0
+5905	Sorbus domestica		Sorbus domestica	SorDo	BLSREST	BLS	0
+5906	Sorbus chamaemespilus		Sorbus sp	SorSp	BLSREST	BLS	0
+5907	Sorbus latifolia	Karpatiosorbus latifolia	Sorbus sp	SorSp	BLSREST	BLS	0
+5908	Sorbus mougeotii		Sorbus sp	SorSp	BLSREST	BLS	0
+6000	Betula sp		Betula sp	BetSp	BLSREST	BLS	0
+6001	Betula pendula	Betula pendula ssp carelica	Betula pendula	BetPe	BLSREST	BLS	0
+6002	Betula pubescens	Betula alba	Betula pubescens	BetPu	BLSREST	BLS	0
+6004	Betula carpatica		Betula sp	BetSp	BLSREST	BLS	0
+6005	Betula humilis		Betula sp	BetSp	BLSREST	BLS	0
+6006	Betula nana		Betula sp	BetSp	BLSREST	BLS	0
+6100	Alnus sp		Alnus sp	AlnSp	BLSREST	BLS	0
+6101	Alnus glutinosa		Alnus glutinosa	AlnGl	BLSREST	BLS	0
+6102	Alnus incana		Alnus incana	AlnIn	BLSREST	BLS	0
+6103	Alnus viridis	Alnus alnobetula	Alnus viridis	AlnVi	BLSREST	BLS	0
+6104	Alnus cordata		Alnus sp	AlnSp	BLSREST	BLS	0
+6200	Tilia sp		Tilia sp	TilSp	BLSREST	BLS	0
+6201	Tilia cordata		Tilia cordata	TilCo	BLSREST	BLS	0
+6202	Tilia platyphyllos		Tilia platyphyllos	TilPl	BLSREST	BLS	0
+6203	Tilia tomentosa	Tilia argentea	Tilia tomentosa	TilTo	BLSREST	BLS	0
+6300	Populus sp		Populus sp	PopSp	BLSREST	BLS	0
+6301	Populus tremula		Populus tremula	PopTr	BLSREST	BLS	0
+6302	Populus alba		Populus alba	PopAl	BLSREST	BLS	0
+6303	Populus nigra		Populus nigra	PopNi	BLSREST	BLS	0
+6304	Populus x	Populus cultivars, hybrids, Populus canescens, Populus x euramericana, Populus pyramidalis	Populus x	PopX	BLSREST	BLS	0
+6305	Populus balsamifera		Populus sp	PopSp	BLSREST	BLS	0
+6400	Salix sp		Salix sp	SalSp	BLSREST	BLS	0
+6401	Salix alba		Salix alba	SalAl	BLSREST	BLS	0
+6402	Salix caprea		Salix sp	SalSp	BLSREST	BLS	0
+6403	Salix atrocinerea		Salix sp	SalSp	BLSREST	BLS	0
+6404	Salix babylonica		Salix sp	SalSp	BLSREST	BLS	0
+6405	Salix canariensis		Salix sp	SalSp	BLSREST	BLS	0
+6406	Salix cantabrica		Salix sp	SalSp	BLSREST	BLS	0
+6407	Salix elaeagnos		Salix sp	SalSp	BLSREST	BLS	0
+6408	Salix fragilis		Salix sp	SalSp	BLSREST	BLS	0
+6409	Salix purpurea		Salix sp	SalSp	BLSREST	BLS	0
+6410	Salix cinerea		Salix sp	SalSp	BLSREST	BLS	0
+6411	Salix viminalis		Salix sp	SalSp	BLSREST	BLS	0
+6412	Salix nigra		Salix sp	SalSp	BLSREST	BLS	0
+6500	Juglans sp		Juglans sp	JugSp	BLSREST	BLS	0
+6501	Juglans regia		Juglans regia	JugRe	BLSREST	BLS	0
+6502	Juglans nigra		Juglans nigra	JugNi	BLSREST	BLS	0
+6503	Juglans cinerea		Juglans sp	JugSp	BLSREST	BLS	0
+6601	Ostrya carpinifolia		Ostrya carpinifolia	OstCa	BLSREST	BLS	0
+6700	Malus sp		Malus sp	MalSp	BLSREST	BLS	0
+6701	Malus sylvestris		Malus sp	MalSp	BLSREST	BLS	0
+6702	Malus domestica		Malus sp	Malsp	BLSREST	BLS	0
+6800	Corylus sp		Corylus sp	CorSp	BLSREST	BLS	0
+6801	Corylus avellana		Corylus sp	CorSp	BLSREST	BLS	0
+6802	Corylus colurna		Corylus sp	CorSp	BLSREST	BLS	0
+6803	Corylus maxima		Corylus sp	CorSp	BLSREST	BLS	0
+6901	Ilex aquifolium		Ilex aquifolium	IleAq	BLSREST	BLS	0
+6902	Ilex perado	Ilex platyphylla	Ilex aquifolium	IleAq	BLSREST	BLS	0
+7000	Pyrus sp		Pyrus sp	PyrSp	BLSREST	BLS	0
+7001	Pyrus communis	Pyrus cordata, Pyrus pyraster	Pyrus sp	PyrSp	BLSREST	BLS	0
+7002	Pyrus amygdaliformis		Pyrus sp	PyrSp	BLSREST	BLS	0
+7003	Pyrus elaeagrifolia		Pyrus sp	PyrSp	BLSREST	BLS	0
+7101	Aesculus hippocastanum		Aesculus hippocastanum	AesHi	BLSREST	BLS	0
+7201	Ailanthus altissima		Ailanthus altissima	AilAl	BLSREST	BLS	0
+7300	Cornus sp		Cornus sp	CorSp	BLSREST	BLS	0
+7301	Cornus mas		Cornus mas	CorMa	BLSREST	BLS	0
+7302	Cornus sanguinea	Thelycrania sanguinea 	Cornus sp	CorSp	BLSREST	BLS	0
+7400	Crataegus sp		Crataegus sp	CraSp	BLSREST	BLS	0
+7401	Crataegus monogyna		Crataegus sp	CraSp	BLSREST	BLS	0
+7402	Crataegus azarolus		Crataegus sp	CraSp	BLSREST	BLS	0
+7403	Crataegus lacinata		Crataegus sp	CraSp	BLSREST	BLS	0
+7404	Crataegus laevigata		Crataegus sp	CraSp	BLSREST	BLS	0
+7405	Crataegus heldreichii		Crataegus sp	CraSp	BLSREST	BLS	0
+7406	Crataegus orientalis		Crataegus sp	CraSp	BLSREST	BLS	0
+7407	Crataegus pentagyna		Crataegus sp	CraSp	BLSREST	BLS	0
+7408	Crataegus rhipidophylla		Crataegus sp	CraSp	BLSREST	BLS	0
+7500	Euonymus sp		Euonymus sp	EuoSp	BLSREST	BLS	1
+7501	Euonymus europaeus		Euonymus europaeus	EuoEu	BLSREST	BLS	1
+7502	Euonymus latifolius		Euonymus latifolius	EuoLa	BLSREST	BLS	1
+7503	Euonymus verrucosa		Euonymus verrucosa	EuoVe	BLSREST	BLS	1
+7700	Rhamnus sp		Rhamnus sp	RhaSp	BLSREST	BLS	1
+7701	Rhamnus cathartica		Rhamnus cathartica	RhaCa	BLSREST	BLS	1
+7702	Rhamnus alaternus		Rhamnus alaternus	RhaAla	BLSREST	BLS	1
+7703	Rhamnus alpina		Rhamnus alpina	RhaAlp	BLSREST	BLS	1
+7704	Rhamnus frangula	Frangula alnus	Rhamnus frangula	RhaFr	BLSREST	BLS	1
+7800	Sambucus sp		Sambucus sp	SamSp	BLSREST	BLS	1
+7801	Sambucus nigra		Sambucus nigra	SamNi	BLSREST	BLS	1
+7802	Sambucus racemosa		Sambucus racemosa	SamRa	BLSREST	BLS	1
+7803	Sambucus ebulus		Sambucus ebulus	SamEb	BLSREST	BLS	1
+7901	Liquidamber styraciflua		Liquidamber styraciflua	LiqSt	BLSREST	BLS	1
+8000	Eucalyptus sp		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8001	Eucalyptus gunii		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8002	Eucalyptus camaldulensis		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8003	Eucalyptus globulus		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8004	Eucalyptus gomphocephalus		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8005	Eucalyptus nitens		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8006	Eucalyptus viminalis		Eucalyptus sp	EucSp	BLSREST	BLS	0
+8101	Nothofagus procera	Nothofagus alpina	Nothofagus procera	NotPr	BLSREST	BLS	0
+8201	Arbutus unedo		Arbutus unedo	ArbUn	BLSREST	BLS	0
+8202	Arbutus canariensis		Arbutus unedo	ArbUn	BLSREST	BLS	0
+8203	Arbutus andrachne		Arbutus unedo	ArbUn	BLSREST	BLS	0
+8300	Acacia sp		Acacia sp	AcaSp	BLSREST	BLS	0
+8301	Acacia dealbata		Acacia sp	AcaSp	BLSREST	BLS	0
+8302	Acacia melanoxylon		Acacia sp	AcaSp	BLSREST	BLS	0
+8400	Amelanchier sp		Amelanchier sp	AmeSp	BLSREST	BLS	1
+8401	Amelanchier ovalis		Amelanchier ovalis	AmeOv	BLSREST	BLS	1
+8402	Amelanchier lamarckii		Amelanchier lamarckii	AmeLa	BLSREST	BLS	1
+8500	Buxus sp		Buxus sp	BuxSp	BLSREST	BLS	1
+8501	Buxus sempervirens		Buxus sempervirens	BuxSe	BLSREST	BLS	1
+8502	Buxus balearica		Buxus balearica	BuxBa	BLSREST	BLS	1
+8600	Celtis sp		Celtis sp	CelSp	BLSREST	BLS	0
+8601	Celtis australis		Celtis sp	CelSp	BLSREST	BLS	0
+8701	Ceratonia siliqua		Ceratonia siliqua	CeraSi	BLSREST	BLS	1
+8801	Chamaerops humilis		Chamaerops humilis	ChaHu	BLSREST	BLS	1
+8901	Dracaena drago		Dracaena drago	DraDr	BLSREST	BLS	1
+9000	Erica sp		Erica sp	EriSp	BLSREST	BLS	1
+9001	Erica scoparia		Erica scoparia	EriSc	BLSREST	BLS	1
+9002	Erica arborea		Erica arborea	EriAr	BLSREST	BLS	1
+9003	Erica multiflora		Erica multiflora	EriMu	BLSREST	BLS	1
+9004	Erica carnea		Erica carnea	EriCa	BLSREST	BLS	1
+9005	Erica verticillata		Erica verticillata	EriVe	BLSREST	BLS	1
+9101	Ficus carica		Ficus carica	FicCa	BLSREST	BLS	0
+9201	Gleditsia triacanthos		Gleditsia triacanthos	GleTr	BLSREST	BLS	0
+9301	Heberdenia bahamensis		Heberdenia bahamensis	HebBa	BLSREST	BLS	1
+9400	Laurus sp		Laurus sp	LauSp	BLSREST	BLS	1
+9401	Laurus azorica		Laurus azorica	LauAz	BLSREST	BLS	1
+9402	Laurus nobilis		Laurus nobilis	LauNo	BLSREST	BLS	1
+9500	Morus sp		Morus sp	MorSp	BLSREST	BLS	1
+9501	Morus alba		Morus sp	MorSp	BLSREST	BLS	0
+9502	Morus nigra		Morus sp	MorSp	BLSREST	BLS	0
+9601	Myrtus communis		Myrtus communis	MyrtCo	BLSREST	BLS	1
+9701	Olea europea	Olea oleaster	Olea europea	OleEu	BLSREST	BLS	0
+9801	Phillyrea latifolia	Phillyrea media	Phillyrea latifolia	PhiLa	BLSREST	BLS	1
+9802	Phillyrea angustifolia		Phillyrea angustifolia	PhiAn	BLSREST	BLS	1
+9900	Phoenix sp		Phoenix sp	PhoSp	BLSREST	BLS	1
+9901	Phoenix canariensis		Phoenix canariensis	PhoCa	BLSREST	BLS	1
+10001	Pistacia atlantica		Pistacia atlantica	PisAt	BLSREST	BLS	1
+10002	Pistacia terebinthus		Pistacia terebinthus	PisTe	BLSREST	BLS	1
+10003	Pistacia lentiscus		Pistacia lentiscus	PisLe	BLSREST	BLS	1
+10004	Pistacia vera		Pistacia vera	PisVe	BLSREST	BLS	1
+10100	Platanus sp		Platanus sp	PlaSp	BLSREST	BLS	0
+10101	Platanus occidentalis		Platanus sp	PlaSp	BLSREST	BLS	0
+10102	Platanus orientalis		Platanus sp	PlaSp	BLSREST	BLS	0
+10103	Platanus acerifolia	Platanus hybrid, Platanus hispanica	Platanus sp	PlaSp	BLSREST	BLS	0
+10201	Pleiomeris canariensis		Pleiomeris canariensis	PleCa	BLSREST	BLS	1
+10300	Rhus sp		Rhus sp	RhuSp	BLSREST	BLS	1
+10301	Rhus coriaria		Rhus coriaria	RhuCo	BLSREST	BLS	1
+10302	Rhus typhina		Rhus typhina	RhuTy	BLSREST	BLS	1
+10401	Sophora japonica		Sophora japonica	SopJa	BLSREST	BLS	1
+10500	Tamarix sp		Tamarix sp	TamSp	BLSREST	BLS	1
+10501	Tamarix canariensis		Tamarix canariensis	TamCa	BLSREST	BLS	1
+10502	Tamarix dalmatica		Tamarix dalmatica	TamDa	BLSREST	BLS	1
+10503	Tamarix juniperina		Tamarix juniperina	TamJu	BLSREST	BLS	1
+10504	Tamarix parviflora		Tamarix parviflora	TamPa	BLSREST	BLS	1
+10505	Tamarix ramosissima		Tamarix ramosissima	TamRa	BLSREST	BLS	1
+10506	Tamarix tetrandra		Tamarix tetrandra	TamTe	BLSREST	BLS	1
+10601	Cinnamomum camphora		Cinnamomum camphora	CinCa	BLSREST	BLS	1
+10701	Cercis siliquastrum		Cercis siliquastrum	CercSi	BLSREST	BLS	1
+10801	Catalpa bignonioides		Catalpa bignonioides	CatBi	BLSREST	BLS	1
+10901	Broussonetia papyrifera		Broussonetia papyrifera	BroPa	BLSREST	BLS	1
+11001	Liriodendron tulipifera		Liriodendron tulipifera	LirTu	BLSREST	BLS	0
+11101	Maclura pomifera		Maclura pomifera	MacPo	BLSREST	BLS	0
+11201	Punica granatum		Punica granatum	PunGr	BLSREST	BLS	0
+11301	Mespilus germanica		Mespilus germanica	MesGe	BLSREST	BLS	0
+11302	Mespilus japonica	Eriobotrya japonica 	Mespilus japonica	MesJa	BLSREST	BLS	0
+11401	Paulownia tomentosa		Paulownia tomentosa	PauTo	BLSREST	BLS	0
+11601	Rhododendron hirsutum		Rhododendron hirsutum	RhoHi	BLSREST	BLS	0
+11602	Rhododendron ferrugineum	Rhododendron kotschyi, Rhododendron myrtifolium	Rhododendron ferrugineum	RhoFe	BLSREST	BLS	0
+11603	Rhododendron luteum		Rhododendron luteum	RhoLu	BLSREST	BLS	0
+11604	Rhododendron molle		Rhododendron molle	RhoMo	BLSREST	BLS	0
+11605	Rhododendron ponticum		Rhododendron ponticum	RhoPo	BLSREST	BLS	0
+11701	Arctostaphylos uva-ursi		Arctostaphylos uva-ursi	ArcUv	BLSREST	BLS	0
+11801	Artemisia arborescens		Artemisia arborescens	ArtAr	BLSREST	BLS	0
+11901	Atriplex halimus		Atriplex halimus	AtrHa	BLSREST	BLS	0
+12001	Calluna vulgaris		Calluna vulgaris	CalVu	BLSREST	BLS	0
+12101	Buddleja davidii		Buddleja davidii	BudDa	BLSREST	BLS	0
+12201	Bupleurum fruticosum		Bupleurum fruticosum	BupFr	BLSREST	BLS	0
+12300	Lonicera sp		Lonicera sp	LonSp	BLSREST	BLS	0
+12301	Lonicera caprifolium		Lonicera caprifolium	LonCa	BLSREST	BLS	0
+12302	Lonicera xylosteum		Lonicera xylosteum	LonXy	BLSREST	BLS	0
+12401	Arundo donax		Arundo donax	AruDo	BLSREST	BLS	0
+12501	Phragmites australis		Phragmites australis	PhrAu	BLSREST	BLS	0
+12601	Coriaria myrtifolia		Coriaria myrtifolia	CorMy	BLSREST	BLS	0
+12701	Coronilla sp		Coronilla sp	CorSp	BLSREST	BLS	0
+12800	Cotoneaster sp		Cotoneaster sp	CotSp	BLSREST	BLS	0
+12900	Berberis sp		Berberis sp	BerSp	BLSREST	BLS	0
+12901	Berberis vulgaris		Berberis vulgaris	BerVu	BLSREST	BLS	0
+13000	Daphne sp		Daphne sp	DapSp	BLSREST	BLS	0
+13001	Daphne mezereum		Daphne mezereum	DapMe	BLSREST	BLS	0
+13101	Hedera helix		Hedera helix	HedHe	BLSREST	BLS	0
+13201	Ephedra sp		Ephedra sp	EphSp	BLSREST	BLS	0
+13301	Spartium junceum		Spartium junceum	SpaJu	BLSREST	BLS	0
+13400	Cytisus sp		Cytisus sp	CytSp	BLSREST	BLS	1
+13500	Genista sp	Cytisanthus sp	Genista sp	GenSp	BLSREST	BLS	0
+13501	Genista tinctoria		Genista tinctoria	GenTi	BLSREST	BLS	0
+13601	Adenocarpus complicatus		Adenocarpus complicatus	AdeCo	BLSREST	BLS	0
+13701	Osyris alba		Osyris alba	OsyAl	BLSREST	BLS	0
+13801	Medicago arborea		Medicago arborea	MedAr	BLSREST	BLS	0
+13901	Ulex europaeus		Ulex europaeus	UleEu	BLSREST	BLS	0
+14000	Viburnum sp		Viburnum sp	VibSp	BLSREST	BLS	0
+14001	Viburnum lantana		Viburnum lantana	VibLa	BLSREST	BLS	0
+14002	Viburnum opalus		Viburnum opalus	VibOp	BLSREST	BLS	0
+14003	Viburnum tinus		Viburnum tinus	VibTi	BLSREST	BLS	0
+14101	Ligustrum vulgare		Ligustrum vulgare	LigVu	BLSREST	BLS	0
+14102	Ligustrum ovalifolium		Ligustrum ovalifolium	LigOv	BLSREST	BLS	0
+14201	Humulus lupulus		Humulus lupulus	HumLu	BLSREST	BLS	0
+14300	Laburnum sp		Laburnum sp	LabSp	BLSREST	BLS	0
+14301	Laburnum alpinum		Laburnum alpinum	LabAl	BLSREST	BLS	0
+14302	Laburnum anagyroides		Laburnum anagyroides	LabAn	BLSREST	BLS	0
+14400	Lavatera sp		Lavatera sp	LavatSp	BLSREST	BLS	0
+14501	Paliurus spina-christi		Paliurus spina-christi	PalSp	BLSREST	BLS	0
+14601	Hippophae rhamnoides		Hippophae rhamnoides	HipRh	BLSREST	BLS	0
+14701	Yucca aloifolia		Yucca aloifolia	YucAl	BLSREST	BLS	0
+14801	Amorpha fruticosa		Amorpha fruticosa	AmoFr	BLSREST	BLS	0
+14901	Hypericum sp		Hypericum sp	HypSp	BLSREST	BLS	0
+15001	Anagyris foetida		Anagyris foetida	AnaFo	BLSREST	BLS	0
+15101	Pyracantha coccinea		Pyracantha coccinea	PyraCo	BLSREST	BLS	0
+15201	Pittosporum tobira		Pittosporum tobira	PitTo	BLSREST	BLS	0
+15301	Anthyllis barba-jovis		Anthyllis barba-jovis	AntBa	BLSREST	BLS	0
+15400	Rosa sp		Rosa sp	RosSp	BLSREST	BLS	0
+15401	Rosa canina		Rosa canina	RosCa	BLSREST	BLS	0
+15500	Rubus sp		Rubus sp	RubSp	BLSREST	BLS	0
+15501	Rubus idaeus		Rubus idaeus	RubId	BLSREST	BLS	0
+15502	Rubus fruticosus		Rubus fruticosus	RubFr	BLSREST	BLS	0
+15601	Ruscus aculeatus		Ruscus aculeatus	RusAc	BLSREST	BLS	0
+15602	Ruscus hypoglossum		Ruscus hypoglossum	RusHy	BLSREST	BLS	0
+15700	Phlomis sp		Phlomis sp	PhlSp	BLSREST	BLS	0
+15701	Phlomis fruticosa		Phlomis fruticosa	PhlFr	BLSREST	BLS	0
+15801	Cotinus coggygria		Cotinus coggygria	CotCo	BLSREST	BLS	0
+15901	Syringa vulgaris		Syringa vulgaris	SyrVu	BLSREST	BLS	0
+15902	Syringa josikaea		Syringa josikaea	SyrJo	BLSREST	BLS	0
+16001	Lycium europaeum		Lycium europaeum	LycEu	BLSREST	BLS	0
+16101	Sarcopoterium spinosum		Sarcopoterium spinosum	SarSpi	BLSREST	BLS	0
+16201	Staphylea pinnata		Staphylea pinnata	StaPi	BLSREST	BLS	0
+16301	Smilax aspera		Smilax aspera	SmiAs	BLSREST	BLS	0
+16401	Sideritis sp		Sideritis sp	SidSp	BLSREST	BLS	0
+16501	Styrax officinalis		Styrax officinalis	StyOf	BLSREST	BLS	0
+16601	Colutea arborescens		Colutea arborescens	ColAr	BLSREST	BLS	0
+16701	Vitis sylvestris		Vitis sylvestris	VitiSy	BLSREST	BLS	0
+16801	Parthenocissus sp		Parthenocissus sp	ParSp	BLSREST	BLS	0
+16901	Vitex agnus-castus		Vitex agnus-castus	ViteAg	BLSREST	BLS	0
+17001	Clematis sp		Clematis sp	CleSp	BLSREST	BLS	0
+17101	Cistus sp		Cistus sp	CisSp	BLSREST	BLS	0
+17201	Lembotropis nigricans		Lembotropis nigricans	LemNi	BLSREST	BLS	0
+17301	Teline sp		Teline sp	TelSp	BLSREST	BLS	0
+17400	Euphorbia sp		Euphorbia sp	EupSp	BLSREST	BLS	0
+17401	Euphorbia dendroides		Euphorbia dendroides	EupDe	BLSREST	BLS	0
+17501	Calicotome sp		Calicotome sp	CalSp	BLSREST	BLS	0
+17601	Thymelaea sp		Thymelaea sp	ThySp	BLSREST	BLS	0
+17701	Hibiscus syriacus		Hibiscus syriacus	HibSy	BLSREST	BLS	0
+17801	Lavandula sp		Lavandula sp	LavanSp	BLSREST	BLS	0
+17900	Vaccinium sp		Vaccinium sp	VacSp	BLSREST	BLS	0
+17901	Vaccinium myrtillus		Vaccinium myrtillus	VacMy	BLSREST	BLS	0
+17902	Vaccinium uliginosum		Vaccinium uliginosum	VacUl	BLSREST	BLS	0
+18001	Nerium oleander		Nerium oleander	NerOl	BLSREST	BLS	0
+18101	Elaeagnus angustifolia		Elaeagnus angustifolia	ElaAn	BLSREST	BLS	0
+18201	Ononis sp		Ononis sp	OnoSp	BLSREST	BLS	0
+18301	Opuntia ficus-indica		Opuntia ficus-indica	OpuFi	BLSREST	BLS	0
+18401	Periploca graeca		Periploca graeca	PerGr	BLSREST	BLS	0
+18501	Retama raetam		Retama raetam	RetRae	BLSREST	BLS	0
+18601	Rosmarinus officinalis		Rosmarinus officinalis	RosOf	BLSREST	BLS	0
+18701	Myricaria germanica		Myricaria germanica	MyriGe	BLSREST	BLS	0
+18901	Teucrium sp		Teucrium sp	TeuSp	BLSREST	BLS	0
+19001	Prasium majus		Prasium majus	PraMa	BLSREST	BLS	0
+19101	Cneorum tricoccon		Cneorum tricoccon	CneTr	BLSREST	BLS	0
+19201	Mimosa		Mimosa	MimSp	BLSREST	BLS	0
+19301	Cydonia oblonga		Cydonia oblonga	CydOb	BLSREST	BLS	0
+19401	Magnolia acuminata		Magnolia acuminata	MagAc	BLSREST	BLS	0
+19501	Albizia julibrissin		Albizia julibrissin	AlbJu	BLSREST	BLS	0
+19600	Palmae	other palm species	Palmae	PalmSp	BLSREST	BLS	0
+19601	Caragana arborescens		Caragana arborescens	CarAr	BLSREST	BLS	0
+19602	Caragana frutex		Caragana frutex	CarFr	BLSREST	BLS	0
+19701	Forsythia europea		Forsythia europea	ForEu	BLSREST	BLS	0
+19702	Forsythia suspensa		Forsythia suspensa	ForSu	BLSREST	BLS	0
+19800	Ribes sp		Ribes sp	RibSp	BLSREST	BLS	0
+19901	Rubia peregrina		Rubia peregrina	RubPe	BLSREST	BLS	0
+20100	other conifers		other conifers	ConOther	CONREST	CON	0
+20200	other broadleaves		other broadleaves	BlsOther	BLSREST	BLS	0
+20300	unknown		unknown	NA	NA	NA	NA
+20401	Myrica gale		Myrica gale	MyrGa	BLSREST	BLS	0
+20501	Phytolacca esculenta	Phytolacca acinosa, Phytolacca decandra	Phytolacca esculenta	PhyEs	BLSREST	BLS	0
+20601	Ptelea trifoliata		Ptelea trifoliata	PteTr	BLSREST	BLS	0
+20701	Symphoricarpos albus		Symphoricarpos albus	SymAl	BLSREST	BLS	0
+20801	Cladrastis kentukea	Cladrastis lutea	Cladrastis kentukea	ClaKe	BLSREST	BLS	0
+20901	Mahonia aquifolium		Mahonia aquifolium	MahAq	BLSREST	BLS	0
+21000	Spiraea sp		Spiraea sp	SpiSp	BLSREST	BLS	0

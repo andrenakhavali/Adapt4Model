@@ -1,0 +1,323 @@
+country,prescription_file,sheet,am,zone,scheme_label,system_code,species_forest_type,management_system,target_composition_text,target_type,target_shares,parse_flag,transformation_start_age,regeneration_type,regeneration_species,simulated_by,n_runs_simulated,n_stands_simulated
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-LarDe_2,1,2,picablarde,cc,as initial state,clear cut,7 PicAb 3 LarDe,explicit,PicAb 0.70; LarDe 0.30,,90,planting,7 PicAb 3 LarDe,PICUS,1.0,6.0
+AT,AT_am_prescriptions.xlsx,AM1_MIX05_2,1,2,mix05,sc,as initial state,strip cut,7 PicAb 2 AcePs 1 FagSy,explicit,PicAb 0.70; AcePs 0.20; FagSy 0.10,,85,planting,7 PicAb 2 AcePs 1 FagSy,PICUS,1.0,17.0
+AT,AT_am_prescriptions.xlsx,AM1_CONBLS02_2,1,2,conbls02,sc,as initial state,strip cut,8 PicAb 2 AcePs,explicit,PicAb 0.80; AcePs 0.20,,85,planting,8 PicAb 2 AcePs,PICUS,1.0,21.0
+AT,AT_am_prescriptions.xlsx,AM1_CON01_2,1,2,con01,sc,as initial state,strip cut,5 PicAb 3 LarDe 2 PinSy,explicit,PicAb 0.50; LarDe 0.30; PinSy 0.20,,85,planting,5 PicAb 3 LarDe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-PinSy_2,1,2,picabpinsy,sc,as initial state,strip cut,7 PicAb 3 PinSy,explicit,PicAb 0.70; PinSy 0.30,,85,planting,7 PicAb 3 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_MIX01_2,1,2,mix01,sc,as initial state,strip cut,7 PicAb 2 AcePs 1 FagSy,explicit,PicAb 0.70; AcePs 0.20; FagSy 0.10,,85,planting,7 PicAb 2 AcePs 1 FagSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-FagSy_2,1,2,picabfagsy,cc,as initial state,clear cut,9 PicAb 1 FagSy,explicit,PicAb 0.90; FagSy 0.10,,90,planting,9 PicAb 1 FagSy,PICUS,1.0,16.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb4_2,1,2,picab4,cc,as initial state,clear cut,9 PicAb 1 FagSy,explicit,PicAb 0.90; FagSy 0.10,,90,planting,9 PicAb 1 FagSy,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-AbiAl_2,1,2,picababial,sc,as initial state,strip cut,7 PicAb 3 AbiAl,explicit,PicAb 0.70; AbiAl 0.30,,85,planting,7 PicAb 3 AbiAl,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb3_2,1,2,picab3,cc,as initial state,clear cut,9 PicAb 1 FagSy,explicit,PicAb 0.90; FagSy 0.10,,90,planting,9 PicAb 1 FagSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb2_2,1,2,picab2,cc,as initial state,clear cut,9 PicAb 1 LarDe,explicit,PicAb 0.90; LarDe 0.10,,90,planting,9 PicAb 1 LarDe,PICUS,1.0,10.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb4_1,2,1,picab4,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,PICUS,1.0,4.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb4_1,1,1,picab4,cc,as initial state,clear cut,9 PicAb 1 FagSy,explicit,PicAb 0.90; FagSy 0.10,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,4.0
+AT,AT_am_prescriptions.xlsx,AM1_MIX05_1,1,1,mix05,cc,as initial state,clear cut,8 PicAb 2 AcePs,explicit,PicAb 0.80; AcePs 0.20,,80,planting,8 PicAb 2 AcePs,PICUS,1.0,2.0
+AT,AT_am_prescriptions.xlsx,AM1_CONBLS02_1,1,1,conbls02,cc,as initial state,clear cut,9 PicAb 1 AcePs,explicit,PicAb 0.90; AcePs 0.10,,80,planting,9 PicAb 1 AcePs,PICUS,1.0,8.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-PinSy_1,1,1,picabpinsy,cc,as initial state,clear cut,7 PicAb 3 PinSy,explicit,PicAb 0.70; PinSy 0.30,,80,planting,7 PicAb 3 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_MIX01_1,1,1,mix01,cc,as initial state,clear cut,8 PicAb 2 AcePs,explicit,PicAb 0.80; AcePs 0.20,,80,planting,8 PicAb 2 AcePs,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-AbiAl_1,1,1,picababial,cc,as initial state,clear cut,7 PicAb 3 AbiAl,explicit,PicAb 0.70; AbiAl 0.30,,70,planting,7 PicAb 3 AbiAl,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-FagSy_1,1,1,picabfagsy,cc,as initial state,clear cut,7 PicAb 3 FagSy,explicit,PicAb 0.70; FagSy 0.30,,70,planting,7 PicAb 3 FagSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb-LarDe_1,1,1,picablarde,cc,as initial state,clear cut,7 PicAb 3 LarDe,explicit,PicAb 0.70; LarDe 0.30,,70,planting,7 PicAb 3 LarDe,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb5_1,1,1,picab5,cc,as initial state,clear cut,8 PicAb 1 AbiAl 1 PinSy,explicit,PicAb 0.80; AbiAl 0.10; PinSy 0.10,,70,planting,8 PicAb 1 AbiAl 1 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb3_1,1,1,picab3,cc,as initial state,clear cut,9 PicAb 1 FagSy,explicit,PicAb 0.90; FagSy 0.10,,70,planting,9 PicAb 1 FagSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb2_1,1,1,picab2,cc,as initial state,clear cut,9 PicAb 1 LarDe,explicit,PicAb 0.90; LarDe 0.10,,70,planting,9 PicAb 1 LarDe,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb1_1,1,1,picab1,cc,as initial state,clear cut,10 PicAb,explicit,PicAb 1.00,,70,planting,10 PicAb,PICUS,1.0,9.0
+AT,AT_am_prescriptions.xlsx,AM1_PicAb1_2,1,2,picab1,cc,as initial state,clear cut,10 PicAb,explicit,PicAb 1.00,,80,planting,10 PicAb,PICUS,1.0,75.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-LarDe_1,2,1,picablarde,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-AbiAl_1,2,1,picababial,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb5_1,2,1,picab5,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_MIX05_1,2,1,mix05,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,80,planting,9 PseMe 1 TilCo,PICUS,1.0,2.0
+AT,AT_am_prescriptions.xlsx,AM2_CONBLS02_1,2,1,conbls02,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,80,planting,9 PseMe 1 TilCo,PICUS,1.0,8.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-PinSy_1,2,1,picabpinsy,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,80,planting,9 PseMe 1 TilCo,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_MIX01_1,2,1,mix01,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,80,planting,9 PseMe 1 TilCo,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb_FagSy_1,2,1,picabfagsy,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb3_1,2,1,picab3,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb2_1,2,1,picab2,cc,as initial state,clear cut,10 PseMe,explicit,DouFi 1.00,,70,planting,10 PseMe,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb1_1,2,1,picab1,cc,as initial state,clear cut,10 PseMe,explicit,DouFi 1.00,,70,planting,10 PseMe,PICUS,1.0,9.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-LarDe_2,2,2,picablarde,sc,as initial state,strip cut,6 PicAb 1 FagSy 3 LarDe ,explicit,PicAb 0.60; LarDe 0.30; FagSy 0.10,,80,planting & natural regeneration,6 PicAb 1 FagSy 3 LarDe ,PICUS,1.0,6.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-AbiAl_2,2,2,picababial,sc,as initial state,strip cut,7 PicAb 1 FagSy 2 AbiAl,explicit,PicAb 0.70; AbiAl 0.20; FagSy 0.10,,80,planting & natural regeneration,7 PicAb 1 FagSy 2 AbiAl,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM3_PicAb-PinSy_2,3,2,picabpinsy,sc,as initial state,strip cut,7 PicAb 3 PinSy,explicit,PicAb 0.70; PinSy 0.30,,85,planting & natural regeneration,7 PicAb 3 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM3_CON01_2,3,2,con01,sc,as initial state,strip cut,5 PicAb 3 LarDe 2 PinSy,explicit,PicAb 0.50; LarDe 0.30; PinSy 0.20,,85,planting & natural regeneration,5 PicAb 3 LarDe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-PinSy_2,2,2,picabpinsy,sc,as initial state,strip cut,5 PicAb 3 LarDe 2 PinSy,explicit,PicAb 0.50; LarDe 0.30; PinSy 0.20,,85,planting & natural regeneration,5 PicAb 3 LarDe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_CON01_2,2,2,con01,sc,as initial state,strip cut,5 PicAb 3 LarDe 2 PinSy,explicit,PicAb 0.50; LarDe 0.30; PinSy 0.20,,85,planting & natural regeneration,5 PicAb 3 LarDe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_MIX05_2,2,2,mix05,sc,as initial state,strip cut,7 PicAb 1 AcePs 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; AcePs 0.10,,85,planting & natural regeneration,7 PicAb 1 AcePs 2 LarDe ,PICUS,1.0,17.0
+AT,AT_am_prescriptions.xlsx,AM2_CONBLS02_2,2,2,conbls02,sc,as initial state,strip cut,7 PicAb 1 AcePs 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; AcePs 0.10,,85,planting & natural regeneration,7 PicAb 1 AcePs 2 LarDe ,PICUS,1.0,21.0
+AT,AT_am_prescriptions.xlsx,AM2_MIX01_2,2,2,mix01,sc,as initial state,strip cut,7 PicAb 1 AcePs 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; AcePs 0.10,,85,planting & natural regeneration,7 PicAb 1 AcePs 2 LarDe ,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb-Fagsy_2,2,2,picabfagsy,sc,as initial state,strip cut,7 PicAb 1 FagSy 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; FagSy 0.10,,70,planting & natural regeneration,7 PicAb 1 FagSy 2 LarDe ,PICUS,1.0,16.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb4_2,2,2,picab4,sc,as initial state,strip cut,7 PicAb 1 FagSy 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; FagSy 0.10,,80,planting & natural regeneration,7 PicAb 1 FagSy 2 LarDe ,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb3_2,2,2,picab3,sc,as initial state,strip cut,7 PicAb 1 FagSy 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; FagSy 0.10,,80,planting & natural regeneration,7 PicAb 1 FagSy 2 LarDe ,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb2_2,2,2,picab2,sc,as initial state,strip cut,7 PicAb 1 (FagSy&AcePs) 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; FagSy 0.05; AcePs 0.05,FagSy/AcePs split equally,70,planting & natural regeneration,7 PicAb 1 (FagSy&AcePs) 2 LarDe ,PICUS,1.0,10.0
+AT,AT_am_prescriptions.xlsx,AM2_PicAb1_2,2,2,picab1,sc,as initial state,strip cut,7 PicAb 1 (FagSy&AcePs) 2 LarDe ,explicit,PicAb 0.70; LarDe 0.20; FagSy 0.05; AcePs 0.05,FagSy/AcePs split equally,70,planting & natural regeneration,7 PicAb 1 (FagSy&AcePs) 2 LarDe ,PICUS,1.0,75.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb1_1,4,1,picab1,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,PICUS,1.0,9.0
+AT,AT_am_prescriptions.xlsx,AM3_CONBLS02_2,3,2,conbls02,scsw,as initial state,strip-shelterwood,6 PicAb 2 FagSy 2 AcePs,explicit,PicAb 0.60; FagSy 0.20; AcePs 0.20,,85,planting & natural regeneration,,PICUS,1.0,21.0
+AT,AT_am_prescriptions.xlsx,AM3_MIX05_2,3,2,mix05,scsw,as initial state,strip-shelterwood,5 PicAb 2 FagSy 3 AcePs,explicit,PicAb 0.50; AcePs 0.30; FagSy 0.20,,85,planting & natural regeneration,,PICUS,1.0,19.0
+AT,AT_am_prescriptions.xlsx,AM3_MIX01_2,3,2,mix01,scsw,as initial state,strip-shelterwood,5 PicAb 2 FagSy 3 AcePs,explicit,PicAb 0.50; AcePs 0.30; FagSy 0.20,,85,planting & natural regeneration,,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-LarDe_2,4,2,picablarde,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.10,,80,planting & natural regeneration,,PICUS,1.0,6.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-PinSy_1,4,1,picabpinsy,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb2_1,4,1,picab2,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb4_2,4,2,picab4,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.10,,70,planting & natural regeneration,,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-AbiAl_2,4,2,picababial,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.10,,75,planting & natural regeneration,,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_CON01_2,4,2,con01,scsw,as initial state,strip-shelterwood,4 PicAb 2 AcePs 3 LarDe 1 PinSy,explicit,PicAb 0.40; LarDe 0.30; AcePs 0.20; PinSy 0.10,,90,planting & natural regeneration,,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_MIX05_2,4,2,mix05,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AcePs 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AcePs 0.20; FagSy 0.10,,90,planting & natural regeneration,,PICUS,1.0,17.0
+AT,AT_am_prescriptions.xlsx,AM4_CONBLS02_2,4,2,conbls02,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AcePs 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AcePs 0.20; FagSy 0.10,,90,planting & natural regeneration,,PICUS,1.0,21.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-PinSy_2,4,2,picabpinsy,scsw,as initial state,strip-shelterwood,4 PicAb 2 AcePs 3 LarDe 1 PinSy,explicit,PicAb 0.40; LarDe 0.30; AcePs 0.20; PinSy 0.10,,90,planting & natural regeneration,,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_MIX01_2,4,2,mix01,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AcePs 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AcePs 0.20; FagSy 0.10,,90,planting & natural regeneration,,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-FagSy_2,4,2,picabfagsy,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.10,,75,planting & natural regeneration,,PICUS,1.0,16.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb3_2,4,2,picab3,scsw,as initial state,strip-shelterwood,4 PicAb 1 FagSy 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.10,,75,planting & natural regeneration,,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb2_2,4,2,picab2,scsw,as initial state,strip-shelterwood,4 PicAb 1 (FagSy&AcePs) 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.05; AcePs 0.05,FagSy/AcePs split equally,70,planting & natural regeneration,,PICUS,1.0,10.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-AbiAl_1,4,1,picababial,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,80,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-FagSy_1,4,1,picabfagsy,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb-LarDe_1,4,1,picablarde,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,80,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_MIX05_1,4,1,mix05,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,90,planting,6 QueRo 2 CarBe 2 PinSy,PICUS,1.0,2.0
+AT,AT_am_prescriptions.xlsx,AM4_CONBLS02_1,4,1,conbls02,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,90,planting,6 QueRo 2 CarBe 2 PinSy,PICUS,1.0,8.0
+AT,AT_am_prescriptions.xlsx,AM4_MIX01_1,4,1,mix01,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,90,planting,6 QueRo 2 CarBe 2 PinSy,PICUS,1.0,7.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb5_1,4,1,picab5,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb4_1,4,1,picab4,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,PICUS,1.0,4.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb3_1,4,1,picab3,sw,as initial state,shelterwood,6 QueRo 2 CarBe 2 PinSy,explicit,QueRo 0.60; CarBe 0.20; PinSy 0.20,,70,planting,6 QueRo 2 CarBe 2 PinSy,,0.0,0.0
+AT,AT_am_prescriptions.xlsx,AM4_PicAb1_2,4,2,picab1,scsw,as initial state,strip-shelterwood,4 PicAb 1 (FagSy&AcePs) 2 AbiAl 3 LarDe,explicit,PicAb 0.40; LarDe 0.30; AbiAl 0.20; FagSy 0.05; AcePs 0.05,FagSy/AcePs split equally,70,planting & natural regeneration,,PICUS,1.0,75.0
+BE,BE_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,PICUS,1.0,6.0
+BE,BE_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,PICUS,1.0,29.0
+BE,BE_am_prescriptions.xlsx,AM1_1_GSC,1,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,90,Natural (& Planting),as initial state,,0.0,0.0
+BE,BE_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,80,natural regeneration,as initial state,,0.0,0.0
+BE,BE_am_prescriptions.xlsx,AM2_1_SC90,2,1,sc90,sc,as initial state,strip cut,9 PseuMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,80,natural regeneration,9 PseuMe 1 TilCo,,0.0,0.0
+BE,BE_am_prescriptions.xlsx,AM2_1_GSC_FagSy,2,1,gscfagsy,gsc,as initial state,Group Selection Cut,4 QueCe 1 CarpBe 2 FagSy 2 PinSy,explicit,QueCe 0.44; FagSy 0.22; PinSy 0.22; CarBe 0.11,"parts sum to 9, normalised",90,Natural (& Planting),4 QueCe 1 CarpBe 2 FagSy 2 PinSy,PICUS,1.0,29.0
+BE,BE_am_prescriptions.xlsx,AM2_1_GSC_PinSy,2,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 CarpBe 4 PinNi,explicit,QueCe 0.40; PinNi 0.40; CarBe 0.20,,80,Natural (& Planting),4 QueCe 2 CarpBe 4 PinNi,PICUS,1.0,1.0
+BE,BE_am_prescriptions.xlsx,AM2_2_GSC,2,2,gsc,gsc,as initial state,Group Selection Cut,4 PicAb 3 FagSy 2 AbiAl 1 PinSy,explicit,PicAb 0.40; FagSy 0.30; AbiAl 0.20; PinSy 0.10,,90,Natural (& Planting),4 PicAb 3 FagSy 2 AbiAl 1 PinSy,,0.0,0.0
+BE,BE_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,35.0
+BE,BE_am_prescriptions.xlsx,AM3_2_GSC,3,2,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,,0.0,0.0
+BE,BE_am_prescriptions.xlsx,AM4_1_GSCPicAb,4,1,gscpicab,gsc,as initial state,Group Selection Cut,4QuePe 2 TilCo 4PinSy,explicit,QuePe 0.40; PinSy 0.40; TilCo 0.20,,90,Natural (& Planting),4QuePe 2 TilCo 4PinSy,PICUS,1.0,5.0
+BE,BE_am_prescriptions.xlsx,AM4_1_GSC_PinSy,4,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 CarpBe 4 PinNi,explicit,QueCe 0.40; PinNi 0.40; CarBe 0.20,,90,Natural (& Planting),4 QueCe 2 CarpBe 4 PinNi,PICUS,1.0,1.0
+BE,BE_am_prescriptions.xlsx,AM4_1_GSCFagSy,4,1,gscfagsy,gsc,as initial state,Group Selection Cut,6 QuePe 3 TilCo 1FagSy,explicit,QuePe 0.60; TilCo 0.30; FagSy 0.10,,90,Natural (& Planting),6 QuePe 3 TilCo 1FagSy,PICUS,1.0,29.0
+BE,BE_am_prescriptions.xlsx,AM4_2_GSC,4,2,gsc,gsc,as initial state,Group Selection Cut,4 PicAb 3 FagSy 2 LarDe 1 AbiAl ,explicit,PicAb 0.40; FagSy 0.30; LarDe 0.20; AbiAl 0.10,,90,Natural (& Planting),4 PicAb 3 FagSy 2 LarDe 1 AbiAl ,,0.0,0.0
+BG,BG_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,"CMCC, PICUS",2.0,30.0
+BG,BG_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,"CMCC, PICUS",2.0,34.0
+BG,BG_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,9 CedLi 1 Acer tat.,explicit,CedLi 0.90; AceTa 0.10,,80,natural regeneration,9 CedLi 1 Acer tat.,CMCC,1.0,1.0
+BG,BG_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,"CMCC, PICUS",2.0,11.0
+BG,BG_am_prescriptions.xlsx,AM2_1_SC,2,1,sc,sc,as initial state,strip cut,9 CedLi 1 Acer tat.,explicit,CedLi 0.90; AceTa 0.10,,80,natural regeneration,9 CedLi 1 Acer tat.,"CMCC, PICUS",2.0,64.0
+BG,BG_am_prescriptions.xlsx,AM2_2_SCSW,2,2,scsw,scsw,as initial state,strip-shelterwood,5 PicAb 3 LarDe 2 FagSy,explicit,PicAb 0.50; LarDe 0.30; FagSy 0.20,,80,planting & natural regeneration,,"CMCC, PICUS",2.0,12.0
+BG,BG_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,"CMCC, PICUS",2.0,64.0
+BG,BG_am_prescriptions.xlsx,AM3_2_GSC,3,2,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,"CMCC, PICUS",2.0,12.0
+BG,BG_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,7 QuePu/QueFr 2 TilCo,explicit,QuePu 0.39; QueFr 0.39; TilCo 0.22,"QuePu/QueFr split equally; parts sum to 9, normalised",80,Natural (& Planting),7 QuePu/QueFr 2 TilCo,"CMCC, PICUS",2.0,64.0
+BG,BG_am_prescriptions.xlsx,AM4_1_GSC_PinSy,4,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QuePu/QueFr 2 CarpBe 4 /PinNi,explicit,PinNi 0.40; QuePu 0.20; QueFr 0.20; CarBe 0.20,QuePu/QueFr split equally,80,Natural (& Planting),4 QuePu/QueFr 2 CarpBe 4 /PinNi,"CMCC, PICUS",2.0,11.0
+BG,BG_am_prescriptions.xlsx,AM4_2_GSC,4,2,gsc,gsc,as initial state,Group Selection Cut,6 FagSy 3 PicAb 1 PinSy ,explicit,FagSy 0.60; PicAb 0.30; PinSy 0.10,,80,Natural (& Planting),6 FagSy 3 PicAb 1 PinSy ,CMCC,1.0,1.0
+CZ,CZ_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,PICUS,1.0,40.0
+CZ,CZ_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,196.0
+CZ,CZ_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,PICUS,1.0,10.0
+CZ,CZ_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting,7 PicAb 3 AbiAl,PICUS,1.0,36.0
+CZ,CZ_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,,0.0,0.0
+CZ,CZ_am_prescriptions.xlsx,AM2_1_CC,2,1,cc,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,PICUS,1.0,246.0
+CZ,CZ_am_prescriptions.xlsx,AM2_2_SC,2,2,sc,sc,as initial state,strip cut,6 PicAb 3 LarDe 1 AbiAl,explicit,PicAb 0.60; LarDe 0.30; AbiAl 0.10,,85,planting,6 PicAb 3 LarDe 1 AbiAl,PICUS,1.0,36.0
+CZ,CZ_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,246.0
+CZ,CZ_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,PICUS,1.0,36.0
+CZ,CZ_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe,explicit,PicAb 0.30; LarDe 0.30; AbiAl 0.20; FagSy 0.10; AcePs 0.10,,80,planting & natural regeneration,,PICUS,1.0,36.0
+CZ,CZ_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; AcePl 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,PICUS,1.0,246.0
+DE,DE_am_prescriptions.xlsx,AM1_1_CC90,1,1,cc90,cc,as initial state,clear cut,as initial state,initial,,,90,planting,as initial state,,0.0,0.0
+DE,DE_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,,0.0,0.0
+DE,DE_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,616.0
+DE,DE_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,PICUS,1.0,408.0
+DE,DE_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting,7 PicAb 3 AbiAl,PICUS,1.0,22.0
+DE,DE_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,PICUS,1.0,2.0
+DE,DE_am_prescriptions.xlsx,AM2_1_CC,2,1,cc,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,PICUS,1.0,1024.0
+DE,DE_am_prescriptions.xlsx,AM2_2_SC,2,2,sc,sc,as initial state,strip cut,6 PicAb 3 LarDe 1 AbiAl,explicit,PicAb 0.60; LarDe 0.30; AbiAl 0.10,,85,planting,6 PicAb 3 LarDe 1 AbiAl,PICUS,1.0,24.0
+DE,DE_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,1024.0
+DE,DE_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,PICUS,1.0,24.0
+DE,DE_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe,explicit,PicAb 0.30; LarDe 0.30; AbiAl 0.20; FagSy 0.10; AcePs 0.10,,80,planting & natural regeneration,,PICUS,1.0,24.0
+DE,DE_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; AcePl 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,PICUS,1.0,1024.0
+DK,DK_am_prescriptions.xlsx,AM1_1_CC90,1,1,cc90,cc,as initial state,clear cut,as initial state,initial,,,90,planting,as initial state,,0.0,0.0
+DK,DK_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,11.0
+DK,DK_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,,0.0,0.0
+DK,DK_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,,0.0,0.0
+DK,DK_am_prescriptions.xlsx,AM2_1_CCPicAb,2,1,ccpicab,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,PICUS,1.0,11.0
+DK,DK_am_prescriptions.xlsx,AM2_1_SW100FagSy,2,1,sw100fagsy,sw,as initial state,shelterwood,8 QuePe 2 TilCo,explicit,QuePe 0.80; TilCo 0.20,,90,natural regeneration,8 QuePe 2 TilCo,,0.0,0.0
+DK,DK_am_prescriptions.xlsx,AM2_1_GSCPinSy,2,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QuePe 1TilCo 5PinSy,explicit,PinSy 0.50; QuePe 0.40; TilCo 0.10,,90,Natural (& Planting),4 QuePe 1TilCo 5PinSy,,0.0,0.0
+DK,DK_am_prescriptions.xlsx,AM3_1_GSCPicAb,3,1,gscpicab,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,11.0
+DK,DK_am_prescriptions.xlsx,AM3_1_GSC120,3,1,gsc120,gsc,as initial state,Group Selection Cut,as initial state,initial,,,90,Natural (& Planting),as initial,,0.0,0.0
+DK,DK_am_prescriptions.xlsx,AM4_1_GSC120,4,1,gsc120,gsc,as initial state,Group Selection Cut,5 QuePe 2 TilCo 3 PinSy ,explicit,QuePe 0.50; PinSy 0.30; TilCo 0.20,,90,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,PICUS,1.0,11.0
+DK,DK_am_prescriptions.xlsx,AM4_1_GSCPinSy,4,1,gscpinsy,gsc,as initial state,Group Selection Cut,5 QuePe 2 TilCo 3 PinSy ,explicit,QuePe 0.50; PinSy 0.30; TilCo 0.20,,90,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_1_CC90,1,1,cc90,cc,as initial state,clear cut,as initial state,initial,,,90,planting,as initial state,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_1_CC60,1,1,cc60,cc,as initial state,clear cut,as initial state,initial,,,60,planting,as initial state,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting (7 PicAb 3 BetSp),7 PicAb 3 BetSp.,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM2_1_SW,2,1,sw,cc,as initial state,clear cut,4 PicAb 4 PinSy 2 TilCo,explicit,PicAb 0.40; PinSy 0.40; TilCo 0.20,,80,planting,4 PicAb 4 PinSy 2 TilCo,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM2_2_GSC,2,2,gsc,gsc,as initial state,Group Selection Cut,6 PicAb 2 PinSy 2 FagSy,explicit,PicAb 0.60; PinSy 0.20; FagSy 0.20,,80,Natural & Planting,6 PicAb 2 PinSy 2 FagSy,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 TilCo 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; TilCo 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 TilCo 3 PinSy ,,0.0,0.0
+EE,EE_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 2 FagSy 2 TilCo 1 AbiAl 2 PinSy,explicit,PicAb 0.30; FagSy 0.20; TilCo 0.20; PinSy 0.20; AbiAl 0.10,,80,planting & natural regeneration,,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM3_1_Qu_SS,3,1,quss,sw,as initial state,Shelterwood ,as initial state,initial,,,70,natural,as initial state,CMCC,1.0,275.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_SS,4,1,quss,sw,as initial state,Shelterwood ,5 BetPu 2 QuIlex 3 QuePu,explicit,BetPu 0.50; QuePu 0.30; QueIl 0.20,,70,planting & natural regeneration,5 BetPu 2 QuIlex 3 QuePu,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_SS_02,4,1,quss02,sw,as initial state,Shelterwood ,5 QueRo 5 QuePu,explicit,QueRo 0.50; QuePu 0.50,,70,planting & natural regeneration,5 QueRo 5 QuePu,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_SS_03,4,1,quss03,sw,as initial state,Shelterwood ,10 QuePu,explicit,QuePu 1.00,,70,planting & natural regeneration,10 QuePu,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_SS_04,4,1,quss04,sw,as initial state,Shelterwood ,7 QuePu 3 BetPu ,explicit,QuePu 0.70; BetPu 0.30,,70,planting & natural regeneration,7 QuePu 3 BetPu ,CMCC,1.0,75.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_SS_05,4,1,quss05,sw,as initial state,Shelterwood ,7 QueRo 3 QuePu,explicit,QueRo 0.70; QuePu 0.30,,70,planting & natural regeneration,7 QueRo 3 QuePu,CMCC,1.0,1.0
+ES,ES_am_prescriptions.xlsx,AM1_1_Qu_Cop,1,1,qucop,sw,as initial state,Coppice to Shelterwood ,as initial state,initial,,,20,natural,as initial state,CMCC,1.0,151.0
+ES,ES_am_prescriptions.xlsx,AM2_1_Qu_Cop,2,1,qucop,sw,as initial state,Coppice to Shelterwood ,5 QueRo 5 QuePu,explicit,QueRo 0.50; QuePu 0.50,,20,planting & natural regeneration,5 QueRo 5 QuePu,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM2_1_Qu_Cop_02,2,1,qucop02,sw,as initial state,Coppice to Shelterwood ,7 QueRo 3 QuePu,explicit,QueRo 0.70; QuePu 0.30,,20,planting & natural regeneration,7 QueRo 3 QuePu,CMCC,1.0,1.0
+ES,ES_am_prescriptions.xlsx,AM3_1_Qu_Cop,3,1,qucop,sw,as initial state,Conversion to Shelterwood ,as initial state,initial,,,20,natural,as initial state,CMCC,1.0,151.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_Cop,4,1,qucop,sw,as initial state,Coppice to Shelterwood ,5 QueRo 5 QuePu,explicit,QueRo 0.50; QuePu 0.50,,20,planting & natural regeneration,5 QueRo 5 QuePu,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM4_1_Qu_Cop_02,4,1,qucop02,sw,as initial state,Coppice to Shelterwood ,7 QueRo 3 QuePu,explicit,QueRo 0.70; QuePu 0.30,,20,planting & natural regeneration,7 QueRo 3 QuePu,CMCC,1.0,1.0
+ES,ES_am_prescriptions.xlsx,AM1_1_Gen_CC,1,1,gencc,cc,as initial state,clear cut,as initial state,initial,,,80,planting,as initial state,CMCC,1.0,18.0
+ES,ES_am_prescriptions.xlsx,AM2_1_Gen_CC,2,1,gencc,cc,as initial state,clear cut,3 QuePu 7 CasSa,explicit,CasSa 0.70; QuePu 0.30,,80,planting,3 QuePu 7 CasSa,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM3_1_CON-BLS_GSC,3,1,conblsgsc,sw,as initial state,shelterwood,as initial state,initial,,,90,planting/natural,as initial state,CMCC,1.0,59.0
+ES,ES_am_prescriptions.xlsx,AM4_1_CON-BLS_GSC,4,1,conblsgsc,sw,as initial state,shelterwood,4 PinMed 6 QuePu ,explicit,QuePu 0.60; PinMed 0.40,,90,planting & natural regeneration,4 PinMed 6 QuePu ,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM4_1_CON-BLS_GSC_02,4,1,conblsgsc02,sw,as initial state,shelterwood,7 PinMed 3 QuePu ,explicit,PinMed 0.70; QuePu 0.30,,90,planting & natural regeneration,7 PinMed 3 QuePu ,CMCC,1.0,9.0
+ES,ES_am_prescriptions.xlsx,AM4_1_CON-BLS_GSC_03,4,1,conblsgsc03,sw,as initial state,shelterwood,3 QuePu 7 CasSa,explicit,CasSa 0.70; QuePu 0.30,,90,planting & natural regeneration,,,0.0,0.0
+ES,ES_am_prescriptions.xlsx,AM1_1_PinPi_CC,1,1,pinpicc,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,CMCC,1.0,9.0
+ES,ES_am_prescriptions.xlsx,AM2_1_PinPi_CC,2,1,pinpicc,cc,as initial state,clear cut,7 PinMed 3 QuePu ,explicit,PinMed 0.70; QuePu 0.30,,70,planting,7 PinMed 3 QuePu ,CMCC,1.0,9.0
+FR,FR_am_prescriptions.xlsx,AM1_1_CC40,1,1,cc40,cc,as initial state,clear cut,as initial state,initial,,,40,planting,as initial state,PICUS,1.0,143.0
+FR,FR_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,PICUS,1.0,96.0
+FR,FR_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,PICUS,1.0,501.0
+FR,FR_am_prescriptions.xlsx,AM1_1_GSC,1,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,176.0
+FR,FR_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,80,"planting, natural regeneration",as initial state,PICUS,1.0,7.0
+FR,FR_am_prescriptions.xlsx,AM1_2_GSC,1,2,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,,0.0,0.0
+FR,FR_am_prescriptions.xlsx,AM2_1_SC90,2,1,sc90,sc,as initial state,strip cut,9 CedLi 1 Acer tat.,explicit,CedLi 0.90; AceTa 0.10,,80,natural regeneration,9 CedLi 1 Acer tat.,PICUS,1.0,293.0
+FR,FR_am_prescriptions.xlsx,AM2_1_GSC_PinSy,2,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 CarpBe 4 PinNi,explicit,QueCe 0.40; PinNi 0.40; CarBe 0.20,,80,Natural (& Planting),4 QueCe 2 CarpBe 4 PinNi,PICUS,1.0,623.0
+FR,FR_am_prescriptions.xlsx,AM2_2_GSC,2,2,gsc,gsc,as initial state,Group Selection Cut,4 PicAb 3 FagSy 2 AbiAl 1 PinSy,explicit,PicAb 0.40; FagSy 0.30; AbiAl 0.20; PinSy 0.10,,80,Natural (& Planting),4 PicAb 3 FagSy 2 AbiAl 1 PinSy,PICUS,1.0,7.0
+FR,FR_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,2.0,916.0
+FR,FR_am_prescriptions.xlsx,AM3_2_GSC,3,2,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,2.0,7.0
+FR,FR_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,4 CedLi 3QueCe 2 TilCo,explicit,CedLi 0.44; QueCe 0.33; TilCo 0.22,"parts sum to 9, normalised",80,Natural (& Planting),4 CedLi 3QueCe 2 TilCo,PICUS,1.0,265.0
+FR,FR_am_prescriptions.xlsx,AM4_1_GSC_PinSy,4,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 CarpBe 4 PinNi,explicit,QueCe 0.40; PinNi 0.40; CarBe 0.20,,80,Natural (& Planting),4 QueCe 2 CarpBe 4 PinNi,PICUS,1.0,508.0
+FR,FR_am_prescriptions.xlsx,AM4_1_GSC_QuePu,4,1,gscquepu,gsc,as initial state,Group Selection Cut,7 QuePu 3 TilCo,explicit,QuePu 0.70; TilCo 0.30,,80,Natural (& Planting),7 QuePu 3 TilCo,PICUS,1.0,143.0
+FR,FR_am_prescriptions.xlsx,AM4_2_GSC,4,2,gsc,gsc,as initial state,Group Selection Cut,4 PicAb 3 FagSy 2 LarDe 1 PinSy ,explicit,PicAb 0.40; FagSy 0.30; LarDe 0.20; PinSy 0.10,,80,Natural (& Planting),4 PicAb 3 FagSy 2 LarDe 1 PinSy ,PICUS,1.0,3.0
+HU,HU_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,70,natural regeneration,as initial,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM2_1_GSC,2,1,gsc,gsc,as initial state,GSC,6 QueCe 1 TilCo 3PinSy,explicit,QueCe 0.60; PinSy 0.30; TilCo 0.10,,80,Natural (& Planting),6 QueCe 1 TilCo 3PinSy,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM2_2_GSC,2,2,gsc,gsc,as initial state,GSC,6 FagSy 1 QueCe 3PinSy,explicit,FagSy 0.60; PinSy 0.30; QueCe 0.10,,80,Natural (& Planting),6 QueCe 1 TilCo 3PinSy,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM3_2_GSC,3,2,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,7 QueCe 2 TilCo 1 PinSy,explicit,QueCe 0.70; TilCo 0.20; PinSy 0.10,,80,Natural (& Planting),7 QueCe 2 TilCo 1 PinSy,,0.0,0.0
+HU,HU_am_prescriptions.xlsx,AM4_2_GSC,4,2,gsc,gsc,as initial state,Group Selection Cut,6 FagSy 3 QueCe 1 PinSy ,explicit,FagSy 0.60; QueCe 0.30; PinSy 0.10,,80,Natural (& Planting),6 FagSy 3 QueCe 1 PinSy ,,0.0,0.0
+IT,IT_am_prescriptions.xlsx,AM1_1_FagSy_SS,1,1,fagsyss,sw,as initial state,shelterwood,as initial state,initial,,,65,natural,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM2_1_FagSy_SS,2,1,fagsyss,sw,as initial state,shelterwood,6 FagSy 4 AceSp,explicit,FagSy 0.60; AceSp 0.40,,65,Natural/Planting,6 FagSy 4 AceSp,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM1_2_FagSy_SS,1,2,fagsyss,sw,as initial state,shelterwood,as initial state,initial,,,70,natural,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM2_2_FagSy_SS,2,2,fagsyss,sw,as initial state,shelterwood,6 FagSy 4 AceSp,explicit,FagSy 0.60; AceSp 0.40,,70,Natural/Planting,6 FagSy 4 AceSp,CMCC,1.0,58.0
+IT,IT_am_prescriptions.xlsx,AM3_1_FagSy_SS,3,1,fagsyss,sw,as initial state,shelterwood,as initial state,initial,,,90,natural,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM3_2_FagSy_SS,3,2,fagsyss,sw,as initial state,shelterwood,as initial state,initial,,,100,natural,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM4_2_FagSy_SS,4,2,fagsyss,sw,as initial state,shelterwood,8 FagSy 2 QuePu,explicit,FagSy 0.80; QuePu 0.20,,100,Natural/Planting,8 FagSy 2 QuePu,CMCC,1.0,58.0
+IT,IT_am_prescriptions.xlsx,AM4_1_FagSy_SS,4,1,fagsyss,sw,as initial state,shelterwood,8 FagSy 2 QuePu,explicit,FagSy 0.80; QuePu 0.20,,90,Natural/Planting,8 FagSy 2 QuePu,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM2_2_BLSCON01_SS,2,2,blscon01ss,sw,as initial state,shelterwood,5 FagSy  3 CasSa 2 QuePu,explicit,FagSy 0.50; CasSa 0.30; QuePu 0.20,,70,Natural/Planting,6 FagSy 2 AceSp 1  PinMed 1 PicAb,CMCC,1.0,3.0
+IT,IT_am_prescriptions.xlsx,AM4_2_BLSCON01_SS,4,2,blscon01ss,sw,as initial state,shelterwood,5 FagSy 2 AceSp 2 QuePu  1 CasSa,explicit,FagSy 0.50; AceSp 0.20; QuePu 0.20; CasSa 0.10,,115,Natural/Planting,5 FagSy 2 AceSp 2 QuePu  1 CasSa,CMCC,1.0,3.0
+IT,IT_am_prescriptions.xlsx,AM3_2_PA_FS_AA_GSC,3,2,pafsaagsc,sw,as initial state,Shelterwood,as initial state,initial,,,100,natural,as initial state,CMCC,1.0,12.0
+IT,IT_am_prescriptions.xlsx,AM3_1_PA_FS_AA_GSC,3,1,pafsaagsc,gsc,as initial state,Group selection cut ,as initial state,initial,,,90,natural,as initial state,CMCC,1.0,110.0
+IT,IT_am_prescriptions.xlsx,AM4_2_PA_FS_AA_GSC,4,2,pafsaagsc,gsc,as initial state,Group selection cut ,4 FagSy 1 LarDe 1 PinNi 1 PinSy 3 QuePu,explicit,FagSy 0.40; QuePu 0.30; LarDe 0.10; PinNi 0.10; PinSy 0.10,,100,Natural/Planting,4 FagSy 1 LarDe 1 PinNi 1 PinSyl 3 QuePu,CMCC,1.0,12.0
+IT,IT_am_prescriptions.xlsx,AM4_1_PA_FS_AA_GSC,4,1,pafsaagsc,gsc,as initial state,Group selection cut ,4 FagSy 3 PinSy 3 QuePu,explicit,FagSy 0.40; PinSy 0.30; QuePu 0.30,,90,Natural/Planting,4 FagSy 1 LarDe 1 PinNi 1 PinSyl 3 QuePu,CMCC,1.0,110.0
+IT,IT_am_prescriptions.xlsx,AM1_2_FagSy_Cop2,1,2,fagsycop2,cop,as initial state,Coppice,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM1_1_FagSy_Cop2,1,1,fagsycop2,cop,as initial state,Coppice,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM2_2_FagSy_Cop2,2,2,fagsycop2,cop,as initial state,Coppice,5 FagSy 5 OstCa ,explicit,FagSy 0.50; OstCa 0.50,,30,natural/replanting,5 FagSy 5 OstCa ,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM2_1_FagSy_Cop2,2,1,fagsycop2,cop,as initial state,Coppice,5 FagSy 5 OstCa ,explicit,FagSy 0.50; OstCa 0.50,,30,natural/replanting,5 FagSy 5 OstCa ,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM3_2_FagSy_Cop2,3,2,fagsycop2,cop,as initial state,Coppice,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM3_1_FagSy_Cop2,3,1,fagsycop2,cop,as initial state,Coppice,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM4_2_FagSy_Cop2,4,2,fagsycop2,cop,as initial state,Coppice,5 FagSy 5 OstCa ,explicit,FagSy 0.50; OstCa 0.50,,30,natural/replanting,5 FagSy 5 OstCa ,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM4_1_FagSy_Cop2,4,1,fagsycop2,cop,as initial state,Coppice,5 FagSy 5 OstCa ,explicit,FagSy 0.50; OstCa 0.50,,30,Natural/Planting,5 FagSy 5 OstCa ,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM1_2_FagSy_Cop,1,2,fagsycop,sw,as initial state,Conversion to shelterwood,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM1_1_FagSy_Cop,1,1,fagsycop,sw,as initial state,Conversion to shelterwood,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM2_2_FagSy_Cop,2,2,fagsycop,sw,as initial state,Conversion to shelterwood,6 FagSy 4 AceSp  ,explicit,FagSy 0.60; AceSp 0.40,,30,Natural/Planting,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM2_1_FagSy_Cop,2,1,fagsycop,sw,as initial state,Conversion to shelterwood,4 FagSy 6 QuIlex,explicit,QueIl 0.60; FagSy 0.40,,30,Natural/Planting,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM3_2_FagSy_Cop,3,2,fagsycop,sw,as initial state,Conversion to shelterwood,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM3_1_FagSy_Cop,3,1,fagsycop,sw,as initial state,Conversion to shelterwood,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM4_1_FagSy_Cop,4,1,fagsycop,sw,as initial state,Conversion to shelterwood,3 FagSy 3 AceSp 4 QuIlex  ,explicit,QueIl 0.40; FagSy 0.30; AceSp 0.30,,30,Natural/Planting,3 FagSy 3 Acesp 4 QuIlex,CMCC,1.0,236.0
+IT,IT_am_prescriptions.xlsx,AM4_2_FagSy_Cop,4,2,fagsycop,sw,as initial state,Conversion to shelterwood,6 FagSy 4 AceSp  ,explicit,FagSy 0.60; AceSp 0.40,,30,Natural/Planting,6 FagSy 4 Acesp,CMCC,1.0,61.0
+IT,IT_am_prescriptions.xlsx,AM1_1_Qu_SS,1,1,quss,sw,as initial state,Shelterwood ,as initial state,initial,,,70,natural,as initial state,CMCC,1.0,406.0
+IT,IT_am_prescriptions.xlsx,AM2_1_Qu_SS,2,1,quss,sw,as initial state,Shelterwood ,4 QuePu 6 QueCe,explicit,QueCe 0.60; QuePu 0.40,,70,Natural/Planting,4 QuePu 6 QueCe,CMCC,1.0,291.0
+IT,IT_am_prescriptions.xlsx,AM3_1_Qu_SS,3,1,quss,sw,as initial state,Shelterwood ,as initial state,initial,,,70,natural,as initial state,CMCC,1.0,406.0
+IT,IT_am_prescriptions.xlsx,AM4_1_Qu_SS,4,1,quss,sw,as initial state,Shelterwood ,4 QuePu 6 QueCe,explicit,QueCe 0.60; QuePu 0.40,,70,Natural/Planting,4 QuePu 6 QueCe,CMCC,1.0,291.0
+IT,IT_am_prescriptions.xlsx,AM1_1_Qu_Cop,1,1,qucop,sw,as initial state,Coppice to Shelterwood ,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,406.0
+IT,IT_am_prescriptions.xlsx,AM2_1_Qu_Cop,2,1,qucop,sw,as initial state,Coppice to Shelterwood ,4 QuePu 6 QueCe,explicit,QueCe 0.60; QuePu 0.40,,30,Natural/Planting,4 QuePu 6 QueCe,CMCC,1.0,291.0
+IT,IT_am_prescriptions.xlsx,AM3_1_Qu_Cop,3,1,qucop,sw,as initial state,Conversion to Shelterwood ,as initial state,initial,,,30,natural,as initial state,CMCC,1.0,406.0
+IT,IT_am_prescriptions.xlsx,AM4_1_Qu_Cop,4,1,qucop,sw,as initial state,Coppice to Shelterwood ,4 QuePu 6 QueCe,explicit,QueCe 0.60; QuePu 0.40,,30,Natural/Planting,4 QuePu 6 QueCe,CMCC,1.0,291.0
+IT,IT_am_prescriptions.xlsx,AM1_1_PicAb_CC,1,1,picabcc,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,CMCC,1.0,8.0
+IT,IT_am_prescriptions.xlsx,AM2_1_PicAb_CC,2,1,picabcc,cc,as initial state,clear cut,3 AbiAl 7 DouFi,explicit,DouFi 0.70; AbiAl 0.30,,70,planting,3 AbiAl 7 DouFi,CMCC,1.0,8.0
+IT,IT_am_prescriptions.xlsx,AM3_1_PicAb_GSC,3,1,picabgsc,gsc,as initial state,Group selection cut ,as initial state,initial,,,70,natural regeneration,as initial state,CMCC,1.0,53.0
+IT,IT_am_prescriptions.xlsx,AM4_1_PicAb_GSC,4,1,picabgsc,gsc,as initial state,Group selection cut ,4 AbiAl 2 PinSyl 4 FasSyl,explicit,AbiAl 0.40; FagSy 0.40; PinSy 0.20,,70,Natural/Planting,4 AbiAl 2 PinSyl 4 FasSyl,CMCC,1.0,53.0
+IT,IT_am_prescriptions.xlsx,AM1_2_PicAb_CC,1,2,picabcc,cc,as initial state,clear cut,as initial state,initial,,,80,planting,as initial state,,0.0,0.0
+IT,IT_am_prescriptions.xlsx,AM2_2_PicAb_CC,2,2,picabcc,cc,as initial state,clear cut,1 PicAb 6 AbiAl 3 LarDe,explicit,AbiAl 0.60; LarDe 0.30; PicAb 0.10,,80,planting,1 PicAb 6 AbiAl 3 LarDe,,0.0,0.0
+IT,IT_am_prescriptions.xlsx,AM3_2_PicAb_GSC,3,2,picabgsc,gsc,as initial state,Group selection cut ,as initial state,initial,,,80,natural regeneration,as initial state,CMCC,1.0,20.0
+IT,IT_am_prescriptions.xlsx,AM4_2_PicAb_GSC,4,2,picabgsc,gsc,as initial state,Group selection cut ,4 AbiAl 2 PicAb 4 FasSyl,explicit,AbiAl 0.40; FagSy 0.40; PicAb 0.20,,80,Natural/Planting,4 AbiAl 2 PicAb 4 FasSyl,CMCC,1.0,20.0
+LT,LT_am_prescriptions.xlsx,AM1_1_CC90,1,1,cc90,cc,as initial state,clear cut,as initial state,initial,,,90,planting,as initial state,PICUS,1.0,7.0
+LT,LT_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,,0.0,0.0
+LT,LT_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,16.0
+LT,LT_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,,0.0,0.0
+LT,LT_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting,7 PicAb 3 AbiAl,,0.0,0.0
+LT,LT_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,,0.0,0.0
+LT,LT_am_prescriptions.xlsx,AM2_1_SW,2,1,sw,cc,as initial state,clear cut,6 PicAb 2 PinSy 2 TilCo,explicit,PicAb 0.60; PinSy 0.20; TilCo 0.20,,70,planting,6 PicAb 2 PinSy 2 TilCo,PICUS,1.0,23.0
+LT,LT_am_prescriptions.xlsx,AM2_2_GSC,2,2,gsc,gsc,as initial state,Group Selection Cut,6 PicAb 2 PinSy 2 FagSy,explicit,PicAb 0.60; PinSy 0.20; FagSy 0.20,,80,Natural & Planting,6 PicAb 2 PinSy 2 FagSy,,0.0,0.0
+LT,LT_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,23.0
+LT,LT_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,,0.0,0.0
+LT,LT_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 TilCo 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; TilCo 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 TilCo 3 PinSy ,PICUS,1.0,23.0
+LT,LT_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 2 FagSy 2 TilCo 1 AbiAl 2 PinSy,explicit,PicAb 0.30; FagSy 0.20; TilCo 0.20; PinSy 0.20; AbiAl 0.10,,80,planting & natural regeneration,,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM1_1_CC90,1,1,cc90,cc,as initial state,clear cut,as initial state,initial,,,90,planting,as initial state,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting,7 PicAb 3 AbiAl,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM2_1_SW,2,1,sw,cc,as initial state,clear cut,6 PicAb 2 PinSy 2 TilCo,explicit,PicAb 0.60; PinSy 0.20; TilCo 0.20,,70,planting,6 PicAb 2 PinSy 2 TilCo,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM2_2_SC,2,2,sc,cc,as initial state,clear cut,6 PicAb 2 PinSy 2 FagSy,explicit,PicAb 0.60; PinSy 0.20; FagSy 0.20,,90,planting,6 PicAb 2 PinSy 2 FagSy,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM2_2_GSC,2,2,gsc,gsc,as initial state,Group Selection Cut,6 PicAb 2 PinSy 2 FagSy,explicit,PicAb 0.60; PinSy 0.20; FagSy 0.20,,80,Natural & Planting,6 PicAb 2 PinSy 2 FagSy,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 TilCo 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; TilCo 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 TilCo 3 PinSy ,,0.0,0.0
+LV,LV_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 2 FagSy 2 TilCo 1 AbiAl 2 PinSy,explicit,PicAb 0.30; FagSy 0.20; TilCo 0.20; PinSy 0.20; AbiAl 0.10,,80,planting & natural regeneration,,,0.0,0.0
+NL,NL_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,as initial state,PICUS,1.0,29.0
+NL,NL_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,PICUS,1.0,4.0
+NL,NL_am_prescriptions.xlsx,AM1_1_GSC,1,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,90,Natural (& Planting),as initial state,,0.0,0.0
+NL,NL_am_prescriptions.xlsx,AM2_1_SC90,2,1,sc90,sc,as initial state,strip cut,9 PseMe 1 TilPl,explicit,DouFi 0.90; TilPl 0.10,,80,natural regeneration,9 PseMe 1 TilPl,PICUS,1.0,6.0
+NL,NL_am_prescriptions.xlsx,AM2_1_GSC_FagSy,2,1,gscfagsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 TilPl 4 FagSy,explicit,QueCe 0.40; FagSy 0.40; TilPl 0.20,,80,Natural (& Planting),4 QueCe 2 CarpBe 4 FagSy,PICUS,1.0,4.0
+NL,NL_am_prescriptions.xlsx,AM2_1_GSC_PinSy,2,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 TilPl 4 PinSy,explicit,QueCe 0.40; PinSy 0.40; TilPl 0.20,,80,Natural (& Planting),4 QueCe 2 CarpBe 4 PinSy,PICUS,1.0,23.0
+NL,NL_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,33.0
+NL,NL_am_prescriptions.xlsx,AM4_1_GSC_PinSy,4,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueCe 2 CarpBe 4 PinNi,explicit,QueCe 0.40; PinNi 0.40; CarBe 0.20,,80,Natural (& Planting),4 QueCe 2 CarpBe 4 PinNi,PICUS,1.0,29.0
+NL,NL_am_prescriptions.xlsx,AM4_1_GSCFagSy,4,1,gscfagsy,gsc,as initial state,Group Selection Cut,7 QuePe 3 FagSy,explicit,QuePe 0.70; FagSy 0.30,,80,Natural (& Planting),7 QuePe 3 FagSy,PICUS,1.0,4.0
+NL,NL_am_prescriptions.xlsx,AM4_1_GSCQuePe,4,1,gscquepe,gsc,as initial state,Group Selection Cut,7 QuePe 3 Tilpl,explicit,QuePe 0.70; TilPl 0.30,,80,Natural (& Planting),7 QuePe 3 Tilpl,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM1_1_CC90,1,1,cc90,cc,as initial state,clear cut,as initial state,initial,,,90,planting,as initial state,PICUS,1.0,647.0
+PL,PL_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,52.0
+PL,PL_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,PICUS,1.0,83.0
+PL,PL_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting,7 PicAb 3 AbiAl,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM2_1_CC,2,1,cc,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,PICUS,1.0,782.0
+PL,PL_am_prescriptions.xlsx,AM2_2_SC,2,2,sc,sc,as initial state,strip cut,6 PicAb 3 LarDe 1 AbiAl,explicit,PicAb 0.60; LarDe 0.30; AbiAl 0.10,,85,planting,6 PicAb 3 LarDe 1 AbiAl,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,782.0
+PL,PL_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe,explicit,PicAb 0.30; LarDe 0.30; AbiAl 0.20; FagSy 0.10; AcePs 0.10,,80,planting & natural regeneration,,,0.0,0.0
+PL,PL_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; AcePl 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,PICUS,1.0,782.0
+PT,PT_am_prescriptions.xlsx,AM2_1_Euc,2,1,euc,cc,as initial state,Short clear cut  ,7 EucSp 3 PinMed,explicit,EucSp 0.70; PinMed 0.30,,15,planting,7 EucSp 3 PinMed,CMCC,1.0,6.0
+PT,PT_am_prescriptions.xlsx,AM3_1_Euc,3,1,euc,cc,as initial state,clear cut,as initial state,initial,,,15,planting,as initial state,CMCC,1.0,6.0
+PT,PT_am_prescriptions.xlsx,AM4_1_Euc,4,1,euc,sw,as initial state,shelterwood,7 EucSp 3 PinMed,explicit,EucSp 0.70; PinMed 0.30,,15,planting,7 EucSp 3 PinMed,CMCC,1.0,6.0
+RO,RO_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,49.0
+RO,RO_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,PICUS,1.0,59.0
+RO,RO_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,PICUS,1.0,2.0
+RO,RO_am_prescriptions.xlsx,AM2_1_SW90,2,1,sw90,sw,as initial state,shelterwood,8 FagSy 2 PicAb,explicit,FagSy 0.80; PicAb 0.20,,80,natural regeneration,8 FagSy 2 PicAb,PICUS,1.0,108.0
+RO,RO_am_prescriptions.xlsx,AM2_2_SSW,2,2,ssw,scsw,as initial state,strip-shelterwood,5 PicAb 5 FagSy,explicit,PicAb 0.50; FagSy 0.50,,80,planting & natural regeneration,,PICUS,1.0,2.0
+RO,RO_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,108.0
+RO,RO_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,PICUS,1.0,2.0
+RO,RO_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 2 CarpBe 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.20,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,PICUS,1.0,91.0
+RO,RO_am_prescriptions.xlsx,AM4_1_GSC_PinSy,4,1,gscpinsy,gsc,as initial state,Group Selection Cut,4 QueSp 2 CarpBe 4 PinSy ,explicit,QueSp 0.40; PinSy 0.40; CarBe 0.20,,80,Natural (& Planting),4 QueSp 2 CarpBe 4 PinSy ,PICUS,1.0,17.0
+RO,RO_am_prescriptions.xlsx,AM4_2_GSC,4,2,gsc,gsc,as initial state,Group Selection Cut,6 FagSy 3 PicAb 1 PinSy ,explicit,FagSy 0.60; PicAb 0.30; PinSy 0.10,,80,Natural (& Planting),6 FagSy 3 PicAb 1 PinSy ,PICUS,1.0,2.0
+SI,SI_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,"CMCC, PICUS",2.0,30.0
+SI,SI_am_prescriptions.xlsx,AM1_1_SW90,1,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,"CMCC, PICUS",2.0,148.0
+SI,SI_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,"CMCC, PICUS",2.0,14.0
+SI,SI_am_prescriptions.xlsx,AM2_1_GSC,2,1,gsc,gsc,as initial state,Group Selection Cut,8 PseMe 2 TilCo,explicit,DouFi 0.80; TilCo 0.20,,80,Natural (& Planting),8 PseMe 2 TilCo,"CMCC, PICUS",2.0,178.0
+SI,SI_am_prescriptions.xlsx,AM2_1_SW90,2,1,sw90,sw,as initial state,shelterwood,as initial state,initial,,,80,natural regeneration,as initial state,,0.0,0.0
+SI,SI_am_prescriptions.xlsx,AM2_2_SSW,2,2,ssw,scsw,as initial state,strip-shelterwood,6 PicAb 3 AbiAl 1 FagSy,explicit,PicAb 0.60; AbiAl 0.30; FagSy 0.10,,80,planting & natural regeneration,,"CMCC, PICUS",2.0,14.0
+SI,SI_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,"CMCC, PICUS",2.0,178.0
+SI,SI_am_prescriptions.xlsx,AM3_2_GSC,3,2,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,"CMCC, PICUS",2.0,14.0
+SI,SI_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 2 CarpBe 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.20,,80,Natural (& Planting),5 QueSp 2 CarpBe 3 PinSy ,"CMCC, PICUS",2.0,178.0
+SI,SI_am_prescriptions.xlsx,AM4_1_GSC_mix,4,1,gscmix,gsc,as initial state,Group Selection Cut,4 QueSp 2 CarpBe 4 PinSy ,explicit,QueSp 0.40; PinSy 0.40; CarBe 0.20,,80,Natural (& Planting),4 QueSp 2 CarpBe 4 PinSy ,,0.0,0.0
+SI,SI_am_prescriptions.xlsx,AM4_2_GSC,4,2,gsc,gsc,as initial state,Group Selection Cut,4 FagSy 3 PicAb 2 AbiAl 1 AcePs,explicit,FagSy 0.40; PicAb 0.30; AbiAl 0.20; AcePs 0.10,,80,Natural (& Planting),4 FagSy 3 PicAb 2 AbiAl 1 AcePs,"CMCC, PICUS",2.0,14.0
+SK,SK_am_prescriptions.xlsx,AM1_1_CC100,1,1,cc100,cc,as initial state,clear cut,as initial state,initial,,,100,planting,as initial state,,0.0,0.0
+SK,SK_am_prescriptions.xlsx,AM1_1_CC70,1,1,cc70,cc,as initial state,clear cut,as initial state,initial,,,70,planting,9 PicAb 1 FagSy,PICUS,1.0,68.0
+SK,SK_am_prescriptions.xlsx,AM1_1_SW100,1,1,sw100,sw,as initial state,shelterwood,as initial state,initial,,,90,natural regeneration,as initial state,PICUS,1.0,78.0
+SK,SK_am_prescriptions.xlsx,AM1_2_SC,1,2,sc,sc,as initial state,strip cut,as initial state,initial,,,85,planting,7 PicAb 3 AbiAl,PICUS,1.0,16.0
+SK,SK_am_prescriptions.xlsx,AM1_2_SCSW,1,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,80,planting & natural regeneration,,PICUS,1.0,34.0
+SK,SK_am_prescriptions.xlsx,AM2_1_CC,2,1,cc,cc,as initial state,clear cut,9 PseMe 1 TilCo,explicit,DouFi 0.90; TilCo 0.10,,70,planting,9 PseMe 1 TilCo,PICUS,1.0,146.0
+SK,SK_am_prescriptions.xlsx,AM2_2_SC,2,2,sc,sc,as initial state,strip cut,6 PicAb 3 LarDe 1 AbiAl,explicit,PicAb 0.60; LarDe 0.30; AbiAl 0.10,,85,planting,6 PicAb 3 LarDe 1 AbiAl,PICUS,1.0,50.0
+SK,SK_am_prescriptions.xlsx,AM3_1_GSC,3,1,gsc,gsc,as initial state,Group Selection Cut,as initial state,initial,,,80,Natural (& Planting),as initial state,PICUS,1.0,146.0
+SK,SK_am_prescriptions.xlsx,AM3_2_SCSW,3,2,scsw,scsw,as initial state,strip-shelterwood,as initial state,initial,,,85,planting & natural regeneration,,PICUS,1.0,50.0
+SK,SK_am_prescriptions.xlsx,AM4_2_SCSW,4,2,scsw,scsw,as initial state,strip-shelterwood,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe,explicit,PicAb 0.30; LarDe 0.30; AbiAl 0.20; FagSy 0.10; AcePs 0.10,,80,planting & natural regeneration,,PICUS,1.0,50.0
+SK,SK_am_prescriptions.xlsx,AM4_1_GSC,4,1,gsc,gsc,as initial state,Group Selection Cut,5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,explicit,QueSp 0.50; PinSy 0.30; CarBe 0.10; AcePl 0.10,,80,Natural (& Planting),5 QueSp 1 CarpBe 1 AcePl 3 PinSy ,PICUS,1.0,146.0

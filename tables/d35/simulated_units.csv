@@ -1,0 +1,605 @@
+model,country,unit_id,base_ft,ft_name,stratum,zone,bau,slot,bau_recipe,bau_sys,n_stands_common,mapped_area_kha,start_c_median,age_class_median,ams_shown,ams_excluded
+PICUS,AT,CONBLS02_z1_BAU_Mgt_1,AUT_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_1,1,General_SCSW,Strip shelterwood,8,59.75,140.892,4.5,AM1; AM2; AM4,""
+PICUS,AT,CONBLS02_z2_BAU_Mgt_1,AUT_CONBLS02,Conifer-broadleaf type 02,zone 2,2,BAU_Mgt_1,1,General_SCSW,Strip shelterwood,21,66.24,127.017,4,AM1; AM2; AM3; AM4,""
+PICUS,AT,MIX01_z1_BAU_Mgt_1,AUT_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,PicAb-FagSy_SC,Strip cut,7,120.55,111.552,4,AM1; AM2; AM4,AM3: not defined for this zone in the AM workbook (other zone's run on 100% of stands)
+PICUS,AT,MIX05_z1_BAU_Mgt_1,AUT_MIX05,Mixed type 05,zone 1,1,BAU_Mgt_1,1,PicAb-FagSy_SC,Strip cut,2,19.37,105.42,3,AM1; AM2; AM4,AM3: not defined for this zone in the AM workbook (other zone's run on 100% of stands)
+PICUS,AT,MIX05_z2_BAU_Mgt_1,AUT_MIX05,Mixed type 05,zone 2,2,BAU_Mgt_1,1,PicAb-FagSy_SC,Strip cut,8,83.85,108.632,3,AM1; AM2; AM3; AM4,""
+PICUS,AT,MIX05_z3_BAU_Mgt_1,AUT_MIX05,Mixed type 05,zone 3,3,BAU_Mgt_1,1,PicAb-FagSy_SC,Strip cut,9,41.31,94.717,3,AM1; AM2; AM3; AM4,""
+PICUS,AT,PicAb-FagSy_z2_BAU_Mgt_1,AUT_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_1,1,PicAb-FagSy_SC,Strip cut,13,63.02,122.393,6,AM1; AM2; AM4,""
+PICUS,AT,PicAb-FagSy_z3_BAU_Mgt_1,AUT_PicAb-FagSy,PicAb - FagSy,zone 3,3,BAU_Mgt_1,1,PicAb-FagSy_SC,Strip cut,3,10.34,92.345,6,AM1; AM2; AM4,""
+PICUS,AT,PicAb-LarDe_z2_BAU_Mgt_1,AUT_PicAb-LarDe,PicAb - LarDe,zone 2,2,BAU_Mgt_1,1,PicAb-LarDe_CC,Clear-cut,6,77.05,129.606,4,AM1; AM2; AM4,""
+PICUS,AT,PicAb1_z1_BAU_Mgt_1,AUT_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,9,231.08,123.826,3,AM1; AM2; AM4,""
+PICUS,AT,PicAb1_z1_BAU_Mgt_2,AUT_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,9,231.08,123.853,3,AM1; AM2; AM4,""
+PICUS,AT,PicAb1_z2_BAU_Mgt_1,AUT_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,75,553.12,112.229,4,AM1; AM2; AM4,""
+PICUS,AT,PicAb1_z2_BAU_Mgt_2,AUT_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,75,553.12,113.617,4,AM1; AM2; AM4,""
+PICUS,AT,PicAb2_z2_BAU_Mgt_1,AUT_PicAb2,Picea abies with Larix decidua,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,4,56.63,141.951,4.5,AM1; AM2; AM4,""
+PICUS,AT,PicAb2_z2_BAU_Mgt_2,AUT_PicAb2,Picea abies with Larix decidua,zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,4,56.63,141.655,4.5,AM1; AM2; AM4,""
+PICUS,AT,PicAb2_z3_BAU_Mgt_1,AUT_PicAb2,Picea abies with Larix decidua,zone 3,3,BAU_Mgt_1,1,PicAb_CC,Clear-cut,6,36.49,135.267,5.5,AM1; AM2; AM4,""
+PICUS,AT,PicAb2_z3_BAU_Mgt_2,AUT_PicAb2,Picea abies with Larix decidua,zone 3,3,BAU_Mgt_2,2,PicAb_SC,Strip cut,6,36.49,144.445,5.5,AM1; AM2; AM4,""
+PICUS,AT,PicAb4_z1_BAU_Mgt_1,AUT_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,4,47.85,149.988,3.5,AM1; AM2; AM4,""
+PICUS,AT,PicAb4_z1_BAU_Mgt_2,AUT_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,4,47.85,148.99,3.5,AM1; AM2; AM4,""
+PICUS,AT,PicAb4_z2_BAU_Mgt_1,AUT_PicAb4,Picea abies with broadleaves,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,7,49.77,122.943,3,AM1; AM2; AM4,""
+PICUS,AT,PicAb4_z2_BAU_Mgt_2,AUT_PicAb4,Picea abies with broadleaves,zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,7,49.77,122.802,3,AM1; AM2; AM4,""
+PICUS,BE,BLS01_z1_BAU_Mgt_1,BDEN_BLS01,Broadleaf type 01,zone 1,1,BAU_Mgt_1,1,FagSy_SS,Shelterwood,28,82.83,113.196,2,AM1; AM2; AM3; AM4,
+PICUS,BE,FagSy-FraEx_z1_BAU_Mgt_1,BDEN_FagSy-FraEx,FagSy - FraEx,zone 1,1,BAU_Mgt_1,1,FagSy_SS,Shelterwood,1,1.1,19.647,1,AM1; AM2; AM3; AM4,
+PICUS,BE,MIX02_z1_BAU_Mgt_1,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,5,59.51,62.484,1,AM1; AM2; AM3; AM4,
+PICUS,BE,MIX02_z1_BAU_Mgt_2,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,5,59.51,62.487,1,AM1; AM2; AM3; AM4,
+PICUS,BE,PinSy_z1_BAU_Mgt_1,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,1,14.88,89.167,2,AM1; AM2; AM3; AM4,
+PICUS,BG,BLS12_z1_BAU_Mgt_1,BGR_BLS12,Broadleaf type 12,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,1,12.44,55.826,4,AM1; AM2; AM3; AM4,
+PICUS,BG,BLS12_z2_BAU_Mgt_1,BGR_BLS12,Broadleaf type 12,zone 2,2,BAU_Mgt_1,1,FagSy_SW,Shelterwood,2,72.42,65.783,5,AM1; AM2; AM3; AM4,
+PICUS,BG,BLSCON02_z1_BAU_Mgt_1,BGR_BLSCON02,Broadleaf-conifer type 02,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,2,10.38,89.846,5.5,AM1; AM2; AM3; AM4,
+PICUS,BG,BLSCON02_z2_BAU_Mgt_1,BGR_BLSCON02,Broadleaf-conifer type 02,zone 2,2,BAU_Mgt_1,1,FagSy_SW,Shelterwood,6,34.94,76.441,4.5,AM1; AM2; AM3; AM4,
+PICUS,BG,CON05_z1_BAU_Mgt_1,BGR_CON05,Conifer type 05,zone 1,1,BAU_Mgt_1,1,PinNi_SW,Shelterwood,2,0.44,100.62,2.5,AM1; AM2; AM3; AM4,
+PICUS,BG,CON05_z1_BAU_Mgt_2,BGR_CON05,Conifer type 05,zone 1,1,BAU_Mgt_2,2,PinNi_GSC,Group selection or target-diameter,2,0.44,87.382,2.5,AM1; AM2; AM3; AM4,
+PICUS,BG,CON06_z2_BAU_Mgt_1,BGR_CON06,Conifer type 06,zone 2,2,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,12.59,99.082,2,AM1; AM2; AM3; AM4,
+PICUS,BG,CONBLS01_z1_BAU_Mgt_1,BGR_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_1,1,PinNi_SW,Shelterwood,1,4.97,77.439,3,AM1; AM2; AM3; AM4,
+PICUS,BG,CONBLS01_z1_BAU_Mgt_2,BGR_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_2,2,PinNi_GSC,Group selection or target-diameter,1,4.97,67.074,3,AM1; AM2; AM3; AM4,
+PICUS,BG,CONBLS04_z1_BAU_Mgt_1,BGR_CONBLS04,Conifer-broadleaf type 04,zone 1,1,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,0.76,33.735,1,AM1; AM2; AM3; AM4,
+PICUS,BG,FagSy_z1_BAU_Mgt_1,BGR_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,8,96.08,39.816,2.5,AM1; AM2; AM3; AM4,
+PICUS,BG,MIX01_z1_BAU_Mgt_1,BGR_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,PinNi_SW,Shelterwood,3,81.53,47.283,2,AM1; AM2; AM3; AM4,
+PICUS,BG,MIX01_z1_BAU_Mgt_2,BGR_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_2,2,PinNi_GSC,Group selection or target-diameter,3,81.53,41.064,2,AM1; AM2; AM3; AM4,
+PICUS,BG,PinNi_z1_BAU_Mgt_1,BGR_PinNi,PinNi,zone 1,1,BAU_Mgt_1,1,PinNi_SW,Shelterwood,7,68.97,77.033,3,AM1; AM2; AM3; AM4,
+PICUS,BG,PinNi_z1_BAU_Mgt_2,BGR_PinNi,PinNi,zone 1,1,BAU_Mgt_2,2,PinNi_GSC,Group selection or target-diameter,7,68.97,67.536,3,AM1; AM2; AM3; AM4,
+PICUS,BG,PinNi-PinSy_z1_BAU_Mgt_1,BGR_PinNi-PinSy,PinNi - PinSy,zone 1,1,BAU_Mgt_1,1,PinNi_SW,Shelterwood,3,6.45,102.849,2,AM1; AM2; AM3; AM4,
+PICUS,BG,PinSy_z1_BAU_Mgt_1,BGR_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_SW,Shelterwood,3,40.92,69.755,2,AM1; AM2; AM3; AM4,
+PICUS,BG,PinSy-FagSy_z2_BAU_Mgt_1,BGR_PinSy-FagSy,PinSy - FagSy,zone 2,2,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,34.46,71.633,3,AM1; AM2; AM3; AM4,
+PICUS,BG,PinSy-PinNi_z1_BAU_Mgt_1,BGR_PinSy-PinNi,PinSy - PinNi,zone 1,1,BAU_Mgt_1,1,PinSy_SW,Shelterwood,3,5.07,87.962,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,FagSy_z1_BAU_Mgt_1,BDEN_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,7,0.38,115.553,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX02_z1_BAU_Mgt_1,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,FagSy_PicAb_SW,Shelterwood,10,2.27,123.076,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,BLS05_z1_BAU_Mgt_1,CZE_BLS05,Broadleaf type 05,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,3,38.34,93.122,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,BLSCON02_z1_BAU_Mgt_1,CZE_BLSCON02,Broadleaf-conifer type 02,zone 1,1,BAU_Mgt_1,1,BL_CC,Clear-cut,2,41.83,145.3,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,CON01_z1_BAU_Mgt_1,CZE_CON01,Conifer type 01,zone 1,1,BAU_Mgt_1,1,PicAb_SC,Strip cut,10,47.33,156.515,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,CON02_z1_BAU_Mgt_1,CZE_CON02,Conifer type 02,zone 1,1,BAU_Mgt_1,1,PicAb_LarDe_SC,Strip cut,9,43.18,157.869,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,CON02_z1_BAU_Mgt_2,CZE_CON02,Conifer type 02,zone 1,1,BAU_Mgt_2,2,PicAb_LarDe_SW (<1000m),Shelterwood,9,43.18,157.539,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,CONBLS01_z1_BAU_Mgt_1,CZE_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,7,73.53,149.712,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,CONBLS01_z1_BAU_Mgt_2,CZE_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,7,73.53,149.642,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,CONBLS02_z1_BAU_Mgt_1,CZE_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_1,1,PicAb_PinSy_SW (<1000m),Shelterwood,11,38.88,120.646,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,CONBLS02_z1_BAU_Mgt_2,CZE_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,11,38.88,120.446,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,FagSy_z1_BAU_Mgt_1,CZE_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,12,60.87,142.789,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,FagSy_z2_BAU_Mgt_1,CZE_FagSy,FagSy,zone 2,2,BAU_Mgt_1,1,FagSy_SW,Shelterwood,3,3.5,136.19,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,FagSy-PicAb_z1_BAU_Mgt_1,CZE_FagSy-PicAb,FagSy - PicAb,zone 1,1,BAU_Mgt_1,1,FagSy_PicAb_BL_SW,Shelterwood,5,38.26,66.527,2,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX01_z1_BAU_Mgt_1,CZE_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,33,195.34,105.347,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX01_z1_BAU_Mgt_2,CZE_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,33,195.34,105.359,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX02_z1_BAU_Mgt_1,CZE_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,PinSy_QueSp_CC,Clear-cut,13,112.5,117.891,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX02_z1_BAU_Mgt_2,CZE_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_2,2,CON_BL-SW,Shelterwood,13,112.5,109.106,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX03_z1_BAU_Mgt_1,CZE_MIX03,Mixed type 03,zone 1,1,BAU_Mgt_1,1,FagSy_PicAb_SW,Shelterwood,8,69.31,147.47,5,AM1; AM2; AM3; AM4,
+PICUS,CZ,MIX05_z1_BAU_Mgt_1,CZE_MIX05,Mixed type 05,zone 1,1,BAU_Mgt_1,1,QueSp_PicAb_GSC,Group selection or target-diameter,3,43.06,96.301,3,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-FagSy_z2_BAU_Mgt_1,CZE_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_1,1,PicAb_FagSy_SC>1000m,Strip cut,5,10.96,189.255,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-FagSy_z2_BAU_Mgt_2,CZE_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_2,2,PicAb_FagSy_SS,Shelterwood,5,10.96,189.298,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-FagSy_z2_BAU_Mgt_3,CZE_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_3,3,PicAb_FagSy_GSC<600m,Group selection or target-diameter,5,10.96,189.255,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-LarDe_z1_BAU_Mgt_1,CZE_PicAb-LarDe,PicAb - LarDe,zone 1,1,BAU_Mgt_1,1,PicAb_LarDe_SW<1000,Shelterwood,3,36.58,174.61,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-LarDe_z1_BAU_Mgt_2,CZE_PicAb-LarDe,PicAb - LarDe,zone 1,1,BAU_Mgt_2,2,PicAb_LarDe_SC,Strip cut,3,36.58,173.09,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-PinSy_z1_BAU_Mgt_1,CZE_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_1,1,PicAb_PinSy_SC>1000,Strip cut,26,69.65,168.401,4.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb-PinSy_z1_BAU_Mgt_2,CZE_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_2,2,PicAb_PinSy_SW<1000,Shelterwood,26,69.65,168.389,4.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb1_z1_BAU_Mgt_1,CZE_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,40,496.19,150.962,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb1_z1_BAU_Mgt_2,CZE_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,40,496.19,156.695,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb1_z2_BAU_Mgt_1,CZE_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,22,180.86,145.047,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb1_z2_BAU_Mgt_2,CZE_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,22,180.86,155.224,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb2_z1_BAU_Mgt_1,CZE_PicAb2,Picea abies with Larix decidua,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,6,19.95,121.938,4.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb2_z1_BAU_Mgt_2,CZE_PicAb2,Picea abies with Larix decidua,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,6,19.95,140.611,4.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb3_z1_BAU_Mgt_1,CZE_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,4,35.2,161.455,3.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb3_z1_BAU_Mgt_2,CZE_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,4,35.2,161.846,3.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb4_z1_BAU_Mgt_1,CZE_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,9,62.64,154.973,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb4_z1_BAU_Mgt_2,CZE_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,9,62.64,153.941,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb5_z1_BAU_Mgt_1,CZE_PicAb5,Picea abies with other conifers,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,8,45.09,163.559,5.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb5_z1_BAU_Mgt_2,CZE_PicAb5,Picea abies with other conifers,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,8,45.09,174.976,5.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb6_z1_BAU_Mgt_1,CZE_PicAb6,"Picea abies, variable mixture",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,4,16.85,182.69,4.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb6_z1_BAU_Mgt_2,CZE_PicAb6,"Picea abies, variable mixture",zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,4,16.85,182.941,4.5,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb6_z2_BAU_Mgt_1,CZE_PicAb6,"Picea abies, variable mixture",zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,5,2.11,186.058,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PicAb6_z2_BAU_Mgt_2,CZE_PicAb6,"Picea abies, variable mixture",zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,5,2.11,186.059,4,AM1; AM2; AM3; AM4,
+PICUS,CZ,PinSy-PicAb_z1_BAU_Mgt_1,CZE_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_1,1,PinSy_PicAb_SW,Shelterwood,14,49.25,163.786,5,AM1; AM2; AM3; AM4,
+PICUS,DE,BLS01_z1_BAU_Mgt_1,BDEN_BLS01,Broadleaf type 01,zone 1,1,BAU_Mgt_1,1,QueSp_FagSy_SS,Shelterwood,109,1083.42,125.88,4,AM1; AM2; AM3; AM4,
+PICUS,DE,BLSCON01_z1_BAU_Mgt_1,BDEN_BLSCON01,Broadleaf-conifer type 01,zone 1,1,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,32,311.68,143.554,5,AM1; AM2; AM3; AM4,
+PICUS,DE,CON01_z1_BAU_Mgt_1,BDEN_CON01,Conifer type 01,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,39,214.93,141.292,3,AM1; AM2; AM3; AM4,
+PICUS,DE,CON02_z1_BAU_Mgt_1,BDEN_CON02,Conifer type 02,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,52,143.76,99.145,3,AM1; AM2; AM3; AM4,
+PICUS,DE,CONBLS01_z1_BAU_Mgt_1,BDEN_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,20,311.6,131.785,4,AM1; AM2; AM3; AM4,
+PICUS,DE,CONBLS01_z2_BAU_Mgt_1,BDEN_CONBLS01,Conifer-broadleaf type 01,zone 2,2,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,1,34.97,95.215,2,AM1; AM2; AM3; AM4,
+PICUS,DE,CONBLS02_z1_BAU_Mgt_1,BDEN_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,41,350.32,134.98,4,AM1; AM2; AM3; AM4,
+PICUS,DE,CONBLS02_z1_BAU_Mgt_2,BDEN_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,41,350.32,140.27,4,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy_z1_BAU_Mgt_1,BDEN_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SS,Shelterwood,38,779.45,126.925,6,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy_z1_BAU_Mgt_2,BDEN_FagSy,FagSy,zone 1,1,BAU_Mgt_2,2,FagSy_SS_ZSN,Group selection or target-diameter,38,779.45,129.322,6,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy-FraEx_z1_BAU_Mgt_1,BDEN_FagSy-FraEx,FagSy - FraEx,zone 1,1,BAU_Mgt_1,1,FagSy_SS_ZSN,Group selection or target-diameter,3,33.01,136.136,5,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy-FraEx_z1_BAU_Mgt_2,BDEN_FagSy-FraEx,FagSy - FraEx,zone 1,1,BAU_Mgt_2,2,FagSy_SS,Shelterwood,3,33.01,136.015,5,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy-LarDe_z1_BAU_Mgt_1,BDEN_FagSy-LarDe,FagSy - LarDe,zone 1,1,BAU_Mgt_1,1,FagSy_PinSy_GSC,Group selection or target-diameter,5,38.2,128.921,4,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy-PicAb_z1_BAU_Mgt_1,BDEN_FagSy-PicAb,FagSy - PicAb,zone 1,1,BAU_Mgt_1,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter,16,171.37,110.707,4.5,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy-QuePe_z1_BAU_Mgt_1,BDEN_FagSy-QuePe,FagSy - QuePe,zone 1,1,BAU_Mgt_1,1,QueSp_FagSy_SS,Shelterwood,1,128.94,122.587,3,AM1; AM2; AM3; AM4,
+PICUS,DE,FagSy-QueRo_z1_BAU_Mgt_1,BDEN_FagSy-QueRo,FagSy - QueRo,zone 1,1,BAU_Mgt_1,1,QueSp_FagSy_SS,Shelterwood,8,52.93,103.818,7,AM1; AM2; AM3; AM4,
+PICUS,DE,MIX01_z1_BAU_Mgt_1,BDEN_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,28,317.89,133.824,4,AM1; AM2; AM3; AM4,
+PICUS,DE,MIX02_z1_BAU_Mgt_1,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,104,903.03,136.507,4,AM1; AM2; AM3; AM4,
+PICUS,DE,MIX02_z2_BAU_Mgt_1,BDEN_MIX02,Mixed type 02,zone 2,2,BAU_Mgt_1,1,BLSCON_GSC,Group selection or target-diameter,1,51.92,95.059,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-AbiAl_z1_BAU_Mgt_1,BDEN_PicAb-AbiAl,PicAb - AbiAl,zone 1,1,BAU_Mgt_1,1,PicAb_AbiAl_GSC_ZSN,Group selection or target-diameter,10,35.06,170.718,5.5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-AbiAl_z2_BAU_Mgt_1,BDEN_PicAb-AbiAl,PicAb - AbiAl,zone 2,2,BAU_Mgt_1,1,PicAb_AbiAl_GSC_ZSN,Group selection or target-diameter,8,24.56,132.89,4,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-AbiAl-FagSy_z1_BAU_Mgt_1,BDEN_PicAb-AbiAl-FagSy,PicAb - AbiAl - FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter,2,34.15,147,5.5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-BetPe_z1_BAU_Mgt_1,BDEN_PicAb-BetPe,PicAb - BetPe,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,3,48.03,71.497,2,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-BetPe_z1_BAU_Mgt_2,BDEN_PicAb-BetPe,PicAb - BetPe,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,3,48.03,71.349,2,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-DouFi_z1_BAU_Mgt_1,BDEN_PicAb-DouFi,PicAb - DouFi,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,17.15,157.078,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-DouFi_z1_BAU_Mgt_2,BDEN_PicAb-DouFi,PicAb - DouFi,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,1,17.15,157.547,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-FagSy_z1_BAU_Mgt_1,BDEN_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter,18,227.53,142.009,5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-FagSy_z1_BAU_Mgt_2,BDEN_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,18,227.53,142.135,5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-PinSy_z1_BAU_Mgt_1,BDEN_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,25,155.71,126.32,5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb-PinSy_z1_BAU_Mgt_2,BDEN_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,25,155.71,153.549,5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb1_z1_BAU_Mgt_1,BDEN_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,90,1253.82,119.382,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb1_z1_BAU_Mgt_2,BDEN_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,90,1253.82,119.379,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb1_z2_BAU_Mgt_1,BDEN_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,7,218.2,140.426,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb1_z2_BAU_Mgt_2,BDEN_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,7,218.2,155.345,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb2_z1_BAU_Mgt_1,BDEN_PicAb2,Picea abies with Larix decidua,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,3,19.28,106.754,2,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb2_z1_BAU_Mgt_2,BDEN_PicAb2,Picea abies with Larix decidua,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,3,19.28,106.713,2,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb3_z1_BAU_Mgt_1,BDEN_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,2,71.35,197.957,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb3_z1_BAU_Mgt_2,BDEN_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,2,71.35,212.001,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb4_z1_BAU_Mgt_1,BDEN_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,30,141.22,140.793,3.5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb4_z1_BAU_Mgt_2,BDEN_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,30,141.22,149.71,3.5,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb5_z1_BAU_Mgt_1,BDEN_PicAb5,Picea abies with other conifers,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,17,106.4,143.786,4,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb5_z1_BAU_Mgt_2,BDEN_PicAb5,Picea abies with other conifers,zone 1,1,BAU_Mgt_2,2,PicAb_SC,Strip cut,17,106.4,141.61,4,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb5_z2_BAU_Mgt_1,BDEN_PicAb5,Picea abies with other conifers,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,5,24.57,141.717,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PicAb5_z2_BAU_Mgt_2,BDEN_PicAb5,Picea abies with other conifers,zone 2,2,BAU_Mgt_2,2,PicAb_SC,Strip cut,5,24.57,141.703,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy_z1_BAU_Mgt_1,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSP_SS,Shelterwood,251,1473.33,107.187,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy_z1_BAU_Mgt_2,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_2,2,PinSP_CC,Clear-cut,251,1473.33,109.73,3,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy_z2_BAU_Mgt_1,BDEN_PinSy,PinSy,zone 2,2,BAU_Mgt_1,1,PinSP_SS,Shelterwood,2,3.03,73.939,2.5,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy_z2_BAU_Mgt_2,BDEN_PinSy,PinSy,zone 2,2,BAU_Mgt_2,2,PinSP_CC,Clear-cut,2,3.03,73.955,2.5,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-BetPe_z1_BAU_Mgt_1,BDEN_PinSy-BetPe,PinSy - BetPe,zone 1,1,BAU_Mgt_1,1,PinSP_SS,Shelterwood,18,91.45,87.679,4,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-BetPe_z1_BAU_Mgt_2,BDEN_PinSy-BetPe,PinSy - BetPe,zone 1,1,BAU_Mgt_2,2,PinSP_CC,Clear-cut,18,91.45,87.621,4,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-FagSy_z1_BAU_Mgt_1,BDEN_PinSy-FagSy,PinSy - FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_PinSy_GSC,Group selection or target-diameter,7,94.69,145.127,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-PicAb_z1_BAU_Mgt_1,BDEN_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_1,1,PicAb_PinSy_GSC,Group selection or target-diameter,34,155.89,148.917,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-PicAb_z1_BAU_Mgt_2,BDEN_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_2,2,CON_SS,Shelterwood,34,155.89,138.335,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-PicAb_z1_BAU_Mgt_3,BDEN_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_3,3,CON_SC,Strip cut,34,155.89,148.17,6,AM1; AM2; AM3; AM4,
+PICUS,DE,PinSy-QueRo_z1_BAU_Mgt_1,BDEN_PinSy-QueRo,PinSy - QueRo,zone 1,1,BAU_Mgt_1,1,QueSp_PinSP_SS,Shelterwood,17,46.81,111.528,4,AM1; AM2; AM3; AM4,
+PICUS,DK,CONBLS01_z1_BAU_Mgt_1,BDEN_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,5,34.78,85.194,2,AM1; AM2; AM3; AM4,
+PICUS,DK,MIX02_z1_BAU_Mgt_1,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,6,92.2,94.653,2.5,AM1; AM2; AM3; AM4,
+PICUS,FR,AbiAl-PicAb_z2_BAU_Mgt_1,FRA_AbiAl-PicAb,AbiAl - PicAb,zone 2,2,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),3,29.8,198.685,8,AM1; AM2; AM3,
+PICUS,FR,AbiAl-PicAb_z3_BAU_Mgt_1,FRA_AbiAl-PicAb,AbiAl - PicAb,zone 3,3,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),1,7.12,247.535,6,AM1; AM2; AM3,
+PICUS,FR,BLS02_z1_BAU_Mgt_1,FRA_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,55,404.48,32.707,3,AM1; AM2; AM3; AM4,
+PICUS,FR,BLS02_z3_BAU_Mgt_1,FRA_BLS02,Broadleaf type 02,zone 3,3,BAU_Mgt_1,1,General_SS,Shelterwood,1,0.54,36.211,3,AM1; AM2; AM3; AM4,
+PICUS,FR,BLS07_z1_BAU_Mgt_1,FRA_BLS07,Broadleaf type 07,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,79,602.54,32.711,3,AM1; AM2; AM3; AM4,
+PICUS,FR,BLS07_z1_BAU_Mgt_2,FRA_BLS07,Broadleaf type 07,zone 1,1,BAU_Mgt_2,2,QueSp_SS,Shelterwood,79,602.54,33.342,3,AM1; AM2; AM3; AM4,
+PICUS,FR,BLS12_z2_BAU_Mgt_1,FRA_BLS12,Broadleaf type 12,zone 2,2,BAU_Mgt_1,1,FagSy_SS,Shelterwood,7,93.24,40.735,3,AM1; AM2; AM3; AM4,
+PICUS,FR,BLSCON03_z1_BAU_Mgt_1,FRA_BLSCON03,Broadleaf-conifer type 03,zone 1,1,BAU_Mgt_1,1,QueSp_SS,Shelterwood,23,95.57,44.029,4,AM1; AM2; AM3; AM4,
+PICUS,FR,BLSCON04_z1_BAU_Mgt_1,FRA_BLSCON04,Broadleaf-conifer type 04,zone 1,1,BAU_Mgt_1,1,FagSy_SS,Shelterwood,2,58.8,42.53,4.5,AM1; AM2; AM3; AM4,
+PICUS,FR,BLSCON11_z2_BAU_Mgt_1,FRA_BLSCON11,Broadleaf-conifer type 11,zone 2,2,BAU_Mgt_1,1,FagSy_SS,Shelterwood,22,58.61,42.295,5,AM1; AM2; AM3; AM4,
+PICUS,FR,CON02_z1_BAU_Mgt_1,FRA_CON02,Conifer type 02,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,1,21.54,58.415,2,AM1; AM2; AM3; AM4,
+PICUS,FR,CON02_z2_BAU_Mgt_1,FRA_CON02,Conifer type 02,zone 2,2,BAU_Mgt_1,1,PinSy_CC,Clear-cut,1,0.55,161.853,4,AM1; AM2; AM3; AM4,
+PICUS,FR,CON05_z1_BAU_Mgt_1,FRA_CON05,Conifer type 05,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,14,17.93,152.345,3,AM1; AM2; AM3; AM4,
+PICUS,FR,CON07_z2_BAU_Mgt_1,FRA_CON07,Conifer type 07,zone 2,2,BAU_Mgt_1,1,General_CC,Clear-cut,2,26.86,95.661,2.5,AM1; AM2; AM3; AM4,
+PICUS,FR,CON08_z1_BAU_Mgt_1,FRA_CON08,Conifer type 08,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,1,1.25,148.173,4,AM1; AM2; AM3; AM4,
+PICUS,FR,CON08_z2_BAU_Mgt_1,FRA_CON08,Conifer type 08,zone 2,2,BAU_Mgt_1,1,General_CC,Clear-cut,6,26.14,139.333,5,AM1; AM2; AM3; AM4,
+PICUS,FR,CON09_z2_BAU_Mgt_1,FRA_CON09,Conifer type 09,zone 2,2,BAU_Mgt_1,1,PinSy_CC,Clear-cut,2,41.85,144.423,3.5,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS02_z1_BAU_Mgt_1,FRA_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,15,79.12,103.933,3,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS03_z1_BAU_Mgt_1,FRA_CONBLS03,Conifer-broadleaf type 03,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,7,138.23,70.319,1,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS03_z1_BAU_Mgt_2,FRA_CONBLS03,Conifer-broadleaf type 03,zone 1,1,BAU_Mgt_2,2,PinPi_CC,Clear-cut,7,138.23,70.248,1,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS05_z1_BAU_Mgt_1,FRA_CONBLS05,Conifer-broadleaf type 05,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,2,38.62,82.414,1.5,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS06_z1_BAU_Mgt_1,FRA_CONBLS06,Conifer-broadleaf type 06,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,5,23.75,120.732,2,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS07_z2_BAU_Mgt_1,FRA_CONBLS07,Conifer-broadleaf type 07,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,7,24.02,128.448,4,AM1; AM2; AM3; AM4,
+PICUS,FR,CONBLS09_z2_BAU_Mgt_1,FRA_CONBLS09,Conifer-broadleaf type 09,zone 2,2,BAU_Mgt_1,1,PinSy_CC,Clear-cut,4,53.77,75.127,5,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy_z1_BAU_Mgt_1,FRA_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SS,Shelterwood,53,219.75,44.901,2,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy_z2_BAU_Mgt_1,FRA_FagSy,FagSy,zone 2,2,BAU_Mgt_1,1,FagSy_SS,Shelterwood,13,228.25,60.637,3,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy_z3_BAU_Mgt_1,FRA_FagSy,FagSy,zone 3,3,BAU_Mgt_1,1,FagSy_SS,Shelterwood,4,31.74,43.74,2,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy-AbiAl_z2_BAU_Mgt_1,FRA_FagSy-AbiAl,FagSy - AbiAl,zone 2,2,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),5,28.04,79.56,4,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy-AbiAl_z3_BAU_Mgt_1,FRA_FagSy-AbiAl,FagSy - AbiAl,zone 3,3,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),4,10.75,73.87,4.5,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy-QuePe_z1_BAU_Mgt_1,FRA_FagSy-QuePe,FagSy - QuePe,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,19,84.59,71.844,3,AM1; AM2; AM3; AM4,
+PICUS,FR,FagSy-QueRo_z1_BAU_Mgt_1,FRA_FagSy-QueRo,FagSy - QueRo,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,9,39.24,41.435,1,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX02_z1_BAU_Mgt_1,FRA_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,1,72.09,50.39,2,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX02_z1_BAU_Mgt_2,FRA_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,1,72.09,50.061,2,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX03_z1_BAU_Mgt_1,FRA_MIX03,Mixed type 03,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,38,225,66,3,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX03_z1_BAU_Mgt_2,FRA_MIX03,Mixed type 03,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,38,225,67.242,3,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX04_z1_BAU_Mgt_1,FRA_MIX04,Mixed type 04,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,17,150.9,80.258,3,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX04_z2_BAU_Mgt_1,FRA_MIX04,Mixed type 04,zone 2,2,BAU_Mgt_1,1,General_CC,Clear-cut,1,4.26,76.036,2,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX08_z1_BAU_Mgt_1,FRA_MIX08,Mixed type 08,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,42,229.47,97.965,3,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX08_z1_BAU_Mgt_2,FRA_MIX08,Mixed type 08,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,42,229.47,97.3,3,AM1; AM2; AM3; AM4,
+PICUS,FR,MIX12_z2_BAU_Mgt_1,FRA_MIX12,Mixed type 12,zone 2,2,BAU_Mgt_1,1,General_SS,Shelterwood,5,26.41,81.17,6,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb-AbiAl_z2_BAU_Mgt_1,FRA_PicAb-AbiAl,PicAb - AbiAl,zone 2,2,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),7,27.27,182.596,5,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb-AbiAl-FagSy_z1_BAU_Mgt_1,FRA_PicAb-AbiAl-FagSy,PicAb - AbiAl - FagSy,zone 1,1,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),1,9.67,104.669,3,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb-AbiAl-FagSy_z2_BAU_Mgt_1,FRA_PicAb-AbiAl-FagSy,PicAb - AbiAl - FagSy,zone 2,2,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),18,26.04,135.24,6,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb-FagSy_z1_BAU_Mgt_1,FRA_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),1,4.54,117.874,7,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb-FagSy_z2_BAU_Mgt_1,FRA_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection),3,14.84,112.458,6,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb1_z1_BAU_Mgt_1,FRA_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,11,86.57,110.451,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb1_z2_BAU_Mgt_1,FRA_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,5,104.67,150.789,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb3_z1_BAU_Mgt_1,FRA_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,4,5.63,155.635,2.5,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb3_z2_BAU_Mgt_1,FRA_PicAb3,Picea abies with some broadleaves,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,5,9.97,133.446,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb4_z1_BAU_Mgt_1,FRA_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,3,11.52,126.719,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb4_z2_BAU_Mgt_1,FRA_PicAb4,Picea abies with broadleaves,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,3,16.44,156.957,4,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb5_z1_BAU_Mgt_1,FRA_PicAb5,Picea abies with other conifers,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,2,6.42,162.991,2.5,AM1; AM2; AM3; AM4,
+PICUS,FR,PicAb5_z2_BAU_Mgt_1,FRA_PicAb5,Picea abies with other conifers,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,12.2,134.8,5,AM1; AM2; AM3; AM4,
+PICUS,FR,PinMed_z1_BAU_Mgt_1,FRA_PinMed,Mediterranean pines,zone 1,1,BAU_Mgt_1,1,PinPi_CC,Clear-cut,140,827.15,59.108,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PinMed-QueRo_z1_BAU_Mgt_1,FRA_PinMed-QueRo,Mediterranean pines - QueRo,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,3,57.09,34.853,1,AM1; AM2; AM3; AM4,
+PICUS,FR,PinMed-QueRo_z1_BAU_Mgt_2,FRA_PinMed-QueRo,Mediterranean pines - QueRo,zone 1,1,BAU_Mgt_2,2,General_CC,Clear-cut,3,57.09,34.892,1,AM1; AM2; AM3; AM4,
+PICUS,FR,PinNi_z1_BAU_Mgt_1,FRA_PinNi,PinNi,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,5,81.19,84.004,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy_z1_BAU_Mgt_1,FRA_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,15,114.31,111.288,3,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy-QuePe_z1_BAU_Mgt_1,FRA_PinSy-QuePe,PinSy - QuePe,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,9,12.79,91.812,4,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy-QuePe_z1_BAU_Mgt_2,FRA_PinSy-QuePe,PinSy - QuePe,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,9,12.79,106.723,4,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy-QuePu_z1_BAU_Mgt_1,FRA_PinSy-QuePu,PinSy - QuePu,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,8,26.24,46.595,3.5,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy-QuePu_z1_BAU_Mgt_2,FRA_PinSy-QuePu,PinSy - QuePu,zone 1,1,BAU_Mgt_2,2,General_SS,Shelterwood,8,26.24,56.814,3.5,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy-QuePu_z2_BAU_Mgt_1,FRA_PinSy-QuePu,PinSy - QuePu,zone 2,2,BAU_Mgt_1,1,General_CC,Clear-cut,3,17.93,26.365,2,AM1; AM2; AM3; AM4,
+PICUS,FR,PinSy-QuePu_z2_BAU_Mgt_2,FRA_PinSy-QuePu,PinSy - QuePu,zone 2,2,BAU_Mgt_2,2,General_SS,Shelterwood,3,17.93,26.052,2,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe_z1_BAU_Mgt_1,FRA_QuePe,QuePe,zone 1,1,BAU_Mgt_1,1,QueSp_SS,Shelterwood,138,478.09,77.84,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe_z1_BAU_Mgt_2,FRA_QuePe,QuePe,zone 1,1,BAU_Mgt_2,2,QueSp_CC,Clear-cut,138,478.09,77.879,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe_z2_BAU_Mgt_1,FRA_QuePe,QuePe,zone 2,2,BAU_Mgt_1,1,QueSp_SS,Shelterwood,2,19.44,87.624,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe_z2_BAU_Mgt_2,FRA_QuePe,QuePe,zone 2,2,BAU_Mgt_2,2,QueSp_CC,Clear-cut,2,19.44,87.558,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe_z3_BAU_Mgt_1,FRA_QuePe,QuePe,zone 3,3,BAU_Mgt_1,1,QueSp_SS,Shelterwood,1,0.88,86.92,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe_z3_BAU_Mgt_2,FRA_QuePe,QuePe,zone 3,3,BAU_Mgt_2,2,QueSp_CC,Clear-cut,1,0.88,86.963,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-CarBe_z1_BAU_Mgt_1,FRA_QuePe-CarBe,QuePe - CarBe,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,18,115.02,32.041,2,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-CarBe_z1_BAU_Mgt_2,FRA_QuePe-CarBe,QuePe - CarBe,zone 1,1,BAU_Mgt_2,2,QueSp_cop,Coppice,18,115.02,34.244,2,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-CasSa_z1_BAU_Mgt_1,FRA_QuePe-CasSa,QuePe - CasSa,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,12,30.37,54.79,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-CasSa_z1_BAU_Mgt_2,FRA_QuePe-CasSa,QuePe - CasSa,zone 1,1,BAU_Mgt_2,2,QueSp_cop,Coppice,12,30.37,48.076,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-FagSy_z1_BAU_Mgt_1,FRA_QuePe-FagSy,QuePe - FagSy,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,24,128.2,81.448,2,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-FagSy_z2_BAU_Mgt_1,FRA_QuePe-FagSy,QuePe - FagSy,zone 2,2,BAU_Mgt_1,1,General_SS,Shelterwood,5,7.14,64.801,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-PinSy_z1_BAU_Mgt_1,FRA_QuePe-PinSy,QuePe - PinSy,zone 1,1,BAU_Mgt_1,1,General_SS,Shelterwood,1,23.35,21.701,2,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-QueRo_z1_BAU_Mgt_1,FRA_QuePe-QueRo,QuePe - QueRo,zone 1,1,BAU_Mgt_1,1,QueSp_SS,Shelterwood,2,42.72,73.685,3,AM1; AM2; AM3; AM4,
+PICUS,FR,QuePe-QueRo_z1_BAU_Mgt_2,FRA_QuePe-QueRo,QuePe - QueRo,zone 1,1,BAU_Mgt_2,2,QueSp_CC,Clear-cut,2,42.72,72.617,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLS02_z1_BAU_Mgt_1,ITA_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt_1,1,Qu_cop,Coppice,23,885.64,35.051,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLS02_z1_BAU_Mgt_2,ITA_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt_2,2,Qu_SW,Shelterwood,23,885.64,43.734,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLS02_z1_BAU_Mgt_3,ITA_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt_3,3,Qu_no_man,No management,23,885.64,50.418,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLSCON01_z2_BAU_Mgt_1,ITA_BLSCON01,Broadleaf-conifer type 01,zone 2,2,BAU_Mgt_1,1,FS_cop,Coppice,5,142.61,53.257,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLSCON01_z2_BAU_Mgt_2,ITA_BLSCON01,Broadleaf-conifer type 01,zone 2,2,BAU_Mgt_2,2,FS_SW,Shelterwood,5,142.61,77.211,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLSCON01_z2_BAU_Mgt_3,ITA_BLSCON01,Broadleaf-conifer type 01,zone 2,2,BAU_Mgt_3,3,FS_no_man,No management,5,142.61,77.217,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLSCON01_z3_BAU_Mgt_1,ITA_BLSCON01,Broadleaf-conifer type 01,zone 3,3,BAU_Mgt_1,1,FS_cop,Coppice,6,31.66,52.574,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLSCON01_z3_BAU_Mgt_2,ITA_BLSCON01,Broadleaf-conifer type 01,zone 3,3,BAU_Mgt_2,2,FS_SW,Shelterwood,6,31.66,76.748,3,AM1; AM2; AM3; AM4,
+PICUS,IT,BLSCON01_z3_BAU_Mgt_3,ITA_BLSCON01,Broadleaf-conifer type 01,zone 3,3,BAU_Mgt_3,3,FS_no_man,No management,6,31.66,76.753,3,AM1; AM2; AM3; AM4,
+PICUS,IT,CON01_z2_BAU_Mgt_1,ITA_CON01,Conifer type 01,zone 2,2,BAU_Mgt_1,1,PA_LD_CC,Clear-cut,3,76.22,140.766,3,AM1; AM2; AM3; AM4,
+PICUS,IT,CON01_z2_BAU_Mgt_2,ITA_CON01,Conifer type 01,zone 2,2,BAU_Mgt_2,2,PA_FS_AA_GSC,Group selection or target-diameter,3,76.22,140.965,3,AM1; AM2; AM3; AM4,
+PICUS,IT,CON01_z2_BAU_Mgt_3,ITA_CON01,Conifer type 01,zone 2,2,BAU_Mgt_3,3,PA_FS_AA_CCF,Continuous cover (selection),3,76.22,140.533,3,AM1; AM2; AM3; AM4,
+PICUS,IT,CON03_z2_BAU_Mgt_1,ITA_CON03,Conifer type 03,zone 2,2,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,2,16.75,136.516,3.5,AM1; AM2; AM3; AM4,
+PICUS,IT,CON03_z2_BAU_Mgt_2,ITA_CON03,Conifer type 03,zone 2,2,BAU_Mgt_2,2,PA_FS_AA_CCF,Continuous cover (selection),2,16.75,133.591,3.5,AM1; AM2; AM3; AM4,
+PICUS,IT,CON03_z3_BAU_Mgt_1,ITA_CON03,Conifer type 03,zone 3,3,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,6,127.38,144.896,4,AM1; AM2; AM3; AM4,
+PICUS,IT,CON03_z3_BAU_Mgt_2,ITA_CON03,Conifer type 03,zone 3,3,BAU_Mgt_2,2,PA_FS_AA_CCF,Continuous cover (selection),6,127.38,139.82,4,AM1; AM2; AM3; AM4,
+PICUS,IT,CONBLS01_z2_BAU_Mgt_1,ITA_CONBLS01,Conifer-broadleaf type 01,zone 2,2,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,14,80.53,110.963,3,AM3; AM4,
+PICUS,IT,CONBLS01_z2_BAU_Mgt_2,ITA_CONBLS01,Conifer-broadleaf type 01,zone 2,2,BAU_Mgt_2,2,PA_FS_AA_CCF,Continuous cover (selection),14,80.53,110.959,3,AM3; AM4,
+PICUS,IT,CONBLS01_z3_BAU_Mgt_1,ITA_CONBLS01,Conifer-broadleaf type 01,zone 3,3,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,23,68.78,151.011,4,AM3; AM4,
+PICUS,IT,CONBLS01_z3_BAU_Mgt_2,ITA_CONBLS01,Conifer-broadleaf type 01,zone 3,3,BAU_Mgt_2,2,PA_FS_AA_CCF,Continuous cover (selection),23,68.78,143.878,4,AM3; AM4,
+PICUS,IT,MIX02_z1_BAU_Mgt_1,ITA_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,3,168.87,101.353,3,AM3; AM4,
+PICUS,IT,MIX02_z2_BAU_Mgt_1,ITA_MIX02,Mixed type 02,zone 2,2,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,27,250.7,98.982,3,AM3; AM4,
+PICUS,IT,MIX02_z3_BAU_Mgt_1,ITA_MIX02,Mixed type 02,zone 3,3,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,35,173.94,101.047,3,AM3; AM4,
+PICUS,IT,PicAb1_z2_BAU_Mgt_1,ITA_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,16,53.62,156.189,4.5,AM1; AM2; AM3; AM4,
+PICUS,IT,PicAb1_z2_BAU_Mgt_2,ITA_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_2,2,PA_FS_AA_CCF,Continuous cover (selection),16,53.62,151.213,4.5,AM1; AM2; AM3; AM4,
+PICUS,IT,PicAb1_z3_BAU_Mgt_1,ITA_PicAb1,"Picea abies, few broadleaves",zone 3,3,BAU_Mgt_1,1,PA_FS_AA_GSC,Group selection or target-diameter,56,111.45,152.514,4,AM1; AM2; AM3; AM4,
+PICUS,IT,PicAb1_z3_BAU_Mgt_2,ITA_PicAb1,"Picea abies, few broadleaves",zone 3,3,BAU_Mgt_2,2,PA_FS_AA_CCF,Continuous cover (selection),56,111.45,147.435,4,AM1; AM2; AM3; AM4,
+PICUS,LT,CON06_z1_BAU_Mgt_1,EST_CON06,Conifer type 06,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,6.17,87.226,3,AM1; AM2; AM3; AM4,
+PICUS,LT,CON06_z1_BAU_Mgt_2,EST_CON06,Conifer type 06,zone 1,1,BAU_Mgt_2,2,PicAb_GSC,Group selection or target-diameter,1,6.17,86.737,3,AM1; AM2; AM3; AM4,
+PICUS,LT,CONBLS02_z1_BAU_Mgt_1,EST_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,17.63,46.723,2,AM1; AM2; AM3; AM4,
+PICUS,LT,CONBLS02_z1_BAU_Mgt_2,EST_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_2,2,PicAb_GSC,Group selection or target-diameter,1,17.63,46.597,2,AM1; AM2; AM3; AM4,
+PICUS,LT,CONBLS07_z1_BAU_Mgt_1,EST_CONBLS07,Conifer-broadleaf type 07,zone 1,1,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,86.39,23.254,1,AM1; AM2; AM3; AM4,
+PICUS,LT,MIX06_z1_BAU_Mgt_1,EST_MIX06,Mixed type 06,zone 1,1,BAU_Mgt_1,1,PicAb_BetSp_CC,Clear-cut,2,42.89,63.454,2.5,AM1; AM2; AM3; AM4,
+PICUS,LT,MIX06_z1_BAU_Mgt_2,EST_MIX06,Mixed type 06,zone 1,1,BAU_Mgt_2,2,PicAb_GSC,Group selection or target-diameter,2,42.89,61.777,2.5,AM1; AM2; AM3; AM4,
+PICUS,LT,MIX07_z1_BAU_Mgt_1,EST_MIX07,Mixed type 07,zone 1,1,BAU_Mgt_1,1,PinSy_BetPe_CC,Clear-cut,3,26.21,99.457,3,AM1; AM2; AM3; AM4,
+PICUS,LT,MIX07_z1_BAU_Mgt_2,EST_MIX07,Mixed type 07,zone 1,1,BAU_Mgt_2,2,PinSy_SW,Shelterwood,3,26.21,99.507,3,AM1; AM2; AM3; AM4,
+PICUS,LT,MIX09_z1_BAU_Mgt_1,EST_MIX09,Mixed type 09,zone 1,1,BAU_Mgt_1,1,PinSy_BetPe_CC,Clear-cut,1,19.01,57.615,2,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb-BetPe_z1_BAU_Mgt_1,EST_PicAb-BetPe,PicAb - BetPe,zone 1,1,BAU_Mgt_1,1,PicAb_BetSp_CC,Clear-cut,1,74.63,64.616,6,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb-BetPe_z1_BAU_Mgt_2,EST_PicAb-BetPe,PicAb - BetPe,zone 1,1,BAU_Mgt_2,2,PicAb_GSC,Group selection or target-diameter,1,74.63,88.17,6,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb-PinSy_z1_BAU_Mgt_1,EST_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,16.26,91.759,3,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb-PinSy_z1_BAU_Mgt_2,EST_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_2,2,PicAb_GSC,Group selection or target-diameter,1,16.26,91.087,3,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb1_z1_BAU_Mgt_1,EST_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,62.86,86.147,4,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb4_z1_BAU_Mgt_1,EST_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,30.43,101.023,4,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb5_z1_BAU_Mgt_1,EST_PicAb5,Picea abies with other conifers,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,4.32,108.515,5,AM1; AM2; AM3; AM4,
+PICUS,LT,PicAb6_z1_BAU_Mgt_1,EST_PicAb6,"Picea abies, variable mixture",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,2,22.47,91.362,3,AM1; AM2; AM3; AM4,
+PICUS,LT,PinSy_z1_BAU_Mgt_1,EST_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,6,663.68,123.644,4,AM1; AM2; AM3; AM4,
+PICUS,LT,PinSy-PicAb_z1_BAU_Mgt_1,EST_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,1,72.36,25.323,1,AM1; AM2; AM3; AM4,
+PICUS,LT,PinSy-PicAb_z1_BAU_Mgt_2,EST_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_2,2,PinSy_SW,Shelterwood,1,72.36,25.38,1,AM1; AM2; AM3; AM4,
+PICUS,NL,FagSy-QueRo_z1_BAU_Mgt_1,BDEN_FagSy-QueRo,FagSy - QueRo,zone 1,1,BAU_Mgt_1,1,General_SS_long,Shelterwood,4,3.06,132.941,3.5,AM1; AM2; AM3; AM4,
+PICUS,NL,MIX01_z1_BAU_Mgt_1,BDEN_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,19,39.74,86.723,5,AM1; AM2; AM3; AM4,
+PICUS,NL,PicAb1_z1_BAU_Mgt_1,BDEN_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,4,2.41,128.288,3,AM1; AM2; AM3; AM4,
+PICUS,NL,PicAb4_z1_BAU_Mgt_1,BDEN_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,General_CC,Clear-cut,2,0.95,145.129,3,AM1; AM2; AM3; AM4,
+PICUS,NL,PinSy_z1_BAU_Mgt_1,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,4,34.43,98.524,3,AM1; AM2; AM3; AM4,
+PICUS,NL,PinSy_z1_BAU_Mgt_2,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_2,2,PinSy_SS,Shelterwood,4,34.43,101.797,3,AM1; AM2; AM3; AM4,
+PICUS,PL,BLS01_z1_BAU_Mgt_1,BDEN_BLS01,Broadleaf type 01,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,25,468.05,131.926,4,AM1; AM2; AM3; AM4,
+PICUS,PL,BLSCON01_z1_BAU_Mgt_1,BDEN_BLSCON01,Broadleaf-conifer type 01,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,9,123.84,127.116,3,AM1; AM2; AM3; AM4,
+PICUS,PL,CON01_z1_BAU_Mgt_1,BDEN_CON01,Conifer type 01,zone 1,1,BAU_Mgt_1,1,CON_CC,Clear-cut,5,115.41,133.279,3,AM1; AM2; AM3; AM4,
+PICUS,PL,CON02_z1_BAU_Mgt_1,BDEN_CON02,Conifer type 02,zone 1,1,BAU_Mgt_1,1,CON_CC,Clear-cut,10,180.31,121.592,3.5,AM1; AM2; AM3; AM4,
+PICUS,PL,CONBLS01_z1_BAU_Mgt_1,BDEN_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_1,1,CON_CC,Clear-cut,18,165.88,122.861,3,AM1; AM2; AM3; AM4,
+PICUS,PL,CONBLS01_z1_BAU_Mgt_2,BDEN_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_2,2,FagSy_SW,Shelterwood,18,165.88,123.411,3,AM1; AM2; AM3; AM4,
+PICUS,PL,CONBLS02_z1_BAU_Mgt_1,BDEN_CONBLS02,Conifer-broadleaf type 02,zone 1,1,BAU_Mgt_1,1,QueSp_SW,Shelterwood,71,847.18,123.744,3,AM1; AM2; AM3; AM4,
+PICUS,PL,FagSy_z1_BAU_Mgt_1,BDEN_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,34,513.03,115.507,4,AM1; AM2; AM3; AM4,
+PICUS,PL,FagSy-PicAb_z1_BAU_Mgt_1,BDEN_FagSy-PicAb,FagSy - PicAb,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,6,103.23,99.107,3,AM1; AM2; AM3; AM4,
+PICUS,PL,FagSy-PinSy_z1_BAU_Mgt_1,BDEN_FagSy-PinSy,FagSy - PinSy,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,1,90.46,111.735,3,AM1; AM2; AM3; AM4,
+PICUS,PL,FagSy-QuePe_z1_BAU_Mgt_1,BDEN_FagSy-QuePe,FagSy - QuePe,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,6,48.96,123.807,3.5,AM1; AM2; AM3; AM4,
+PICUS,PL,MIX01_z1_BAU_Mgt_1,BDEN_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,QueSp_SW,Shelterwood,88,1009.39,107.518,3,AM1; AM2; AM3; AM4,
+PICUS,PL,MIX02_z1_BAU_Mgt_1,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,QueSp_SW,Shelterwood,2,56.85,121.645,3,AM1; AM2; AM3; AM4,
+PICUS,PL,MIX02_z1_BAU_Mgt_2,BDEN_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_2,2,FagSy_SW,Shelterwood,2,56.85,121.192,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PicAb-PinSy_z1_BAU_Mgt_1,BDEN_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_1,1,CON_CC,Clear-cut,21,98.18,129.012,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PicAb1_z1_BAU_Mgt_1,BDEN_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,17,262,102.918,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PicAb3_z1_BAU_Mgt_1,BDEN_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,2,14.29,189.672,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PicAb4_z1_BAU_Mgt_1,BDEN_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,4,43.99,114.396,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy_z1_BAU_Mgt_1,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,387,2888.34,106.083,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy_z1_BAU_Mgt_2,BDEN_PinSy,PinSy,zone 1,1,BAU_Mgt_2,2,General_SW,Shelterwood,387,2888.34,109.348,3,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy-BetPe_z1_BAU_Mgt_1,BDEN_PinSy-BetPe,PinSy - BetPe,zone 1,1,BAU_Mgt_1,1,PinSy_CC,Clear-cut,15,212.87,87.617,4,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy-BetPe_z1_BAU_Mgt_2,BDEN_PinSy-BetPe,PinSy - BetPe,zone 1,1,BAU_Mgt_2,2,General_SW,Shelterwood,15,212.87,95.743,4,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy-FagSy_z1_BAU_Mgt_1,BDEN_PinSy-FagSy,PinSy - FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,16,101.28,124.782,3.5,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy-PicAb_z1_BAU_Mgt_1,BDEN_PinSy-PicAb,PinSy - PicAb,zone 1,1,BAU_Mgt_1,1,CON_CC,Clear-cut,19,185.82,124.014,4,AM1; AM2; AM3; AM4,
+PICUS,PL,PinSy-QueRo_z1_BAU_Mgt_1,BDEN_PinSy-QueRo,PinSy - QueRo,zone 1,1,BAU_Mgt_1,1,QueSp_SW,Shelterwood,18,70.48,117.213,4,AM1; AM2; AM3; AM4,
+PICUS,PL,PicAb-FagSy_z1_BAU_Mgt_1,CZE_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_1,1,General_SW,Shelterwood,8,7.17,168.551,4,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS02_z2_BAU_Mgt_1,AUT_CONBLS02,Conifer-broadleaf type 02,zone 2,2,BAU_Mgt_1,1,PicAb_SW,Shelterwood,1,25.23,111.688,4,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS02_z2_BAU_Mgt_2,AUT_CONBLS02,Conifer-broadleaf type 02,zone 2,2,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),1,25.23,112.875,4,AM1; AM2; AM3; AM4,
+PICUS,RO,LarDe-PicAb_z2_BAU_Mgt_1,AUT_LarDe-PicAb,LarDe - PicAb,zone 2,2,BAU_Mgt_1,1,LarDe_SW,Shelterwood,1,20.79,67.455,2,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb-AbiAl_z2_BAU_Mgt_1,AUT_PicAb-AbiAl,PicAb - AbiAl,zone 2,2,BAU_Mgt_1,1,PicAb_AbAl_CC,Clear-cut,2,144.98,111.795,3.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb-AbiAl_z2_BAU_Mgt_2,AUT_PicAb-AbiAl,PicAb - AbiAl,zone 2,2,BAU_Mgt_2,2,PicAb_SW,Shelterwood,2,144.98,111.774,3.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb4_z2_BAU_Mgt_1,AUT_PicAb4,Picea abies with broadleaves,zone 2,2,BAU_Mgt_1,1,PicAb_SW,Shelterwood,1,42.31,115.314,3,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb4_z2_BAU_Mgt_2,AUT_PicAb4,Picea abies with broadleaves,zone 2,2,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),1,42.31,112.229,3,AM1; AM2; AM3; AM4,
+PICUS,RO,CON05_z2_BAU_Mgt_1,BGR_CON05,Conifer type 05,zone 2,2,BAU_Mgt_1,1,PinNi_SW,Shelterwood,1,4.12,98.649,4,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS03_z1_BAU_Mgt_1,BGR_CONBLS03,Conifer-broadleaf type 03,zone 1,1,BAU_Mgt_1,1,PicAb_SW,Shelterwood,30,141.9,99.391,3,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS03_z1_BAU_Mgt_2,BGR_CONBLS03,Conifer-broadleaf type 03,zone 1,1,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),30,141.9,98.66,3,AM1; AM2; AM3; AM4,
+PICUS,RO,PinNi_z1_BAU_Mgt_1,BGR_PinNi,PinNi,zone 1,1,BAU_Mgt_1,1,PinNi_SW,Shelterwood,1,8.69,102.359,7,AM1; AM2; AM3; AM4,
+PICUS,RO,PinSy-FagSy_z2_BAU_Mgt_1,BGR_PinSy-FagSy,PinSy - FagSy,zone 2,2,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,29.78,102.584,5,AM1; AM2; AM3; AM4,
+PICUS,RO,PinSy-FagSy_z2_BAU_Mgt_2,BGR_PinSy-FagSy,PinSy - FagSy,zone 2,2,BAU_Mgt_2,2,PinSy_CCF,Continuous cover (selection),1,29.78,99.139,5,AM1; AM2; AM3; AM4,
+PICUS,RO,CON01_z2_BAU_Mgt_1,CZE_CON01,Conifer type 01,zone 2,2,BAU_Mgt_1,1,PicAb_AbAl_CC,Clear-cut,10,25.88,138.35,3.5,AM1; AM2; AM3; AM4,
+PICUS,RO,CON01_z2_BAU_Mgt_2,CZE_CON01,Conifer type 01,zone 2,2,BAU_Mgt_2,2,PicAb_SW,Shelterwood,10,25.88,138.232,3.5,AM1; AM2; AM3; AM4,
+PICUS,RO,CON02_z2_BAU_Mgt_1,CZE_CON02,Conifer type 02,zone 2,2,BAU_Mgt_1,1,CON_SW,Shelterwood,5,7.09,118.98,3,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS01_z2_BAU_Mgt_1,CZE_CONBLS01,Conifer-broadleaf type 01,zone 2,2,BAU_Mgt_1,1,PicAb_SW,Shelterwood,3,15.51,118.306,3,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS01_z2_BAU_Mgt_2,CZE_CONBLS01,Conifer-broadleaf type 01,zone 2,2,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),3,15.51,114.528,3,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS02_z2_BAU_Mgt_1,CZE_CONBLS02,Conifer-broadleaf type 02,zone 2,2,BAU_Mgt_1,1,CON_SW,Shelterwood,6,15.8,130.585,5,AM1; AM2; AM3; AM4,
+PICUS,RO,CONBLS03_z1_BAU_Mgt_1,CZE_CONBLS03,Conifer-broadleaf type 03,zone 1,1,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,2.65,151.993,5,AM1; AM2; AM3; AM4,
+PICUS,RO,FagSy-PicAb_z1_BAU_Mgt_1,CZE_FagSy-PicAb,FagSy - PicAb,zone 1,1,BAU_Mgt_1,1,FagSy_SW,Shelterwood,2,10.57,136.181,3.5,AM1; AM2; AM3; AM4,
+PICUS,RO,FagSy-PicAb_z1_BAU_Mgt_2,CZE_FagSy-PicAb,FagSy - PicAb,zone 1,1,BAU_Mgt_2,2,FagSy_CCF,Continuous cover (selection),2,10.57,135.917,3.5,AM1; AM2; AM3; AM4,
+PICUS,RO,FagSy-PicAb_z2_BAU_Mgt_1,CZE_FagSy-PicAb,FagSy - PicAb,zone 2,2,BAU_Mgt_1,1,FagSy_SW,Shelterwood,1,13.8,54.631,2,AM1; AM2; AM3; AM4,
+PICUS,RO,FagSy-PicAb_z2_BAU_Mgt_2,CZE_FagSy-PicAb,FagSy - PicAb,zone 2,2,BAU_Mgt_2,2,FagSy_CCF,Continuous cover (selection),1,13.8,56.714,2,AM1; AM2; AM3; AM4,
+PICUS,RO,MIX01_z1_BAU_Mgt_1,CZE_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,PicAb_SW,Shelterwood,4,33.88,106.068,3,AM1; AM2; AM3; AM4,
+PICUS,RO,MIX01_z1_BAU_Mgt_2,CZE_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),4,33.88,101.993,3,AM1; AM2; AM3; AM4,
+PICUS,RO,MIX01_z2_BAU_Mgt_1,CZE_MIX01,Mixed type 01,zone 2,2,BAU_Mgt_1,1,PicAb_SW,Shelterwood,13,25.51,105.802,3,AM1; AM2; AM3; AM4,
+PICUS,RO,MIX01_z2_BAU_Mgt_2,CZE_MIX01,Mixed type 01,zone 2,2,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),13,25.51,102.499,3,AM1; AM2; AM3; AM4,
+PICUS,RO,MIX02_z2_BAU_Mgt_1,CZE_MIX02,Mixed type 02,zone 2,2,BAU_Mgt_1,1,PinSy_SW,Shelterwood,6,13.07,128.307,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,MIX02_z2_BAU_Mgt_2,CZE_MIX02,Mixed type 02,zone 2,2,BAU_Mgt_2,2,PinSy_CCF,Continuous cover (selection),6,13.07,132.934,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb-FagSy_z1_BAU_Mgt_1,CZE_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_1,1,PicAb_SW,Shelterwood,1,7.28,18.224,1,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb-FagSy_z1_BAU_Mgt_2,CZE_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),1,7.28,18.144,1,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb-FagSy_z2_BAU_Mgt_1,CZE_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_1,1,PicAb_SW,Shelterwood,4,42.23,181.654,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb-FagSy_z2_BAU_Mgt_2,CZE_PicAb-FagSy,PicAb - FagSy,zone 2,2,BAU_Mgt_2,2,PicAb_CCF,Continuous cover (selection),4,42.23,179.421,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb3_z1_BAU_Mgt_1,CZE_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_CC,Clear-cut,2,3.92,174.898,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb3_z1_BAU_Mgt_2,CZE_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_SW,Shelterwood,2,3.92,175.033,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb3_z2_BAU_Mgt_1,CZE_PicAb3,Picea abies with some broadleaves,zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,1,9.33,181.545,4,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb3_z2_BAU_Mgt_2,CZE_PicAb3,Picea abies with some broadleaves,zone 2,2,BAU_Mgt_2,2,PicAb_SW,Shelterwood,1,9.33,180.505,4,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb6_z2_BAU_Mgt_1,CZE_PicAb6,"Picea abies, variable mixture",zone 2,2,BAU_Mgt_1,1,PicAb_CC,Clear-cut,6,3.86,136.119,4,AM1; AM2; AM3; AM4,
+PICUS,RO,PicAb6_z2_BAU_Mgt_2,CZE_PicAb6,"Picea abies, variable mixture",zone 2,2,BAU_Mgt_2,2,PicAb_SW,Shelterwood,6,3.86,147.662,4,AM1; AM2; AM3; AM4,
+PICUS,RO,PinSy_z2_BAU_Mgt_1,CZE_PinSy,PinSy,zone 2,2,BAU_Mgt_1,1,PinSy_SW,Shelterwood,6,5.17,139.153,4.5,AM1; AM2; AM3; AM4,
+PICUS,RO,PinSy_z3_BAU_Mgt_1,CZE_PinSy,PinSy,zone 3,3,BAU_Mgt_1,1,PinSy_SW,Shelterwood,1,0.36,140.737,5,AM1; AM2; AM3; AM4,
+PICUS,SI,BLSCON02_z2_BAU_Mgt_1,ABCS_BLSCON02,Broadleaf-conifer type 02,zone 2,2,BAU_Mgt_1,1,FagSy_GSC,Group selection or target-diameter,15,27.21,112.876,5,AM1; AM2; AM3; AM4,
+PICUS,SI,CON01_z1_BAU_Mgt_1,ABCS_CON01,Conifer type 01,zone 1,1,BAU_Mgt_1,1,PicAb_GSC>1000m,Group selection or target-diameter,13,54.35,141.123,5,AM1; AM2; AM3; AM4,
+PICUS,SI,CON01_z1_BAU_Mgt_2,ABCS_CON01,Conifer type 01,zone 1,1,BAU_Mgt_2,2,PicAb_GSC<1000m,Group selection or target-diameter,13,54.35,141.338,5,AM1; AM2; AM3; AM4,
+PICUS,SI,CON01_z2_BAU_Mgt_1,ABCS_CON01,Conifer type 01,zone 2,2,BAU_Mgt_1,1,PicAb_GSC>1000m,Group selection or target-diameter,4,24.12,120.566,4,AM1; AM2; AM3; AM4,
+PICUS,SI,CON01_z2_BAU_Mgt_2,ABCS_CON01,Conifer type 01,zone 2,2,BAU_Mgt_2,2,PicAb_GSC<1000m,Group selection or target-diameter,4,24.12,120.549,4,AM1; AM2; AM3; AM4,
+PICUS,SI,FagSy-AcePs_z1_BAU_Mgt_1,ABCS_FagSy-AcePs,FagSy - AcePs,zone 1,1,BAU_Mgt_1,1,FagSy_GSC,Group selection or target-diameter,34,19.25,104.415,5,AM1; AM2; AM3; AM4,
+PICUS,SI,PicAb-FagSy_z1_BAU_Mgt_1,ABCS_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt_1,1,General_GSC,Group selection or target-diameter,9,56.06,94.148,4,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy_z2_BAU_Mgt_1,AUT_FagSy,FagSy,zone 2,2,BAU_Mgt_1,1,FagSy_TDH_SW,Shelterwood,7,28.76,41.26,2,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy_z2_BAU_Mgt_2,AUT_FagSy,FagSy,zone 2,2,BAU_Mgt_2,2,FagSy_GSC,Group selection or target-diameter,7,28.76,41.839,2,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX05_z1_BAU_Mgt_1,AUT_MIX05,Mixed type 05,zone 1,1,BAU_Mgt_1,1,General_GSC,Group selection or target-diameter,2,2.47,109.844,4,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX05_z1_BAU_Mgt_2,AUT_MIX05,Mixed type 05,zone 1,1,BAU_Mgt_2,2,PicAb_SSW,Strip shelterwood,2,2.47,109.899,4,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX05_z2_BAU_Mgt_1,AUT_MIX05,Mixed type 05,zone 2,2,BAU_Mgt_1,1,General_GSC,Group selection or target-diameter,16,15.69,91.837,3.5,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX05_z2_BAU_Mgt_2,AUT_MIX05,Mixed type 05,zone 2,2,BAU_Mgt_2,2,PicAb_SSW,Strip shelterwood,16,15.69,91.998,3.5,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb1_z1_BAU_Mgt_1,AUT_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,10.89,134.163,4,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb1_z1_BAU_Mgt_2,AUT_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_2,2,PicAb_CC,Clear-cut,1,10.89,137.625,4,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb1_z2_BAU_Mgt_1,AUT_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,20,77.72,114.125,5,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb1_z2_BAU_Mgt_2,AUT_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt_2,2,PicAb_CC,Clear-cut,20,77.72,114.091,5,AM1; AM2; AM3; AM4,
+PICUS,SK,BLS05_z1_BAU_Mgt_1,CZE_BLS05,Broadleaf type 05,zone 1,1,BAU_Mgt_1,1,General_BLS_GSC,Group selection or target-diameter,12,89.66,151.943,4,AM1; AM2; AM3; AM4,
+PICUS,SK,BLSCON02_z1_BAU_Mgt_1,CZE_BLSCON02,Broadleaf-conifer type 02,zone 1,1,BAU_Mgt_1,1,General_BLS_GSC,Group selection or target-diameter,16,80.09,153.989,4,AM1; AM2; AM3; AM4,
+PICUS,SK,BLSCON02_z2_BAU_Mgt_1,CZE_BLSCON02,Broadleaf-conifer type 02,zone 2,2,BAU_Mgt_1,1,General_BLS_GSC,Group selection or target-diameter,3,11.98,61.739,2,AM1; AM2; AM3; AM4,
+PICUS,SK,CON01_z1_BAU_Mgt_1,CZE_CON01,Conifer type 01,zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,8.75,146.987,6,AM1; AM2; AM3; AM4,
+PICUS,SK,CONBLS01_z1_BAU_Mgt_1,CZE_CONBLS01,Conifer-broadleaf type 01,zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,18.64,122.892,3,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy_z1_BAU_Mgt_1,CZE_FagSy,FagSy,zone 1,1,BAU_Mgt_1,1,FagSy_GSC,Group selection or target-diameter,16,138.1,132.494,4,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy_z1_BAU_Mgt_2,CZE_FagSy,FagSy,zone 1,1,BAU_Mgt_2,2,FagSy_TDH_SW,Shelterwood,16,138.1,130.583,4,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy_z2_BAU_Mgt_1,CZE_FagSy,FagSy,zone 2,2,BAU_Mgt_1,1,FagSy_GSC,Group selection or target-diameter,4,23.45,116.334,3.5,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy_z2_BAU_Mgt_2,CZE_FagSy,FagSy,zone 2,2,BAU_Mgt_2,2,FagSy_TDH_SW,Shelterwood,4,23.45,117.579,3.5,AM1; AM2; AM3; AM4,
+PICUS,SK,FagSy-PicAb_z1_BAU_Mgt_1,CZE_FagSy-PicAb,FagSy - PicAb,zone 1,1,BAU_Mgt_1,1,General_BLS_GSC,Group selection or target-diameter,26,25.88,63.692,2,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX01_z1_BAU_Mgt_1,CZE_MIX01,Mixed type 01,zone 1,1,BAU_Mgt_1,1,General_GSC,Group selection or target-diameter,12,51.89,82.863,2.5,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX02_z1_BAU_Mgt_1,CZE_MIX02,Mixed type 02,zone 1,1,BAU_Mgt_1,1,General_GSC,Group selection or target-diameter,13,20.03,110.642,4,AM1; AM2; AM3; AM4,
+PICUS,SK,MIX03_z1_BAU_Mgt_1,CZE_MIX03,Mixed type 03,zone 1,1,BAU_Mgt_1,1,General_BLS_GSC,Group selection or target-diameter,7,21.75,152.501,5,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb-PinSy_z1_BAU_Mgt_1,CZE_PicAb-PinSy,PicAb - PinSy,zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,1.35,77.995,2,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb1_z1_BAU_Mgt_1,CZE_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,10,85.61,166.838,4,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb1_z1_BAU_Mgt_2,CZE_PicAb1,"Picea abies, few broadleaves",zone 1,1,BAU_Mgt_2,2,PicAb_CC,Clear-cut,10,85.61,148.363,4,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb3_z1_BAU_Mgt_1,CZE_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,16.87,144.685,8,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb3_z1_BAU_Mgt_2,CZE_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_CC,Clear-cut,1,16.87,125.682,8,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb4_z1_BAU_Mgt_1,CZE_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,12.65,76.935,2,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb4_z1_BAU_Mgt_2,CZE_PicAb4,Picea abies with broadleaves,zone 1,1,BAU_Mgt_2,2,PicAb_CC,Clear-cut,1,12.65,80.032,2,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb6_z1_BAU_Mgt_1,CZE_PicAb6,"Picea abies, variable mixture",zone 1,1,BAU_Mgt_1,1,PicAb_SSW,Strip shelterwood,1,1.4,143.784,3,AM1; AM2; AM3; AM4,
+PICUS,SK,PicAb6_z1_BAU_Mgt_2,CZE_PicAb6,"Picea abies, variable mixture",zone 1,1,BAU_Mgt_2,2,PicAb_CC,Clear-cut,1,1.4,143.194,3,AM1; AM2; AM3; AM4,
+PICUS,SK,PinSy_z1_BAU_Mgt_1,CZE_PinSy,PinSy,zone 1,1,BAU_Mgt_1,1,PinSy_GSC,Group selection or target-diameter,25,26.41,118.781,4,AM1; AM2; AM3; AM4,
+PICUS,SK,PinSy_z1_BAU_Mgt_2,CZE_PinSy,PinSy,zone 1,1,BAU_Mgt_2,2,PinSy_CC,Clear-cut,25,26.41,93.287,4,AM1; AM2; AM3; AM4,
+3D-CMCC-FEM,BG,BLS12_z2_BAU_Mgt1,BGR_BLS12,Broadleaf type 12,zone 2,2,BAU_Mgt1,1,FagSy_SW,Shelterwood,5,72.42,46.466,2,AM1 (SW90); AM2 (SC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,BG,BLS12_z3_BAU_Mgt1,BGR_BLS12,Broadleaf type 12,zone 3,3,BAU_Mgt1,1,FagSy_SW,Shelterwood,1,6.92,45.59,2,AM1 (SW90); AM2 (SC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,BG,BLSCON02_z2_BAU_Mgt1,BGR_BLSCON02,Broadleaf-conifer type 02,zone 2,2,BAU_Mgt1,1,FagSy_SW,Shelterwood,1,34.94,62.971,2,AM1 (SW90); AM2 (SC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,BG,CON05_z2_BAU_Mgt1,BGR_CON05,Conifer type 05,zone 2,2,BAU_Mgt1,1,PinNi_SW,Shelterwood,7,7.64,61.444,5,AM1 (CC70); AM2 (SC); AM3 (GSC); AM4 (GSC); AM4 (PinSy),AM1 (SCSW): incomplete: all climates on 1 of 8 stands; AM2 (SCSW): incomplete: all climates on 1 of 8 stands
+3D-CMCC-FEM,BG,CON05_z2_BAU_Mgt2,BGR_CON05,Conifer type 05,zone 2,2,BAU_Mgt2,2,PinNi_GSC,Group selection or target-diameter,7,7.64,61.444,5,AM1 (CC70); AM2 (SC); AM3 (GSC); AM4 (GSC); AM4 (PinSy),AM1 (SCSW): incomplete: all climates on 1 of 8 stands; AM2 (SCSW): incomplete: all climates on 1 of 8 stands
+3D-CMCC-FEM,BG,CON06_z2_BAU_Mgt1,BGR_CON06,Conifer type 06,zone 2,2,BAU_Mgt1,1,PinSy_SW,Shelterwood,3,12.59,86.662,2,AM1 (SCSW); AM2 (SCSW); AM3 (GSC),AM1 (CC70): incomplete: all climates on 1 of 4 stands; AM2 (SC): incomplete: all climates on 1 of 4 stands; AM4 (GSC): incomplete: all climates on 1 of 4 stands; AM4 (PinSy): incomplete: all climates on 1 of 4 stands
+3D-CMCC-FEM,BG,CON08_z3_BAU_Mgt1,BGR_CON08,Conifer type 08,zone 3,3,BAU_Mgt1,1,PinSy_SW,Shelterwood,1,19.45,103.85,4,AM1 (SCSW); AM2 (SCSW); AM3 (GSC),""
+3D-CMCC-FEM,BG,CONBLS04_z2_BAU_Mgt1,BGR_CONBLS04,Conifer-broadleaf type 04,zone 2,2,BAU_Mgt1,1,PinSy_SW,Shelterwood,4,12.33,47.306,1.5,AM1 (SCSW); AM2 (SCSW); AM3 (GSC),""
+3D-CMCC-FEM,BG,PicAb5_z2_BAU_Mgt1,BGR_PicAb5,Picea abies with other conifers,zone 2,2,BAU_Mgt1,1,PicAb_SW,Shelterwood,1,3.69,73.895,2,AM1 (SC); AM2 (SCSW); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,BG,PinNi_z1_BAU_Mgt1,BGR_PinNi,PinNi,zone 1,1,BAU_Mgt1,1,PinNi_SW,Shelterwood,2,68.97,54.344,2.5,AM1 (CC70); AM2 (SC); AM3 (GSC); AM4 (GSC); AM4 (PinSy),""
+3D-CMCC-FEM,BG,PinNi_z1_BAU_Mgt2,BGR_PinNi,PinNi,zone 1,1,BAU_Mgt2,2,PinNi_GSC,Group selection or target-diameter,2,68.97,54.344,2.5,AM1 (CC70); AM2 (SC); AM3 (GSC); AM4 (GSC); AM4 (PinSy),""
+3D-CMCC-FEM,BG,PinSy-FagSy_z2_BAU_Mgt1,BGR_PinSy-FagSy,PinSy - FagSy,zone 2,2,BAU_Mgt1,1,PinSy_SW,Shelterwood,4,34.46,102.242,4.5,AM1 (SW90); AM2 (SC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,BG,PinSy-PicAb_z2_BAU_Mgt1,BGR_PinSy-PicAb,PinSy - PicAb,zone 2,2,BAU_Mgt1,1,PinSy_SW,Shelterwood,1,6.3,118.244,5,AM1 (SCSW); AM2 (SCSW); AM3 (GSC),""
+3D-CMCC-FEM,ES,BLS01_z1_BAU_Mgt1,ESP_BLS01,Broadleaf type 01,zone 1,1,BAU_Mgt1,1,General_SS,Shelterwood,74,850.55,35.582,2,AM3 (SS); AM4 (04),
+3D-CMCC-FEM,ES,BLS01_z1_BAU_Mgt2,ESP_BLS01,Broadleaf type 01,zone 1,1,BAU_Mgt2,2,QueSp_cop_long,Coppice,56,850.55,35.469,2,AM3 (SS); AM4 (04),
+3D-CMCC-FEM,ES,BLS02_z1_BAU_Mgt1,ESP_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt1,1,General_SS,Shelterwood,5,264.33,30.077,4,AM3 (SS),
+3D-CMCC-FEM,ES,BLS02_z1_BAU_Mgt2,ESP_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt2,2,QueSp_cop_long,Coppice,10,264.33,11.243,3,AM3 (SS),
+3D-CMCC-FEM,ES,BLSCON03_z1_BAU_Mgt1,ESP_BLSCON03,Broadleaf-conifer type 03,zone 1,1,BAU_Mgt1,1,CON-BLS_GSC,Group selection or target-diameter,11,66.43,35.011,3,AM3 (GSC),
+3D-CMCC-FEM,ES,BLSCON03_z1_BAU_Mgt2,ESP_BLSCON03,Broadleaf-conifer type 03,zone 1,1,BAU_Mgt2,2,General_CC_long,Clear-cut,11,66.43,35.011,3,AM1 (CC); AM3 (GSC),
+3D-CMCC-FEM,ES,BLSCON08_z2_BAU_Mgt1,ESP_BLSCON08,Broadleaf-conifer type 08,zone 2,2,BAU_Mgt1,1,CON-BLS_GSC,Group selection or target-diameter,6,85.28,29.479,2.5,AM3 (GSC),
+3D-CMCC-FEM,ES,BLSCON08_z2_BAU_Mgt2,ESP_BLSCON08,Broadleaf-conifer type 08,zone 2,2,BAU_Mgt2,2,General_CC_long,Clear-cut,6,85.28,29.479,2.5,AM1 (CC); AM3 (GSC),
+3D-CMCC-FEM,ES,PinMed-QueRo_z1_BAU_Mgt1,ESP_PinMed-QueRo,Mediterranean pines - QueRo,zone 1,1,BAU_Mgt1,1,PinPi_CC,Clear-cut,9,26.39,45.136,3,AM1 (CC); AM2 (CC); AM3 (GSC); AM4 (02),
+3D-CMCC-FEM,ES,QueMed-JunSp_z1_BAU_Mgt1,ESP_QueMed-JunSp,Mediterranean oaks - Juniperus,zone 1,1,BAU_Mgt1,1,General_CC_long,Clear-cut,1,16.83,10.502,2,AM1 (CC); AM3 (GSC),
+3D-CMCC-FEM,ES,QueMed-PinMed_z1_BAU_Mgt1,ESP_QueMed-PinMed,Mediterranean oaks - Mediterranean pines,zone 1,1,BAU_Mgt1,1,CON-BLS_GSC,Group selection or target-diameter,12,107.71,28.509,3,AM3 (GSC),
+3D-CMCC-FEM,ES,QueMed-PinNi_z1_BAU_Mgt1,ESP_QueMed-PinNi,Mediterranean oaks - PinNi,zone 1,1,BAU_Mgt1,1,CON-BLS_GSC,Group selection or target-diameter,6,14.63,43.267,3,AM3 (GSC),
+3D-CMCC-FEM,ES,QueMed-PinNi_z2_BAU_Mgt1,ESP_QueMed-PinNi,Mediterranean oaks - PinNi,zone 2,2,BAU_Mgt1,1,CON-BLS_GSC,Group selection or target-diameter,14,67.85,35.293,3,AM3 (GSC),
+3D-CMCC-FEM,ES,QueMed-QueSu_z1_BAU_Mgt1,ESP_QueMed-QueSu,Mediterranean oaks - QueSu,zone 1,1,BAU_Mgt1,1,QueSp_SS,Shelterwood,34,115.94,29.079,5.5,AM3 (SS),
+3D-CMCC-FEM,ES,QuePe_z2_BAU_Mgt1,ESP_QuePe,QuePe,zone 2,2,BAU_Mgt1,1,QueSp_cop,Coppice,1,35.66,75.632,5,AM1 (Cop); AM2 (02); AM3 (Cop); AM3 (SS); AM4 (02); AM4 (05),
+3D-CMCC-FEM,ES,QuePe_z2_BAU_Mgt3,ESP_QuePe,QuePe,zone 2,2,BAU_Mgt3,3,General_SS,Shelterwood,1,35.66,75.632,5,AM3 (SS); AM4 (05),
+3D-CMCC-FEM,IT,BLS02_z1_BAU_Mgt2,ITA_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt2,2,Qu_SW,Shelterwood,17,885.64,49.092,4,AM1 (SS); AM3 (SS),""
+3D-CMCC-FEM,IT,BLS02_z1_BAU_Mgt3,ITA_BLS02,Broadleaf type 02,zone 1,1,BAU_Mgt3,3,Qu_no_man,No management,17,885.64,49.092,4,AM1 (SS); AM3 (SS),""
+3D-CMCC-FEM,IT,BLS04_z2_BAU_Mgt2,ITA_BLS04,Broadleaf type 04,zone 2,2,BAU_Mgt2,2,Qu_SW,Shelterwood,4,174.28,53.451,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,BLS04_z2_BAU_Mgt3,ITA_BLS04,Broadleaf type 04,zone 2,2,BAU_Mgt3,3,Qu_no_man,No management,4,174.28,53.451,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,BLS05_z1_BAU_Mgt1,ITA_BLS05,Broadleaf type 05,zone 1,1,BAU_Mgt1,1,FS_cop,Coppice,41,43.12,79.448,3,AM1 (Cop2); AM2 (Cop2); AM3 (Cop2); AM4 (Cop2),""
+3D-CMCC-FEM,IT,BLS05_z1_BAU_Mgt2,ITA_BLS05,Broadleaf type 05,zone 1,1,BAU_Mgt2,2,FS_SW,Shelterwood,28,43.12,85.66,4,AM1 (SS); AM2 (SS),AM3 (SS): incomplete: all climates on 3 of 41 stands; AM4 (SS): incomplete: all climates on 3 of 41 stands
+3D-CMCC-FEM,IT,BLS05_z1_BAU_Mgt3,ITA_BLS05,Broadleaf type 05,zone 1,1,BAU_Mgt3,3,FS_no_man,No management,17,43.12,85.771,4,AM1 (SS); AM2 (SS),AM3 (SS): incomplete: all climates on 3 of 17 stands; AM4 (SS): incomplete: all climates on 3 of 17 stands
+3D-CMCC-FEM,IT,BLS05_z2_BAU_Mgt1,ITA_BLS05,Broadleaf type 05,zone 2,2,BAU_Mgt1,1,FS_cop,Coppice,72,178.52,77.512,3,AM1 (Cop2); AM2 (Cop2); AM3 (Cop2); AM4 (Cop2),""
+3D-CMCC-FEM,IT,BLS05_z2_BAU_Mgt2,ITA_BLS05,Broadleaf type 05,zone 2,2,BAU_Mgt2,2,FS_SW,Shelterwood,72,178.52,75.252,3,AM1 (SS),AM2 (SS): incomplete: all climates on 32 of 72 stands; AM3 (SS): incomplete: all climates on 2 of 72 stands; AM4 (SS): incomplete: all climates on 2 of 72 stands
+3D-CMCC-FEM,IT,BLS05_z2_BAU_Mgt3,ITA_BLS05,Broadleaf type 05,zone 2,2,BAU_Mgt3,3,FS_no_man,No management,27,178.52,85.488,4,AM1 (SS); AM2 (SS),AM3 (SS): incomplete: all climates on 2 of 27 stands; AM4 (SS): incomplete: all climates on 2 of 27 stands
+3D-CMCC-FEM,IT,BLS05_z3_BAU_Mgt1,ITA_BLS05,Broadleaf type 05,zone 3,3,BAU_Mgt1,1,FS_cop,Coppice,2,33.17,69.712,3,AM1 (Cop2); AM2 (Cop2); AM3 (Cop2); AM4 (Cop2),""
+3D-CMCC-FEM,IT,BLS05_z3_BAU_Mgt2,ITA_BLS05,Broadleaf type 05,zone 3,3,BAU_Mgt2,2,FS_SW,Shelterwood,1,33.17,82.47,4,AM1 (SS); AM2 (SS),AM3 (SS): incomplete: all climates on 0 of 2 stands; AM4 (SS): incomplete: all climates on 0 of 2 stands
+3D-CMCC-FEM,IT,BLS05_z3_BAU_Mgt3,ITA_BLS05,Broadleaf type 05,zone 3,3,BAU_Mgt3,3,FS_no_man,No management,1,33.17,82.47,4,AM1 (SS); AM2 (SS),""
+3D-CMCC-FEM,IT,BLSCON01_z3_BAU_Mgt1,ITA_BLSCON01,Broadleaf-conifer type 01,zone 3,3,BAU_Mgt1,1,FS_cop,Coppice,3,31.66,77.587,3,AM1 (Cop2); AM2 (Cop2); AM3 (Cop2); AM4 (Cop2),""
+3D-CMCC-FEM,IT,BLSCON01_z3_BAU_Mgt2,ITA_BLSCON01,Broadleaf-conifer type 01,zone 3,3,BAU_Mgt2,2,FS_SW,Shelterwood,3,31.66,78.516,3,AM1 (SS),AM2 (SS): incomplete: all climates on 0 of 3 stands; AM3 (SS): incomplete: all climates on 0 of 3 stands; AM4 (SS): incomplete: all climates on 0 of 3 stands
+3D-CMCC-FEM,IT,CON01_z2_BAU_Mgt1,ITA_CON01,Conifer type 01,zone 2,2,BAU_Mgt1,1,PA_LD_CC,Clear-cut,3,76.22,132.662,4,AM3 (GSC); AM4 (GSC),AM1 (CC): incomplete: all climates on 1 of 4 stands; AM2 (CC): incomplete: all climates on 1 of 4 stands
+3D-CMCC-FEM,IT,CON01_z2_BAU_Mgt2,ITA_CON01,Conifer type 01,zone 2,2,BAU_Mgt2,2,PA_FS_AA_GSC,Group selection or target-diameter,3,76.22,132.662,4,AM3 (GSC); AM4 (GSC),AM1 (CC): incomplete: all climates on 1 of 5 stands; AM2 (CC): incomplete: all climates on 1 of 5 stands
+3D-CMCC-FEM,IT,CON01_z2_BAU_Mgt3,ITA_CON01,Conifer type 01,zone 2,2,BAU_Mgt3,3,PA_FS_AA_CCF,Continuous cover (selection),3,76.22,132.662,4,AM3 (GSC); AM4 (GSC),AM1 (CC): incomplete: all climates on 1 of 5 stands; AM2 (CC): incomplete: all climates on 1 of 5 stands
+3D-CMCC-FEM,IT,CON01_z3_BAU_Mgt1,ITA_CON01,Conifer type 01,zone 3,3,BAU_Mgt1,1,PA_LD_CC,Clear-cut,2,31.92,135.044,4.5,AM1 (CC); AM2 (CC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,CON01_z3_BAU_Mgt2,ITA_CON01,Conifer type 01,zone 3,3,BAU_Mgt2,2,PA_FS_AA_GSC,Group selection or target-diameter,2,31.92,135.044,4.5,AM1 (CC); AM2 (CC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,CON01_z3_BAU_Mgt3,ITA_CON01,Conifer type 01,zone 3,3,BAU_Mgt3,3,PA_FS_AA_CCF,Continuous cover (selection),2,31.92,135.044,4.5,AM1 (CC); AM2 (CC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,CON03_z3_BAU_Mgt1,ITA_CON03,Conifer type 03,zone 3,3,BAU_Mgt1,1,PA_FS_AA_GSC,Group selection or target-diameter,10,127.38,133.92,4,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,CON03_z3_BAU_Mgt2,ITA_CON03,Conifer type 03,zone 3,3,BAU_Mgt2,2,PA_FS_AA_CCF,Continuous cover (selection),10,127.38,133.92,4,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,FagSy_z1_BAU_Mgt1,ITA_FagSy,FagSy,zone 1,1,BAU_Mgt1,1,FS_SW,Shelterwood,151,616.97,58.378,3,AM1 (SS),AM2 (SS): incomplete: all climates on 34 of 151 stands; AM3 (SS): incomplete: all climates on 9 of 151 stands; AM4 (SS): incomplete: all climates on 9 of 151 stands
+3D-CMCC-FEM,IT,FagSy_z1_BAU_Mgt2,ITA_FagSy,FagSy,zone 1,1,BAU_Mgt2,2,FS_cop,Coppice,151,616.97,63.364,3,AM1 (Cop2); AM2 (Cop2); AM3 (Cop2); AM4 (Cop2),""
+3D-CMCC-FEM,IT,FagSy_z1_BAU_Mgt3,ITA_FagSy,FagSy,zone 1,1,BAU_Mgt3,3,FS_no_man,No management,34,616.97,85.312,4,AM1 (SS); AM2 (SS),AM3 (SS): incomplete: all climates on 9 of 34 stands; AM4 (SS): incomplete: all climates on 9 of 34 stands
+3D-CMCC-FEM,IT,FagSy_z2_BAU_Mgt1,ITA_FagSy,FagSy,zone 2,2,BAU_Mgt1,1,FS_SW,Shelterwood,28,416.36,66.154,3,AM1 (SS),AM2 (SS): incomplete: all climates on 13 of 28 stands; AM3 (SS): incomplete: all climates on 0 of 28 stands; AM4 (SS): incomplete: all climates on 0 of 28 stands
+3D-CMCC-FEM,IT,FagSy_z2_BAU_Mgt2,ITA_FagSy,FagSy,zone 2,2,BAU_Mgt2,2,FS_cop,Coppice,28,416.36,71.513,3,AM1 (Cop2); AM2 (Cop2); AM3 (Cop2); AM4 (Cop2),""
+3D-CMCC-FEM,IT,FagSy_z2_BAU_Mgt3,ITA_FagSy,FagSy,zone 2,2,BAU_Mgt3,3,FS_no_man,No management,13,416.36,82.001,4,AM1 (SS); AM2 (SS),""
+3D-CMCC-FEM,IT,MIX02_z1_BAU_Mgt1,ITA_MIX02,Mixed type 02,zone 1,1,BAU_Mgt1,1,PA_FS_AA_GSC,Group selection or target-diameter,1,168.87,113.188,5,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,MIX02_z2_BAU_Mgt1,ITA_MIX02,Mixed type 02,zone 2,2,BAU_Mgt1,1,PA_FS_AA_GSC,Group selection or target-diameter,2,250.7,141.114,5.5,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,PicAb1_z2_BAU_Mgt1,ITA_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt1,1,PA_FS_AA_GSC,Group selection or target-diameter,6,53.62,159.002,4.5,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,PicAb1_z2_BAU_Mgt2,ITA_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt2,2,PA_FS_AA_CCF,Continuous cover (selection),6,53.62,159.002,4.5,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,PicAb1_z3_BAU_Mgt1,ITA_PicAb1,"Picea abies, few broadleaves",zone 3,3,BAU_Mgt1,1,PA_FS_AA_GSC,Group selection or target-diameter,14,111.45,143.928,4,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,PicAb1_z3_BAU_Mgt2,ITA_PicAb1,"Picea abies, few broadleaves",zone 3,3,BAU_Mgt2,2,PA_FS_AA_CCF,Continuous cover (selection),14,111.45,143.928,4,AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,IT,QueCe_z1_BAU_Mgt2,ITA_QueCe,QueCe,zone 1,1,BAU_Mgt2,2,Qu_SW,Shelterwood,31,337.9,55.816,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueCe_z1_BAU_Mgt3,ITA_QueCe,QueCe,zone 1,1,BAU_Mgt3,3,Qu_no_man,No management,31,337.9,55.816,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueCe_z2_BAU_Mgt2,ITA_QueCe,QueCe,zone 2,2,BAU_Mgt2,2,Qu_SW,Shelterwood,15,112.81,56.556,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueCe_z2_BAU_Mgt3,ITA_QueCe,QueCe,zone 2,2,BAU_Mgt3,3,Qu_no_man,No management,15,112.81,56.556,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueCe_z3_BAU_Mgt2,ITA_QueCe,QueCe,zone 3,3,BAU_Mgt2,2,Qu_SW,Shelterwood,2,6.53,56.861,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueCe_z3_BAU_Mgt3,ITA_QueCe,QueCe,zone 3,3,BAU_Mgt3,3,Qu_no_man,No management,2,6.53,56.861,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueMed_z1_BAU_Mgt2,ITA_QueMed,Mediterranean oaks,zone 1,1,BAU_Mgt2,2,Qu_SW,Shelterwood,22,346.28,41.376,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueMed_z1_BAU_Mgt3,ITA_QueMed,Mediterranean oaks,zone 1,1,BAU_Mgt3,3,Qu_no_man,No management,22,346.28,41.376,4,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueMed_z2_BAU_Mgt2,ITA_QueMed,Mediterranean oaks,zone 2,2,BAU_Mgt2,2,Qu_SW,Shelterwood,2,54.44,44.646,4.5,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,IT,QueMed_z2_BAU_Mgt3,ITA_QueMed,Mediterranean oaks,zone 2,2,BAU_Mgt3,3,Qu_no_man,No management,2,54.44,44.646,4.5,AM1 (SS); AM2 (SS); AM3 (SS); AM4 (SS),""
+3D-CMCC-FEM,PT,EucSp_z1_BAU_Mgt1,ESP_EucSp,Eucalyptus,zone 1,1,BAU_Mgt1,1,EucSp_CC,Clear-cut,6,302.72,24.498,1,AM2 (Euc); AM3 (Euc); AM4 (Euc),
+3D-CMCC-FEM,PT,EucSp_z1_BAU_Mgt2,ESP_EucSp,Eucalyptus,zone 1,1,BAU_Mgt2,2,EucSp_cop,Coppice,6,302.72,24.498,1,AM2 (Euc); AM3 (Euc); AM4 (Euc),
+3D-CMCC-FEM,SI,BLSCON02_z2_BAU_Mgt1,ABCS_BLSCON02,Broadleaf-conifer type 02,zone 2,2,BAU_Mgt1,1,FagSy_GSC,Group selection or target-diameter,4,27.21,79.427,5,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,CON01_z1_BAU_Mgt1,ABCS_CON01,Conifer type 01,zone 1,1,BAU_Mgt1,1,PicAb_GSC>1000m,Group selection or target-diameter,7,54.35,98.855,5,AM1 (CC70); AM2 (GSC); AM3 (GSC); AM4 (GSC),AM1 (SSW): incomplete: all climates on 4 of 11 stands; AM2 (SSW): incomplete: all climates on 4 of 11 stands
+3D-CMCC-FEM,SI,CON01_z1_BAU_Mgt2,ABCS_CON01,Conifer type 01,zone 1,1,BAU_Mgt2,2,PicAb_GSC<1000m,Group selection or target-diameter,7,54.35,98.855,5,AM1 (CC70); AM2 (GSC); AM3 (GSC); AM4 (GSC),AM1 (SSW): incomplete: all climates on 4 of 11 stands; AM2 (SSW): incomplete: all climates on 4 of 11 stands
+3D-CMCC-FEM,SI,FagSy_z1_BAU_Mgt1,ABCS_FagSy,FagSy,zone 1,1,BAU_Mgt1,1,FagSy_GSC,Group selection or target-diameter,50,102.45,67.334,5,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,FagSy_z1_BAU_Mgt2,ABCS_FagSy,FagSy,zone 1,1,BAU_Mgt2,2,FagSy_CCF,Continuous cover (selection),50,102.45,67.334,5,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,FagSy-AbiAl_z1_BAU_Mgt1,ABCS_FagSy-AbiAl,FagSy - AbiAl,zone 1,1,BAU_Mgt1,1,FagSy_GSC,Group selection or target-diameter,7,9.37,59.474,3,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,FagSy-AbiAl_z2_BAU_Mgt1,ABCS_FagSy-AbiAl,FagSy - AbiAl,zone 2,2,BAU_Mgt1,1,FagSy_GSC,Group selection or target-diameter,3,5.67,57.533,5,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,FagSy-QuePe_z1_BAU_Mgt1,ABCS_FagSy-QuePe,FagSy - QuePe,zone 1,1,BAU_Mgt1,1,FagSy_GSC,Group selection or target-diameter,3,12.89,67.258,4,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,MIX04_z1_BAU_Mgt1,ABCS_MIX04,Mixed type 04,zone 1,1,BAU_Mgt1,1,Fagus_GSC,Group selection or target-diameter,7,4.74,86.444,4,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,MIX04_z2_BAU_Mgt1,ABCS_MIX04,Mixed type 04,zone 2,2,BAU_Mgt1,1,Fagus_GSC,Group selection or target-diameter,4,6.4,91.045,6,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,PicAb-AbiAl_z2_BAU_Mgt1,ABCS_PicAb-AbiAl,PicAb - AbiAl,zone 2,2,BAU_Mgt1,1,General_GSC,Group selection or target-diameter,7,10.55,71.624,4,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,PicAb-AbiAl_z2_BAU_Mgt2,ABCS_PicAb-AbiAl,PicAb - AbiAl,zone 2,2,BAU_Mgt2,2,AbiAl_CCF,Continuous cover (selection),7,10.55,71.624,4,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,PicAb-FagSy_z1_BAU_Mgt1,ABCS_PicAb-FagSy,PicAb - FagSy,zone 1,1,BAU_Mgt1,1,General_GSC,Group selection or target-diameter,5,56.06,95.415,5,AM1 (SW90); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,PicAb1_z2_BAU_Mgt1,ABCS_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt1,1,PicAb_GSC>1000m,Group selection or target-diameter,7,31.59,57.83,2,AM1 (CC70); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,PicAb1_z2_BAU_Mgt2,ABCS_PicAb1,"Picea abies, few broadleaves",zone 2,2,BAU_Mgt2,2,PicAb_GSC<1000m,Group selection or target-diameter,7,31.59,57.83,2,AM1 (CC70); AM2 (GSC); AM3 (GSC); AM4 (GSC),""
+3D-CMCC-FEM,SI,PicAb3_z1_BAU_Mgt1,AUT_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt1,1,PicAb_GSC>1000m,Group selection or target-diameter,6,0.53,112.205,5.5,AM1 (SSW); AM2 (SSW); AM3 (GSC); AM4 (GSC),AM1 (CC70): incomplete: all climates on 3 of 9 stands; AM2 (GSC): incomplete: all climates on 3 of 9 stands
+3D-CMCC-FEM,SI,PicAb3_z1_BAU_Mgt2,AUT_PicAb3,Picea abies with some broadleaves,zone 1,1,BAU_Mgt2,2,PicAb_GSC<1000m,Group selection or target-diameter,6,0.53,112.205,5.5,AM1 (SSW); AM2 (SSW); AM3 (GSC); AM4 (GSC),AM1 (CC70): incomplete: all climates on 3 of 9 stands; AM2 (GSC): incomplete: all climates on 3 of 9 stands
+PREBAS,FI,BLS01_north_BAU,FIN_BLS01,Broadleaf type 01,north,,BAU,,national clear-cut regime of the species group,Clear-cut,23,172.52,36.084,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLS01_south_BAU,FIN_BLS01,Broadleaf type 01,south,,BAU,,national clear-cut regime of the species group,Clear-cut,3,55.25,65.654,2,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLS02_south_BAU,FIN_BLS02,Broadleaf type 02,south,,BAU,,national clear-cut regime of the species group,Clear-cut,11,59.26,59.277,2,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLS03_north_BAU,FIN_BLS03,Broadleaf type 03,north,,BAU,,national clear-cut regime of the species group,Clear-cut,3,11.52,35.033,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON01_south_BAU,FIN_BLSCON01,Broadleaf-conifer type 01,south,,BAU,,national clear-cut regime of the species group,Clear-cut,39,160.5,60.079,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON02_north_BAU,FIN_BLSCON02,Broadleaf-conifer type 02,north,,BAU,,national clear-cut regime of the species group,Clear-cut,31,86.01,34.718,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON02_south_BAU,FIN_BLSCON02,Broadleaf-conifer type 02,south,,BAU,,national clear-cut regime of the species group,Clear-cut,17,57.59,43.052,2,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON03_north_BAU,FIN_BLSCON03,Broadleaf-conifer type 03,north,,BAU,,national clear-cut regime of the species group,Clear-cut,7,146.52,24.943,6,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON03_south_BAU,FIN_BLSCON03,Broadleaf-conifer type 03,south,,BAU,,national clear-cut regime of the species group,Clear-cut,15,56.75,45.658,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON04_south_BAU,FIN_BLSCON04,Broadleaf-conifer type 04,south,,BAU,,national clear-cut regime of the species group,Clear-cut,2,11.96,51.019,3.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON05_north_BAU,FIN_BLSCON05,Broadleaf-conifer type 05,north,,BAU,,national clear-cut regime of the species group,Clear-cut,4,9.52,72.305,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BLSCON05_south_BAU,FIN_BLSCON05,Broadleaf-conifer type 05,south,,BAU,,national clear-cut regime of the species group,Clear-cut,4,42.82,46.285,1.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPe_north_BAU,FIN_BetPe,BetPe,north,,BAU,,national clear-cut regime of the species group,Clear-cut,4,54.67,44,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPe_south_BAU,FIN_BetPe,BetPe,south,,BAU,,national clear-cut regime of the species group,Clear-cut,23,394.17,72.902,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPe-BetPu_north_BAU,FIN_BetPe-BetPu,BetPe - BetPu,north,,BAU,,national clear-cut regime of the species group,Clear-cut,54,29.56,63.091,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPe-BetPu_south_BAU,FIN_BetPe-BetPu,BetPe - BetPu,south,,BAU,,national clear-cut regime of the species group,Clear-cut,2,9.67,87.442,4.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPe-PicAb_north_BAU,FIN_BetPe-PicAb,BetPe - PicAb,north,,BAU,,national clear-cut regime of the species group,Clear-cut,1,8.9,56.562,6,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPe-PinSy_south_BAU,FIN_BetPe-PinSy,BetPe - PinSy,south,,BAU,,national clear-cut regime of the species group,Clear-cut,14,71.34,64.705,2.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPu_north_BAU,FIN_BetPu,BetPu,north,,BAU,,national clear-cut regime of the species group,Clear-cut,23,430.6,21.88,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPu_south_BAU,FIN_BetPu,BetPu,south,,BAU,,national clear-cut regime of the species group,Clear-cut,9,110.85,42.216,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPu-PicAb_north_BAU,FIN_BetPu-PicAb,BetPu - PicAb,north,,BAU,,national clear-cut regime of the species group,Clear-cut,46,126.07,38.123,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPu-PicAb_south_BAU,FIN_BetPu-PicAb,BetPu - PicAb,south,,BAU,,national clear-cut regime of the species group,Clear-cut,16,115.4,62.131,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPu-PinSy_north_BAU,FIN_BetPu-PinSy,BetPu - PinSy,north,,BAU,,national clear-cut regime of the species group,Clear-cut,14,136.38,46.693,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,BetPu-PinSy_south_BAU,FIN_BetPu-PinSy,BetPu - PinSy,south,,BAU,,national clear-cut regime of the species group,Clear-cut,11,73.91,59.544,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON01_north_BAU,FIN_CON01,Conifer type 01,north,,BAU,,national clear-cut regime of the species group,Clear-cut,48,265.51,45.24,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON01_south_BAU,FIN_CON01,Conifer type 01,south,,BAU,,national clear-cut regime of the species group,Clear-cut,56,261.4,69.146,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON02_north_BAU,FIN_CON02,Conifer type 02,north,,BAU,,national clear-cut regime of the species group,Clear-cut,145,187.67,33.669,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON02_south_BAU,FIN_CON02,Conifer type 02,south,,BAU,,national clear-cut regime of the species group,Clear-cut,44,241.44,46.713,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON03_north_BAU,FIN_CON03,Conifer type 03,north,,BAU,,national clear-cut regime of the species group,Clear-cut,62,211.05,52.225,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON03_south_BAU,FIN_CON03,Conifer type 03,south,,BAU,,national clear-cut regime of the species group,Clear-cut,25,138.29,62.912,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON04_north_BAU,FIN_CON04,Conifer type 04,north,,BAU,,national clear-cut regime of the species group,Clear-cut,1,31.77,13.422,1,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON04_south_BAU,FIN_CON04,Conifer type 04,south,,BAU,,national clear-cut regime of the species group,Clear-cut,4,60.11,12.976,1,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON05_north_BAU,FIN_CON05,Conifer type 05,north,,BAU,,national clear-cut regime of the species group,Clear-cut,6,30,53.182,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CON05_south_BAU,FIN_CON05,Conifer type 05,south,,BAU,,national clear-cut regime of the species group,Clear-cut,11,36.7,67.75,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS01_north_BAU,FIN_CONBLS01,Conifer-broadleaf type 01,north,,BAU,,national clear-cut regime of the species group,Clear-cut,54,294.51,56.452,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS01_south_BAU,FIN_CONBLS01,Conifer-broadleaf type 01,south,,BAU,,national clear-cut regime of the species group,Clear-cut,60,352.07,81.609,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS02_north_BAU,FIN_CONBLS02,Conifer-broadleaf type 02,north,,BAU,,national clear-cut regime of the species group,Clear-cut,8,110.53,61.747,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS02_south_BAU,FIN_CONBLS02,Conifer-broadleaf type 02,south,,BAU,,national clear-cut regime of the species group,Clear-cut,18,209.09,61.828,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS03_north_BAU,FIN_CONBLS03,Conifer-broadleaf type 03,north,,BAU,,national clear-cut regime of the species group,Clear-cut,25,411.08,43.106,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS03_south_BAU,FIN_CONBLS03,Conifer-broadleaf type 03,south,,BAU,,national clear-cut regime of the species group,Clear-cut,16,363.49,61.559,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS04_north_BAU,FIN_CONBLS04,Conifer-broadleaf type 04,north,,BAU,,national clear-cut regime of the species group,Clear-cut,111,324.44,45.103,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS04_south_BAU,FIN_CONBLS04,Conifer-broadleaf type 04,south,,BAU,,national clear-cut regime of the species group,Clear-cut,62,251.43,72.277,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS05_north_BAU,FIN_CONBLS05,Conifer-broadleaf type 05,north,,BAU,,national clear-cut regime of the species group,Clear-cut,95,605.11,45.122,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,CONBLS05_south_BAU,FIN_CONBLS05,Conifer-broadleaf type 05,south,,BAU,,national clear-cut regime of the species group,Clear-cut,22,297.34,50.821,2,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX01_north_BAU,FIN_MIX01,Mixed type 01,north,,BAU,,national clear-cut regime of the species group,Clear-cut,27,188.34,48.969,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX01_south_BAU,FIN_MIX01,Mixed type 01,south,,BAU,,national clear-cut regime of the species group,Clear-cut,46,205.55,62.844,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX02_north_BAU,FIN_MIX02,Mixed type 02,north,,BAU,,national clear-cut regime of the species group,Clear-cut,3,22.62,110.681,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX02_south_BAU,FIN_MIX02,Mixed type 02,south,,BAU,,national clear-cut regime of the species group,Clear-cut,25,218.02,79.307,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX03_north_BAU,FIN_MIX03,Mixed type 03,north,,BAU,,national clear-cut regime of the species group,Clear-cut,2,17.28,43.498,2.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX03_south_BAU,FIN_MIX03,Mixed type 03,south,,BAU,,national clear-cut regime of the species group,Clear-cut,33,204.96,73.954,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX04_north_BAU,FIN_MIX04,Mixed type 04,north,,BAU,,national clear-cut regime of the species group,Clear-cut,21,129.22,41.956,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX04_south_BAU,FIN_MIX04,Mixed type 04,south,,BAU,,national clear-cut regime of the species group,Clear-cut,24,171.31,54.593,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,MIX05_north_BAU,FIN_MIX05,Mixed type 05,north,,BAU,,national clear-cut regime of the species group,Clear-cut,3,49.89,19.041,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb-BetPe_south_BAU,FIN_PicAb-BetPe,PicAb - BetPe,south,,BAU,,national clear-cut regime of the species group,Clear-cut,20,234.86,84.477,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb-BetPu_north_BAU,FIN_PicAb-BetPu,PicAb - BetPu,north,,BAU,,national clear-cut regime of the species group,Clear-cut,23,182,46.431,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb-BetPu_south_BAU,FIN_PicAb-BetPu,PicAb - BetPu,south,,BAU,,national clear-cut regime of the species group,Clear-cut,32,236.74,51.018,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb-PinSy_north_BAU,FIN_PicAb-PinSy,PicAb - PinSy,north,,BAU,,national clear-cut regime of the species group,Clear-cut,49,203.91,61.189,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb-PinSy_south_BAU,FIN_PicAb-PinSy,PicAb - PinSy,south,,BAU,,national clear-cut regime of the species group,Clear-cut,83,423.22,73.298,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb1_north_BAU,FIN_PicAb1,"Picea abies, few broadleaves",north,,BAU,,national clear-cut regime of the species group,Clear-cut,68,306.44,20.316,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb1_south_BAU,FIN_PicAb1,"Picea abies, few broadleaves",south,,BAU,,national clear-cut regime of the species group,Clear-cut,167,1251.04,55.011,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb3_north_BAU,FIN_PicAb3,Picea abies with some broadleaves,north,,BAU,,national clear-cut regime of the species group,Clear-cut,39,89.46,18.652,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb3_south_BAU,FIN_PicAb3,Picea abies with some broadleaves,south,,BAU,,national clear-cut regime of the species group,Clear-cut,35,164.97,37.693,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb4_north_BAU,FIN_PicAb4,Picea abies with broadleaves,north,,BAU,,national clear-cut regime of the species group,Clear-cut,60,212.64,21.704,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb4_south_BAU,FIN_PicAb4,Picea abies with broadleaves,south,,BAU,,national clear-cut regime of the species group,Clear-cut,77,335.9,41.47,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb5_north_BAU,FIN_PicAb5,Picea abies with other conifers,north,,BAU,,national clear-cut regime of the species group,Clear-cut,4,53.05,20.727,5,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb5_south_BAU,FIN_PicAb5,Picea abies with other conifers,south,,BAU,,national clear-cut regime of the species group,Clear-cut,14,181.14,67.111,3.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb6_north_BAU,FIN_PicAb6,"Picea abies, variable mixture",north,,BAU,,national clear-cut regime of the species group,Clear-cut,6,26.44,49.816,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PicAb6_south_BAU,FIN_PicAb6,"Picea abies, variable mixture",south,,BAU,,national clear-cut regime of the species group,Clear-cut,9,95.14,60.446,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy_north_BAU,FIN_PinSy,PinSy,north,,BAU,,national clear-cut regime of the species group,Clear-cut,373,3714.6,23.005,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy_south_BAU,FIN_PinSy,PinSy,south,,BAU,,national clear-cut regime of the species group,Clear-cut,343,2775.72,40.98,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy-BetPe_south_BAU,FIN_PinSy-BetPe,PinSy - BetPe,south,,BAU,,national clear-cut regime of the species group,Clear-cut,34,149.99,54.687,2.5,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy-BetPu_north_BAU,FIN_PinSy-BetPu,PinSy - BetPu,north,,BAU,,national clear-cut regime of the species group,Clear-cut,93,447.02,41.291,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy-BetPu_south_BAU,FIN_PinSy-BetPu,PinSy - BetPu,south,,BAU,,national clear-cut regime of the species group,Clear-cut,16,196.05,50.63,3,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy-PicAb_north_BAU,FIN_PinSy-PicAb,PinSy - PicAb,north,,BAU,,national clear-cut regime of the species group,Clear-cut,91,462.13,47.677,4,AM1; AM2; AM3; AM4,
+PREBAS,FI,PinSy-PicAb_south_BAU,FIN_PinSy-PicAb,PinSy - PicAb,south,,BAU,,national clear-cut regime of the species group,Clear-cut,93,535.49,68.472,2,AM1; AM2; AM3; AM4,
+PREBAS,NO,BetPu_all_BAU,NOR_BetPu,BetPu,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,48,2663.42,8.829,4,AM1; AM2; AM3; AM4,""
+PREBAS,NO,BetPu-PinSy_all_BAU,NOR_BetPu-PinSy,BetPu - PinSy,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,3,254.97,12.747,2,AM1; AM2; AM3; AM4,""
+PREBAS,NO,CON02_all_BAU,NOR_CON02,Conifer type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,21,227.03,25.974,7,AM1; AM2; AM3; AM4,""
+PREBAS,NO,CONBLS02_all_BAU,NOR_CONBLS02,Conifer-broadleaf type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,10,149.88,46.895,4,AM1; AM2; AM3; AM4,""
+PREBAS,NO,CONBLS04_all_BAU,NOR_CONBLS04,Conifer-broadleaf type 04,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,15,152.89,26.802,7,AM1; AM2; AM3; AM4,""
+PREBAS,NO,MIX03_all_BAU,NOR_MIX03,Mixed type 03,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,1,413.38,42.081,4,AM1; AM2,AM3: incomplete: all climates on 0 of 1 stands; AM4: incomplete: all climates on 0 of 1 stands
+PREBAS,NO,PicAb-BetPu_all_BAU,NOR_PicAb-BetPu,PicAb - BetPu,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,5,728.03,19.741,4,AM1; AM2; AM3; AM4,""
+PREBAS,NO,PicAb1_all_BAU,NOR_PicAb1,"Picea abies, few broadleaves",all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,11,917.88,42.604,4,AM1; AM2; AM3; AM4,""
+PREBAS,NO,PinSy_all_BAU,NOR_PinSy,PinSy,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,97,1184.94,18.538,6,AM1; AM2; AM3; AM4,""
+PREBAS,NO,PinSy-BetPu_all_BAU,NOR_PinSy-BetPu,PinSy - BetPu,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,4,502.65,23.284,2.5,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLS01_all_BAU,SWE_BLS01,Broadleaf type 01,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,9,67.67,49.07,2,AM1; AM2,AM3: incomplete: all climates on 4 of 9 stands; AM4: incomplete: all climates on 4 of 9 stands
+PREBAS,SE,BLS02_all_BAU,SWE_BLS02,Broadleaf type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,46,73.22,81.36,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLS03_all_BAU,SWE_BLS03,Broadleaf type 03,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,59,366.92,53.44,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLS04_all_BAU,SWE_BLS04,Broadleaf type 04,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,70,394.61,35.498,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLS05_all_BAU,SWE_BLS05,Broadleaf type 05,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,6,39.77,15.774,1,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLS06_all_BAU,SWE_BLS06,Broadleaf type 06,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,1,39.31,91.11,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLS07_all_BAU,SWE_BLS07,Broadleaf type 07,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,5,54.08,15.619,1,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLSCON01_all_BAU,SWE_BLSCON01,Broadleaf-conifer type 01,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,55,177.74,55.665,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLSCON02_all_BAU,SWE_BLSCON02,Broadleaf-conifer type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,27,395.81,38.821,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BLSCON03_all_BAU,SWE_BLSCON03,Broadleaf-conifer type 03,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,5,51.93,65.002,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BetPu_all_BAU,SWE_BetPu,BetPu,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,10,45.59,20.036,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BetSp_all_BAU,SWE_BetSp,Betula,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,237,1050.22,12.067,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BetSp-BetPu_all_BAU,SWE_BetSp-BetPu,Betula - BetPu,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,106,369.21,35.639,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,BetSp-PicAb_all_BAU,SWE_BetSp-PicAb,Betula - PicAb,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,35,382.99,16.861,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CON01_all_BAU,SWE_CON01,Conifer type 01,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,151,1256.93,40.413,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CON02_all_BAU,SWE_CON02,Conifer type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,30,191.41,48.838,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CON03_all_BAU,SWE_CON03,Conifer type 03,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,10,116.01,19.665,1,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CONBLS01_all_BAU,SWE_CONBLS01,Conifer-broadleaf type 01,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,67,830.72,38.51,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CONBLS02_all_BAU,SWE_CONBLS02,Conifer-broadleaf type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,168,743.22,44.47,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CONBLS03_all_BAU,SWE_CONBLS03,Conifer-broadleaf type 03,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,162,808.87,38.46,4,AM1; AM2; AM3; AM4,""
+PREBAS,SE,CONBLS04_all_BAU,SWE_CONBLS04,Conifer-broadleaf type 04,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,63,529.72,52.051,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,MIX01_all_BAU,SWE_MIX01,Mixed type 01,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,116,544.81,40.4,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,MIX02_all_BAU,SWE_MIX02,Mixed type 02,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,41,262.69,47.897,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,MIX03_all_BAU,SWE_MIX03,Mixed type 03,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,100,498.96,44.316,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,MIX04_all_BAU,SWE_MIX04,Mixed type 04,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,33,449.25,40.779,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,MIX05_all_BAU,SWE_MIX05,Mixed type 05,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,72,441.32,36.179,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PicAb-BetSp_all_BAU,SWE_PicAb-BetSp,PicAb - Betula,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,166,888.17,36.655,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PicAb-PinSy_all_BAU,SWE_PicAb-PinSy,PicAb - PinSy,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,243,1283.44,56.929,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PicAb1_all_BAU,SWE_PicAb1,"Picea abies, few broadleaves",all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,512,3425.52,49.705,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PicAb3_all_BAU,SWE_PicAb3,Picea abies with some broadleaves,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,54,443.13,53.915,2.5,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PicAb4_all_BAU,SWE_PicAb4,Picea abies with broadleaves,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,193,964.51,40.959,4,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PicAb5_all_BAU,SWE_PicAb5,Picea abies with other conifers,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,36,354.47,59.457,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PinCo_all_BAU,SWE_PinCo,PinCo,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,18,286.79,9.746,1,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PinSy_all_BAU,SWE_PinSy,PinSy,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,671,5805.27,31.425,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PinSy-BetSp_all_BAU,SWE_PinSy-BetSp,PinSy - Betula,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,72,447.42,23.976,2,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PinSy-PicAb_all_BAU,SWE_PinSy-PicAb,PinSy - PicAb,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,190,1634.12,46.394,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,PopTr_all_BAU,SWE_PopTr,PopTr,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,11,52.17,44.134,3,AM1; AM2; AM3; AM4,""
+PREBAS,SE,QueSp_all_BAU,SWE_QueSp,Quercus,all zones,,BAU,,national clear-cut regime of the species group,Clear-cut,15,55.81,34.269,2,AM1; AM2; AM3; AM4,""

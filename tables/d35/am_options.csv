@@ -1,0 +1,76 @@
+country,am,systems,main_system,species_change_share,age_min,age_max,targets,stands
+AT,AM1,"Clear-cut 78 %, Strip cut 21 %",Clear-cut,1,70,90,7 PicAb 3 LarDe; 7 PicAb 2 AcePs 1 FagSy; 8 PicAb 2 AcePs; 9 PicAb 1 FagSy; 9 PicAb 1 LarDe; 9 PicAb 1 AcePs; 10 PicAb,182
+AT,AM2,"Strip cut 83 %, Clear-cut 16 %",Strip cut,1,70,85,9 PseMe 1 TilCo; 10 PseMe; 6 PicAb 1 FagSy 3 LarDe; 7 PicAb 1 AcePs 2 LarDe; 7 PicAb 1 FagSy 2 LarDe; 7 PicAb 1 (FagSy&AcePs) 2 LarDe,182
+AT,AM4,"Strip shelterwood 83 %, Shelterwood 16 %",Strip shelterwood,1,70,90,6 QueRo 2 CarBe 2 PinSy; 4 PicAb 1 FagSy 2 AbiAl 3 LarDe; 4 PicAb 1 FagSy 2 AcePs 3 LarDe; 4 PicAb 1 (FagSy&AcePs) 2 AbiAl 3 LarDe,182
+AT,AM3,Strip shelterwood 100 %,Strip shelterwood,1,85,85,6 PicAb 2 FagSy 2 AcePs; 5 PicAb 2 FagSy 3 AcePs,47
+BE,AM1,"Shelterwood 83 %, Clear-cut 17 %",Shelterwood,0,70,80,"",35
+BE,AM2,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,90,4 QueCe 1 CarpBe 2 FagSy 2 PinSy; 4 QueCe 2 CarpBe 4 PinNi,30
+BE,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",35
+BE,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,90,90,4QuePe 2 TilCo 4PinSy; 4 QueCe 2 CarpBe 4 PinNi; 6 QuePe 3 TilCo 1FagSy,35
+BG,AM1,"Shelterwood 45 %, Clear-cut 39 %, Strip shelterwood 14 %, Strip cut 1 %",Shelterwood,0.0131578947368421,70,80,9 CedLi 1 Acer tat.,76
+BG,AM2,"Strip cut 84 %, Strip shelterwood 16 %",Strip cut,1,80,80,9 CedLi 1 Acer tat.; 5 PicAb 3 LarDe 2 FagSy,76
+BG,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",76
+BG,AM4,Group selection or target-diameter 99 %,Group selection or target-diameter,1,80,80,7 QuePu/QueFr 2 TilCo; 4 QuePu/QueFr 2 CarpBe 4 /PinNi; 6 FagSy 3 PicAb 1 PinSy,76
+CZ,AM1,"Clear-cut 84 %, Strip cut 13 %, Shelterwood 4 %",Clear-cut,0,70,100,"",282
+CZ,AM2,"Clear-cut 87 %, Strip cut 13 %",Clear-cut,1,70,85,9 PseMe 1 TilCo; 6 PicAb 3 LarDe 1 AbiAl,282
+CZ,AM3,"Group selection or target-diameter 87 %, Strip shelterwood 13 %",Group selection or target-diameter,0,80,85,"",282
+CZ,AM4,"Group selection or target-diameter 87 %, Strip shelterwood 13 %",Group selection or target-diameter,1,80,80,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe; 5 QueSp 1 CarpBe 1 AcePl 3 PinSy,282
+DE,AM1,"Clear-cut 59 %, Shelterwood 39 %, Strip cut 2 %, Strip shelterwood 0 %",Clear-cut,0,70,90,"",1048
+DE,AM2,"Clear-cut 98 %, Strip cut 2 %",Clear-cut,1,70,85,9 PseMe 1 TilCo; 6 PicAb 3 LarDe 1 AbiAl,1048
+DE,AM3,"Group selection or target-diameter 98 %, Strip shelterwood 2 %",Group selection or target-diameter,0,80,85,"",1048
+DE,AM4,"Group selection or target-diameter 98 %, Strip shelterwood 2 %",Group selection or target-diameter,1,80,80,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe; 5 QueSp 1 CarpBe 1 AcePl 3 PinSy,1048
+DK,AM1,Clear-cut 100 %,Clear-cut,0,70,70,"",11
+DK,AM2,Clear-cut 100 %,Clear-cut,1,70,70,9 PseMe 1 TilCo,11
+DK,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",11
+DK,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,90,90,5 QuePe 2 TilCo 3 PinSy,11
+ES,AM3,Shelterwood 100 %,Shelterwood,0,20,90,"",485
+ES,AM4,Shelterwood 99 %,Shelterwood,1,20,90,7 QuePu 3 BetPu; 7 QueRo 3 QuePu; 7 PinMed 3 QuePu,86
+ES,AM1,"Shelterwood 85 %, Clear-cut 15 %",Shelterwood,0,20,80,"",178
+ES,AM2,"Clear-cut 90 %, Shelterwood 10 %",Clear-cut,1,20,70,7 QueRo 3 QuePu; 7 PinMed 3 QuePu,10
+FR,AM1,"Shelterwood 54 %, Clear-cut 25 %, Group selection or target-diameter 19 %, Strip cut 1 %",Shelterwood,0,40,80,"",923
+FR,AM2,"Group selection or target-diameter 68 %, Strip cut 32 %",Group selection or target-diameter,1,80,80,9 CedLi 1 Acer tat.; 4 QueCe 2 CarpBe 4 PinNi; 4 PicAb 3 FagSy 2 AbiAl 1 PinSy,923
+FR,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",923
+FR,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,80,4 CedLi 3QueCe 2 TilCo; 4 QueCe 2 CarpBe 4 PinNi; 7 QuePu 3 TilCo; 4 PicAb 3 FagSy 2 LarDe 1 PinSy,919
+IT,AM1,"Shelterwood 84 %, Coppice 18 %, Clear-cut 0 %",Shelterwood,0,30,70,"",1711
+IT,AM2,"Shelterwood 80 %, Coppice 20 %, Clear-cut 1 %",Shelterwood,1,30,70,6 FagSy 4 AceSp; 5 FagSy  3 CasSa 2 QuePu; 5 FagSy 5 OstCa; 4 FagSy 6 QuIlex; 4 QuePu 6 QueCe; 3 AbiAl 7 DouFi,1481
+IT,AM3,"Shelterwood 73 %, Coppice 15 %, Group selection or target-diameter 10 %",Shelterwood,0,30,100,"",1898
+IT,AM4,"Shelterwood 69 %, Coppice 18 %, Group selection or target-diameter 12 %",Shelterwood,1,30,115,8 FagSy 2 QuePu; 5 FagSy 2 AceSp 2 QuePu  1 CasSa; 4 FagSy 1 LarDe 1 PinNi 1 PinSy 3 QuePu; 4 FagSy 3 PinSy 3 QuePu; 5 FagSy 5 OstCa; 3 FagSy 3 AceSp 4 QuIlex; 6 FagSy 4 AceSp; 4 QuePu 6 QueCe; 4 AbiAl 2 PinSyl 4 FasSyl; 4 AbiAl 2 PicAb 4 FasSyl,1668
+LT,AM1,Clear-cut 100 %,Clear-cut,0,70,90,"",23
+LT,AM2,Clear-cut 100 %,Clear-cut,1,70,70,6 PicAb 2 PinSy 2 TilCo,23
+LT,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",23
+LT,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,80,5 QueSp 1 CarpBe 1 TilCo 3 PinSy,23
+NL,AM1,"Clear-cut 88 %, Shelterwood 12 %",Clear-cut,0,70,80,"",33
+NL,AM2,"Group selection or target-diameter 82 %, Strip cut 18 %",Group selection or target-diameter,1,80,80,9 PseMe 1 TilPl; 4 QueCe 2 TilPl 4 FagSy; 4 QueCe 2 TilPl 4 PinSy,33
+NL,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",33
+NL,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,80,4 QueCe 2 CarpBe 4 PinNi; 7 QuePe 3 FagSy,33
+PL,AM1,"Clear-cut 90 %, Shelterwood 11 %",Clear-cut,0,70,90,"",782
+PL,AM2,Clear-cut 100 %,Clear-cut,1,70,70,9 PseMe 1 TilCo,782
+PL,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",782
+PL,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,80,5 QueSp 1 CarpBe 1 AcePl 3 PinSy,782
+PT,AM2,Clear-cut 100 %,Clear-cut,1,15,15,7 EucSp 3 PinMed,6
+PT,AM3,Clear-cut 100 %,Clear-cut,0,15,15,"",6
+PT,AM4,Shelterwood 100 %,Shelterwood,1,15,15,7 EucSp 3 PinMed,6
+RO,AM1,"Shelterwood 54 %, Clear-cut 45 %, Strip shelterwood 2 %",Shelterwood,0,70,80,"",110
+RO,AM2,"Shelterwood 98 %, Strip shelterwood 2 %",Shelterwood,1,80,80,8 FagSy 2 PicAb; 5 PicAb 5 FagSy,110
+RO,AM3,"Group selection or target-diameter 98 %, Strip shelterwood 2 %",Group selection or target-diameter,0,80,85,"",110
+RO,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,80,5 QueSp 2 CarpBe 3 PinSy; 4 QueSp 2 CarpBe 4 PinSy; 6 FagSy 3 PicAb 1 PinSy,110
+SI,AM1,"Shelterwood 77 %, Clear-cut 16 %, Strip shelterwood 7 %",Shelterwood,0,70,80,"",192
+SI,AM2,"Group selection or target-diameter 93 %, Strip shelterwood 7 %",Group selection or target-diameter,1,80,80,8 PseMe 2 TilCo; 6 PicAb 3 AbiAl 1 FagSy,192
+SI,AM3,Group selection or target-diameter 100 %,Group selection or target-diameter,0,80,80,"",192
+SI,AM4,Group selection or target-diameter 100 %,Group selection or target-diameter,1,80,80,5 QueSp 2 CarpBe 3 PinSy; 4 FagSy 3 PicAb 2 AbiAl 1 AcePs,192
+SK,AM1,"Shelterwood 40 %, Clear-cut 35 %, Strip shelterwood 17 %, Strip cut 8 %",Shelterwood,0,70,90,"",196
+SK,AM2,"Clear-cut 74 %, Strip cut 26 %",Clear-cut,1,70,85,9 PseMe 1 TilCo; 6 PicAb 3 LarDe 1 AbiAl,196
+SK,AM3,"Group selection or target-diameter 74 %, Strip shelterwood 26 %",Group selection or target-diameter,0,80,85,"",196
+SK,AM4,"Group selection or target-diameter 74 %, Strip shelterwood 26 %",Group selection or target-diameter,1,80,80,3 PicAb 1 FagSy 1 AcePs 2 AbiAl 3 LarDe; 5 QueSp 1 CarpBe 1 AcePl 3 PinSy,196
+FI,AM1,"Clear-cut, rotation 5 to 10 years shorter, fertilisation",Clear-cut,0,,,,
+FI,AM2,"Clear-cut, rotation 5 to 10 years shorter, fertilisation, at least 20 % broadleaves",Clear-cut,1,,,,
+FI,AM3,"Clear-cut, rotation 25 to 30 % longer, retention trees",Clear-cut,0,,,,
+FI,AM4,"Clear-cut, rotation 25 to 30 % longer, retention trees, at least 20 % broadleaves",Clear-cut,1,,,,
+NO,AM1,"Clear-cut, rotation 5 to 10 years shorter, fertilisation",Clear-cut,0,,,,
+NO,AM2,"Clear-cut, rotation 5 to 10 years shorter, fertilisation, at least 20 % broadleaves",Clear-cut,1,,,,
+NO,AM3,"Clear-cut, rotation 25 to 30 % longer, retention trees",Clear-cut,0,,,,
+NO,AM4,"Clear-cut, rotation 25 to 30 % longer, retention trees, at least 20 % broadleaves",Clear-cut,1,,,,
+SE,AM1,"Clear-cut, rotation 5 to 10 years shorter, fertilisation",Clear-cut,0,,,,
+SE,AM2,"Clear-cut, rotation 5 to 10 years shorter, fertilisation, at least 20 % broadleaves",Clear-cut,1,,,,
+SE,AM3,"Clear-cut, rotation 25 to 30 % longer, retention trees",Clear-cut,0,,,,
+SE,AM4,"Clear-cut, rotation 25 to 30 % longer, retention trees, at least 20 % broadleaves",Clear-cut,1,,,,

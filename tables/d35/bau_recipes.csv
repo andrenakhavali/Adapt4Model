@@ -1,0 +1,2335 @@
+country,base_ft,zlo,zhi,slot,recipe,system
+AT,AUT_BLS01,1,1,1,QueSP-FagSy-SW,Shelterwood
+AT,AUT_BLS01,2,3,1,FagSy-SW,Shelterwood
+AT,AUT_BLS02,1,3,1,QueSP-SW,Shelterwood
+AT,AUT_BLSCON01,1,3,1,QueSp-FagSy-CON_SCSW,Strip shelterwood
+AT,AUT_BLSCON02,1,3,1,PicAb-FagSy-AbiAl_SCSW,Strip shelterwood
+AT,AUT_CON01,1,1,1,PicAb-PinSy_SC,Strip cut
+AT,AUT_CON01,2,2,1,PicAb-PinSy_SC,Strip cut
+AT,AUT_CON01,3,3,1,PicAb_SC,Strip cut
+AT,AUT_CON02,1,3,1,AbiAl_SC,Strip cut
+AT,AUT_CONBLS01,1,3,1,PicAb-FagSy-AbiAl_SCSW,Strip shelterwood
+AT,AUT_CONBLS02,1,1,1,General_SCSW,Strip shelterwood
+AT,AUT_CONBLS02,2,3,1,General_SCSW,Strip shelterwood
+AT,AUT_FagSy-PicAb,1,3,1,PicAb-FagSy-AbiAl_SCSW,Strip shelterwood
+AT,AUT_FagSy,1,1,1,Fagsy_SW,Shelterwood
+AT,AUT_FagSy,2,3,1,Fagsy_SW,Shelterwood
+AT,AUT_LarDe-PicAb,1,3,1,PicAb_LarDe_CC,Clear-cut
+AT,AUT_LarDe,1,3,1,LarDe_CC,Clear-cut
+AT,AUT_MIX01,1,3,1,PicAb-FagSy_SC,Strip cut
+AT,AUT_MIX02,1,3,1,PinSy-Quesp_SW,Shelterwood
+AT,AUT_MIX03,1,3,1,PicAb-FagSy-AbiAl_SCSW,Strip shelterwood
+AT,AUT_MIX04,1,3,1,PicAb-FagSy-AbiAl_SCSW,Strip shelterwood
+AT,AUT_MIX05,1,3,1,PicAb-FagSy_SC,Strip cut
+AT,AUT_PicAb-AbiAl,1,3,1,Picab_AbiAl_SC,Strip cut
+AT,AUT_PicAb-FagSy,1,3,1,PicAb-FagSy_SC,Strip cut
+AT,AUT_PicAb-LarDe,1,2,1,PicAb-LarDe_CC,Clear-cut
+AT,AUT_PicAb-LarDe,3,3,1,PicAb-LarDe_CC,Clear-cut
+AT,AUT_PicAb-PinSy,1,3,1,PicAb-PinSy_CC,Clear-cut
+AT,AUT_PicAb1,1,1,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb1,2,2,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb1,3,3,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb2,1,3,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb3,1,3,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb4,1,1,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb4,2,3,1,PicAb_CC,Clear-cut
+AT,AUT_PicAb5,1,3,1,PicAb_CC,Clear-cut
+AT,AUT_PinSy-PicAb,1,3,1,PicAb-PinSy_CC,Clear-cut
+AT,AUT_PinSy,1,3,1,PinSy_SW,Shelterwood
+AT,AUT_PicAb-PinSy,1,3,2,PicAb-PinSy_SC,Strip cut
+AT,AUT_PicAb1,1,1,2,PicAb_SC,Strip cut
+AT,AUT_PicAb1,2,2,2,PicAb_SC,Strip cut
+AT,AUT_PicAb1,3,3,2,PicAb_SC,Strip cut
+AT,AUT_PicAb2,1,3,2,PicAb_SC,Strip cut
+AT,AUT_PicAb3,1,3,2,PicAb_SC,Strip cut
+AT,AUT_PicAb4,1,1,2,PicAb_SC,Strip cut
+AT,AUT_PicAb4,2,3,2,PicAb_SC,Strip cut
+AT,AUT_PicAb5,1,3,2,PicAb_SC,Strip cut
+AT,AUT_PinSy-PicAb,1,3,2,PicAb-PinSy_SC,Strip cut
+BE,BDEN_AbiAl,1,3,1,General_CC,Clear-cut
+BE,BDEN_AcePs,1,3,1,General_CC,Clear-cut
+BE,BDEN_AlnGl,1,3,1,General_CC,Clear-cut
+BE,BDEN_BetPe,1,3,1,General_CC,Clear-cut
+BE,BDEN_BLS01,1,3,1,FagSy_SS,Shelterwood
+BE,BDEN_BLS02,1,3,1,General_CC,Clear-cut
+BE,BDEN_BLSCON01,1,3,1,General_CC,Clear-cut
+BE,BDEN_BLSCON02,1,3,1,General_CC,Clear-cut
+BE,BDEN_CON01,1,1,1,General_CC,Clear-cut
+BE,BDEN_CON02,1,3,1,PinSy_CC,Clear-cut
+BE,BDEN_CONBLS01,1,1,1,General_CC,Clear-cut
+BE,BDEN_CONBLS01,1,1,1,General_CC,Clear-cut
+BE,BDEN_CONBLS02,1,3,1,PinSy_CC,Clear-cut
+BE,BDEN_DouFi-PicAb,1,3,1,General_CC,Clear-cut
+BE,BDEN_DouFi,1,3,1,General_CC,Clear-cut
+BE,BDEN_FagSy-AcePs,1,3,1,FagSy_SS,Shelterwood
+BE,BDEN_FagSy-FraEx,1,3,1,FagSy_SS,Shelterwood
+BE,BDEN_FagSy-LarDe,1,3,1,General_CC,Clear-cut
+BE,BDEN_FagSy-PicAb,1,3,1,General_CC,Clear-cut
+BE,BDEN_FagSy-PinSy,1,3,1,General_CC,Clear-cut
+BE,BDEN_FagSy-QuePe,1,3,1,FagSy_SS,Shelterwood
+BE,BDEN_FagSy-QueRo,1,2,1,FagSy_SS,Shelterwood
+BE,BDEN_FagSy,1,1,1,FagSy_SS,Shelterwood
+BE,BDEN_FagSy,1,1,1,FagSy_SS,Shelterwood
+BE,BDEN_FraEx,1,3,1,General_CC,Clear-cut
+BE,BDEN_LarDe,1,3,1,General_CC,Clear-cut
+BE,BDEN_MIX01,1,3,1,PinSy_CC,Clear-cut
+BE,BDEN_MIX02,1,1,1,General_CC,Clear-cut
+BE,BDEN_MIX02,1,1,1,General_CC,Clear-cut
+BE,BDEN_PicAb-AbiAl,1,1,1,General_CC,Clear-cut
+BE,BDEN_PicAb-DouFi,1,3,1,General_CC,Clear-cut
+BE,BDEN_PicAb-FagSy,1,1,1,General_CC,Clear-cut
+BE,BDEN_PicAb-LarDe,1,3,1,General_CC,Clear-cut
+BE,BDEN_PicAb-PinSy,1,3,1,General_CC,Clear-cut
+BE,BDEN_PicAb-QueRo,1,2,1,General_CC,Clear-cut
+BE,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+BE,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+BE,BDEN_PicAb2,1,3,1,PicAb_CC,Clear-cut
+BE,BDEN_PicAb3,1,3,1,PicAb_CC,Clear-cut
+BE,BDEN_PicAb4,1,1,1,PicAb_CC,Clear-cut
+BE,BDEN_PicAb5,1,1,1,PicAb_CC,Clear-cut
+BE,BDEN_PinNi,1,1,1,PinSy_CC,Clear-cut
+BE,BDEN_PinSy-FagSy,1,3,1,PinSy_CC,Clear-cut
+BE,BDEN_PinSy-PicAb,1,3,1,PinSy_CC,Clear-cut
+BE,BDEN_PinSy-QueRo,1,1,1,PinSy_CC,Clear-cut
+BE,BDEN_PinSy,1,3,1,PinSy_CC,Clear-cut
+BE,BDEN_PopSp,1,1,1,PopSp_CC,Clear-cut
+BE,BDEN_PopTr,1,1,1,PopSp_CC,Clear-cut
+BE,BDEN_QueRo-BetSp,1,1,1,QueSp_SS,Shelterwood
+BE,BDEN_QueRo-CarBe,1,1,1,QueSp_SS,Shelterwood
+BE,BDEN_QueRo-FagSy,1,1,1,QueSp_SS,Shelterwood
+BE,BDEN_QueRo-PinSy,1,1,1,QueSp_SS,Shelterwood
+BE,BDEN_QueRo,1,2,1,QueSp_SS,Shelterwood
+BE,BDEN_QueRu,1,1,1,QueSp_SS,Shelterwood
+BE,FRA_BLS01,1,3,1,General_SS,Shelterwood
+BE,FRA_BLS02,1,3,1,FagSy_SS,Shelterwood
+BE,FRA_BLS03,1,3,1,General_CC,Clear-cut
+BE,FRA_BLS04,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_BLS05,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_BLS07,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_BLS09,1,3,1,General_CC,Clear-cut
+BE,FRA_BLS10,1,3,1,General_CC,Clear-cut
+BE,FRA_BLSCON02,1,3,1,General_CC,Clear-cut
+BE,FRA_BLSCON06,1,3,1,General_SS,Shelterwood
+BE,FRA_CONBLS02,1,3,1,PinSy_CC,Clear-cut
+BE,FRA_CONBLS06,1,3,1,General_CC,Clear-cut
+BE,FRA_FagSy-QuePe,1,3,1,General_SS,Shelterwood
+BE,FRA_FagSy,1,1,1,FagSy_SS,Shelterwood
+BE,FRA_MIX04,1,3,1,General_CC,Clear-cut
+BE,FRA_PicAb1,1,1,1,PicAb_CC,Clear-cut
+BE,FRA_PopX,1,3,1,PopSp_CC,Clear-cut
+BE,FRA_QuePe-BetPe,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_QuePe-CarBe,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_QuePe-FagSy,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_QuePe,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_QueRo-BetPe,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_QueRo-CarBe,1,2,1,QueSp_SS,Shelterwood
+BE,FRA_QueRo-FagSy,1,3,1,QueSp_SS,Shelterwood
+BE,FRA_QueRo,1,3,1,QueSp_SS,Shelterwood
+BE,BDEN_LarKa,1,3,1,General_CC,Clear-cut
+BE,FRA_BetPe,1,3,1,PopSp_CC,Clear-cut
+BE,FRA_FagSy-PicAb,1,3,1,General_SS,Shelterwood
+BE,FRA_PicAb4,1,1,1,PicAb_CC,Clear-cut
+BE,FRA_QueRo-QuePe,1,3,1,QueSp_SS,Shelterwood
+BE,BDEN_AcePs,1,3,2,General_SS,Shelterwood
+BE,BDEN_BLS02,1,3,2,General_SS,Shelterwood
+BE,BDEN_BLSCON01,1,3,2,General_SS,Shelterwood
+BE,BDEN_FagSy,1,1,2,FagSy_CCF,Continuous cover (selection)
+BE,BDEN_FagSy,1,1,2,FagSy_CCF,Continuous cover (selection)
+BE,BDEN_MIX01,1,3,2,General_SS,Shelterwood
+BE,BDEN_MIX02,1,1,2,General_SS,Shelterwood
+BE,BDEN_MIX02,1,1,2,General_SS,Shelterwood
+BE,BDEN_PicAb-FagSy,1,1,2,General_SS,Shelterwood
+BE,BDEN_PinSy-FagSy,1,3,2,General_SS,Shelterwood
+BE,BDEN_PinSy-QueRo,1,1,2,General_SS,Shelterwood
+BE,BDEN_QueRo-CarBe,1,1,2,QueSp_cop,Coppice
+BE,BDEN_QueRo-PinSy,1,1,2,QueSp_CCF,Continuous cover (selection)
+BE,BDEN_QueRo,1,2,2,QueSp_CCF,Continuous cover (selection)
+BE,FRA_QueRo,1,3,2,QueSp_CCF,Continuous cover (selection)
+BE,FRA_FagSy-PicAb,1,3,2,General_CC,Clear-cut
+BG,AUT_BLS01,2,3,1,BLS_SW,Shelterwood
+BG,AUT_CON01,3,3,1,CON_GSC,Group selection or target-diameter
+BG,AUT_MIX02,1,3,1,PinSy_QueSp_SW,Shelterwood
+BG,AUT_PicAb1,1,1,1,PicAb_SW,Shelterwood
+BG,AUT_PicAb1,2,2,1,PicAb_SW,Shelterwood
+BG,BGR_BLS01,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS01,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS02,1,3,1,BLS_SW,Shelterwood
+BG,BGR_BLS02,1,3,1,BLS_SW,Shelterwood
+BG,BGR_BLS03,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS03,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS04,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS04,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS05,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS05,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS06,1,3,1,RobPs_Cop,Coppice
+BG,BGR_BLS06,1,3,1,RobPs_Cop,Coppice
+BG,BGR_BLS07,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS07,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS08,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS08,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS09,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_BLS09,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_BLS10,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS10,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS11,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS12,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_BLS13,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLS14,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_BLSCON01,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLSCON02,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_CarBe-FagSy,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_CarBe-QuePe,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_CarBe,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_CarOr,1,3,1,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_CON01,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_CON02,1,3,1,PinNi_SW,Shelterwood
+BG,BGR_CON03,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_CON04,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_CON05,1,3,1,PinNi_SW,Shelterwood
+BG,BGR_CON06,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_CON06,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_CON07,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_CON07,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_CON08,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_CONBLS01,1,3,1,PinNi_SW,Shelterwood
+BG,BGR_CONBLS02,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_CONBLS03,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_CONBLS04,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_DouFi,1,3,1,DouFi_SW,Shelterwood
+BG,BGR_FagSy-CarBe,1,1,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy-CarBe,2,3,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy-QuePe,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy,1,1,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy,1,1,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy,2,2,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy,2,2,1,FagSy_SW,Shelterwood
+BG,BGR_FagSy,3,3,1,FagSy_SW,Shelterwood
+BG,BGR_FraEx,1,3,1,FraEx_CC,Clear-cut
+BG,BGR_FraSp,1,3,1,FraEx_CC,Clear-cut
+BG,BGR_JugRe,1,3,1,FraEx_CC,Clear-cut
+BG,BGR_MIX01,1,3,1,PinNi_SW,Shelterwood
+BG,BGR_MIX02,1,3,1,PinSy_GSC,Group selection or target-diameter
+BG,BGR_MIX03,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_MIX04,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_PicAb-PinSy,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_PicAb1,1,2,1,PicAb_SW,Shelterwood
+BG,BGR_PicAb1,3,3,1,PicAb_SW,Shelterwood
+BG,BGR_PicAb5,1,3,1,PicAb_SW,Shelterwood
+BG,BGR_PinNi-PinSy,1,1,1,PinNi_SW,Shelterwood
+BG,BGR_PinNi-PinSy,2,3,1,PinNi_SW,Shelterwood
+BG,BGR_PinNi,1,1,1,PinNi_SW,Shelterwood
+BG,BGR_PinNi,1,1,1,PinNi_SW,Shelterwood
+BG,BGR_PinNi,2,3,1,PinNi_SW,Shelterwood
+BG,BGR_PinSy-FagSy,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy-PicAb,1,3,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy-PinNi,1,1,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy-PinNi,2,3,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy,1,1,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy,1,1,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy,2,2,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy,2,2,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy,3,3,1,PinSy_SW,Shelterwood
+BG,BGR_PinSy,3,3,1,PinSy_SW,Shelterwood
+BG,BGR_PopTr,1,3,1,PopTr_CC,Clear-cut
+BG,BGR_PopX,1,3,1,PopSp_CC,Clear-cut
+BG,BGR_QueCe-CarBe,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueCe-CarOr,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueCe-QuePe,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueCe-QuePu,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueCe,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueCe,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueCe,2,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-CarBe,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-CarOr,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-FagSy,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-FagSy,2,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-QueCe,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-QueCe,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-QueCe,2,2,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe-QuePu,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe,1,1,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePe,2,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePu-QueCe,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePu-QuePe,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QuePu,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_QueRu,1,3,1,QueSp_SW_Low,Shelterwood
+BG,BGR_RobPs,1,3,1,RobPs_Cop,Coppice
+BG,BGR_TilTo,1,3,1,BLS_SW,Shelterwood
+BG,AUT_CON01,1,1,1,PinNi_SW,Shelterwood
+BG,AUT_CON01,2,2,1,PinNi_SW,Shelterwood
+BG,AUT_CON02,1,3,1,PinNi_SW,Shelterwood
+BG,AUT_CONBLS01,1,3,1,CON_GSC,Group selection or target-diameter
+BG,AUT_FagSy,2,3,1,FagSy_SW,Shelterwood
+BG,AUT_MIX03,1,3,1,FagSy_SW,Shelterwood
+BG,BGR_BLS01,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS01,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS03,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS03,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS04,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS04,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS05,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS07,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS07,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS13,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_BLS14,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_CON02,1,3,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_CON04,1,3,2,AbiAl_SW,Shelterwood
+BG,BGR_CON05,1,3,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_CON07,1,3,2,AbiAl_SW,Shelterwood
+BG,BGR_CON07,1,3,2,AbiAl_SW,Shelterwood
+BG,BGR_CONBLS01,1,3,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_CONBLS03,1,3,2,AbiAl_SW,Shelterwood
+BG,BGR_MIX01,1,3,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_MIX02,1,3,2,PinSy_QueSp_SW,Shelterwood
+BG,BGR_MIX03,1,3,2,FagSy_SW,Shelterwood
+BG,BGR_PinNi,1,1,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_PinNi,1,1,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_PinNi,2,3,2,PinNi_GSC,Group selection or target-diameter
+BG,BGR_QueCe-CarBe,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueCe-CarOr,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueCe-QuePe,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueCe-QuePu,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueCe,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueCe,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueCe,2,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-CarBe,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-CarOr,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-FagSy,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-FagSy,2,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-QueCe,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-QueCe,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-QueCe,2,2,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe-QuePu,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe,1,1,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePe,2,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePu-QueCe,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePu-QuePe,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QuePu,1,3,2,QueSp_SW_High,Shelterwood
+BG,BGR_QueRu,1,3,2,QueSp_SW_High,Shelterwood
+BG,AUT_CON01,1,1,2,PinSy_SW,Shelterwood
+BG,AUT_CON01,2,2,2,PinSy_SW,Shelterwood
+BG,AUT_CON02,1,3,2,PinSy_SW,Shelterwood
+BG,AUT_FagSy,2,3,2,FagSy_QueSp_cop_SW,Shelterwood
+BG,AUT_MIX03,1,3,2,CON_GSC,Group selection or target-diameter
+BG,BGR_BLS01,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS01,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS03,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS05,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS13,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_BLS14,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe-CarBe,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe-CarOr,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe-QuePe,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe-QuePu,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe,1,1,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe,1,1,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QueCe,2,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QuePu-QueCe,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QuePu-QuePe,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+BG,BGR_QuePu,1,3,3,FagSy_QueSp_Cop_SW,Shelterwood
+CZ,AUT_BLS01,1,1,1,BL_CC,Clear-cut
+CZ,AUT_BLS02,1,3,1,QueSp_CC,Clear-cut
+CZ,AUT_CON01,1,1,1,CON_CC,Clear-cut
+CZ,AUT_CONBLS01,1,3,1,PicAb_FagSy_SW,Shelterwood
+CZ,AUT_FagSy-PicAb,1,3,1,FagSy_PicAb_BL_SW,Shelterwood
+CZ,AUT_FagSy,1,1,1,FagSy_SW,Shelterwood
+CZ,AUT_MIX01,1,3,1,CON_BL_SW,Shelterwood
+CZ,AUT_MIX02,1,3,1,CON_BL_SW,Shelterwood
+CZ,AUT_PicAb-FagSy,1,3,1,PicAb_FagSy_SW,Shelterwood
+CZ,AUT_PicAb-PinSy,1,3,1,PicAb_PinSy_SW (<1000m),Shelterwood
+CZ,AUT_PicAb1,1,1,1,PicAb_SC,Strip cut
+CZ,AUT_PicAb1,2,2,1,PicAb_SC,Strip cut
+CZ,AUT_PicAb4,1,1,1,PicAb_FagSy_SC >1000m,Strip cut
+CZ,AUT_PicAb4,2,3,1,PicAb_FagSy_SC >1000m,Strip cut
+CZ,AUT_PicAb5,1,3,1,PicAb_SC,Strip cut
+CZ,AUT_PinSy-PicAb,1,3,1,PinSy_CC,Clear-cut
+CZ,AUT_PinSy,1,3,1,PinSy_CC,Clear-cut
+CZ,BDEN_BLS01,1,3,1,QueSp_BL_SW,Shelterwood
+CZ,BDEN_BLS02,1,3,1,QueSp_BL_SW,Shelterwood
+CZ,BDEN_BLSCON01,1,3,1,QueSp_BL_CON_CC,Clear-cut
+CZ,BDEN_BLSCON02,1,3,1,QueSp_BL_CON_CC,Clear-cut
+CZ,BDEN_CON01,1,1,1,CON_CC,Clear-cut
+CZ,BDEN_CONBLS01,1,1,1,PicAb_FagSy_SW,Shelterwood
+CZ,BDEN_CONBLS01,2,3,1,PicAb_FagSy_SW,Shelterwood
+CZ,BDEN_FagSy,1,1,1,FagSy_SW,Shelterwood
+CZ,BDEN_LarDe,1,3,1,LarDe_CC,Clear-cut
+CZ,BDEN_MIX02,1,1,1,FagSy_PicAb_SW,Shelterwood
+CZ,BDEN_MIX02,2,3,1,FagSy_PicAb_SW,Shelterwood
+CZ,BDEN_PicAb-LarDe,1,3,1,PicAb_LarDe_SC,Strip cut
+CZ,BDEN_PicAb-PinSy,1,3,1,PicAb_PinSy_SW (<1000m),Shelterwood
+CZ,BDEN_PicAb1,1,1,1,PicAb_SC,Strip cut
+CZ,BDEN_PicAb1,2,3,1,PicAb_SC,Strip cut
+CZ,BDEN_PicAb2,1,3,1,PicAb_SC,Strip cut
+CZ,BDEN_PicAb3,1,3,1,PicAb_SC,Strip cut
+CZ,BDEN_PicAb4,1,1,1,PicAb_SC,Strip cut
+CZ,BDEN_PicAb5,1,1,1,PicAb_SC,Strip cut
+CZ,BDEN_PinSy-PicAb,1,3,1,CON_SC,Strip cut
+CZ,BDEN_PinSy,1,3,1,PinSy_CC,Clear-cut
+CZ,CZE_AlnGl,1,2,1,AlnGl_CC,Clear-cut
+CZ,CZE_BetPe,1,3,1,BetSp_CC,Clear-cut
+CZ,CZE_BLS01,1,3,1,BL_CC,Clear-cut
+CZ,CZE_BLS02,1,3,1,BL_CC,Clear-cut
+CZ,CZE_BLS03,1,2,1,QueSP_CC,Clear-cut
+CZ,CZE_BLS04,1,3,1,AcePs_CC,Clear-cut
+CZ,CZE_BLS05,1,3,1,FagSy_SW,Shelterwood
+CZ,CZE_BLS06,1,2,1,QueSP_BL_SW,Shelterwood
+CZ,CZE_BLSCON01,1,3,1,QueSp_BL_CON_CC,Clear-cut
+CZ,CZE_BLSCON02,1,3,1,BL_CC,Clear-cut
+CZ,CZE_BLSCON03,1,2,1,QueSp_PinSy_SW,Shelterwood
+CZ,CZE_CON01,1,3,1,PicAb_SC,Strip cut
+CZ,CZE_CON02,1,3,1,PicAb_LarDe_SC,Strip cut
+CZ,CZE_CON03,1,3,1,PinSy_CC,Clear-cut
+CZ,CZE_CON04,1,3,1,LarDe_CC,Clear-cut
+CZ,CZE_CONBLS01,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_CONBLS02,1,3,1,PicAb_PinSy_SW (<1000m),Shelterwood
+CZ,CZE_CONBLS03,1,2,1,PinSy_CC,Clear-cut
+CZ,CZE_CONBLS04,1,3,1,CON_SC,Strip cut
+CZ,CZE_FagSy-PicAb,1,3,1,FagSy_PicAb_BL_SW,Shelterwood
+CZ,CZE_FagSy,1,3,1,FagSy_SW,Shelterwood
+CZ,CZE_MIX01,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_MIX02,1,3,1,PinSy_QueSp_CC,Clear-cut
+CZ,CZE_MIX03,1,3,1,FagSy_PicAb_SW,Shelterwood
+CZ,CZE_MIX04,1,3,1,LarDe_FagSy_SC,Strip cut
+CZ,CZE_MIX05,1,2,1,QueSp_PicAb_GSC,Group selection or target-diameter
+CZ,CZE_PicAb-FagSy,1,3,1,PicAb_FagSy_SC>1000m,Strip cut
+CZ,CZE_PicAb-LarDe,1,3,1,PicAb_LarDe_SW<1000,Shelterwood
+CZ,CZE_PicAb-PinSy,1,3,1,PicAb_PinSy_SC>1000,Strip cut
+CZ,CZE_PicAb1,1,1,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb1,1,1,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb1,2,3,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb2,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb3,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb4,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb5,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_PicAb6,1,3,1,PicAb_CC,Clear-cut
+CZ,CZE_PinSy-PicAb,1,3,1,PinSy_PicAb_SW,Shelterwood
+CZ,CZE_PinSy,1,3,1,PinSy_CC,Clear-cut
+CZ,CZE_QuePe,1,2,1,QueSp_CC,Clear-cut
+CZ,CZE_QueRo,1,2,1,QueSp_CC,Clear-cut
+CZ,BDEN_CONBLS02,1,3,1,PinSy_FagSy_SW,Shelterwood
+CZ,BDEN_FraEx,1,3,1,BL_CC,Clear-cut
+CZ,AUT_BLS02,1,3,2,QueSp_BL_SW,Shelterwood
+CZ,AUT_CONBLS01,1,3,2,PicAb_FagSy_GSC,Group selection or target-diameter
+CZ,AUT_PicAb-FagSy,1,3,2,PicAb_FagSy_GSC,Group selection or target-diameter
+CZ,AUT_PicAb-PinSy,1,3,2,PicAb_PinSy_SC (>1000m),Strip cut
+CZ,AUT_PicAb4,1,1,2,PicAb_FagSy_SW,Shelterwood
+CZ,AUT_PicAb4,2,3,2,PicAb_FagSy_SW,Shelterwood
+CZ,BDEN_CONBLS01,1,1,2,PicAb_FagSy_GSC<600m,Group selection or target-diameter
+CZ,BDEN_CONBLS01,2,3,2,PicAb_FagSy_GSC<600m,Group selection or target-diameter
+CZ,BDEN_MIX02,2,3,2,General_GSC,Group selection or target-diameter
+CZ,BDEN_PicAb-PinSy,1,3,2,PicAb_PinSy_SC (>1000m),Strip cut
+CZ,CZE_BLS03,1,2,2,QueSP_BL_SW,Shelterwood
+CZ,CZE_CON02,1,3,2,PicAb_LarDe_SW (<1000m),Shelterwood
+CZ,CZE_CON03,1,3,2,PicAb_PinSy_SC (>1000m),Strip cut
+CZ,CZE_CONBLS01,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_CONBLS02,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_CONBLS04,1,3,2,CON_CC,Clear-cut
+CZ,CZE_MIX01,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_MIX02,1,3,2,CON_BL-SW,Shelterwood
+CZ,CZE_PicAb-FagSy,1,3,2,PicAb_FagSy_SS,Shelterwood
+CZ,CZE_PicAb-LarDe,1,3,2,PicAb_LarDe_SC,Strip cut
+CZ,CZE_PicAb-PinSy,1,3,2,PicAb_PinSy_SW<1000,Shelterwood
+CZ,CZE_PicAb1,1,1,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb1,1,1,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb1,2,3,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb2,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb3,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb4,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb5,1,3,2,PicAb_SC,Strip cut
+CZ,CZE_PicAb6,1,3,2,PicAb_SC,Strip cut
+CZ,AUT_PicAb4,1,1,3,PicAb_FagSy_GSC<600m,Group selection or target-diameter
+CZ,AUT_PicAb4,2,3,3,PicAb_FagSy_GSC<600m,Group selection or target-diameter
+CZ,CZE_PicAb-FagSy,1,3,3,PicAb_FagSy_GSC<600m,Group selection or target-diameter
+DE,BDEN_AbiAl-FagSy,1,3,1,AbiAl_FagSy_CCF,Continuous cover (selection)
+DE,BDEN_AbiAl-PicAb,1,3,1,AbiAl_CCF,Continuous cover (selection)
+DE,BDEN_AbiAl,1,3,1,AbiAl_CCF,Continuous cover (selection)
+DE,BDEN_AcePs,1,3,1,General_CC,Clear-cut
+DE,BDEN_AlnGl,1,3,1,General_CC,Clear-cut
+DE,BDEN_BetPe,1,3,1,General_CC,Clear-cut
+DE,BDEN_BetPu,1,1,1,General_CC,Clear-cut
+DE,BDEN_BLS01,1,3,1,QueSp_FagSy_SS,Shelterwood
+DE,BDEN_BLS02,1,3,1,QueSp_FagSy_SS,Shelterwood
+DE,BDEN_BLSCON01,1,3,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_BLSCON02,1,3,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_CarBe,1,1,1,General_CC,Clear-cut
+DE,BDEN_CON01,1,1,1,General_CC,Clear-cut
+DE,BDEN_CON01,2,3,1,General_CC,Clear-cut
+DE,BDEN_CON02,1,3,1,General_CC,Clear-cut
+DE,BDEN_CONBLS01,1,1,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_CONBLS01,1,1,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_CONBLS01,2,3,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_CONBLS02,1,3,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_DouFi-PicAb,1,3,1,General_CC,Clear-cut
+DE,BDEN_DouFi,1,3,1,General_CC,Clear-cut
+DE,BDEN_FagSy-AcePs,1,3,1,FagSy_SS_ZSN,Group selection or target-diameter
+DE,BDEN_FagSy-FraEx,1,3,1,FagSy_SS_ZSN,Group selection or target-diameter
+DE,BDEN_FagSy-LarDe,1,3,1,FagSy_PinSy_GSC,Group selection or target-diameter
+DE,BDEN_FagSy-PicAb,1,3,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_FagSy-PinSy,1,3,1,FagSy_PinSy_GSC,Group selection or target-diameter
+DE,BDEN_FagSy-QuePe,1,3,1,QueSp_FagSy_SS,Shelterwood
+DE,BDEN_FagSy-QueRo,1,2,1,QueSp_FagSy_SS,Shelterwood
+DE,BDEN_FagSy,1,1,1,FagSy_SS,Shelterwood
+DE,BDEN_FagSy,1,1,1,FagSy_SS,Shelterwood
+DE,BDEN_FagSy,2,3,1,FagSy_SS,Shelterwood
+DE,BDEN_FraEx,1,3,1,FagSy_SS,Shelterwood
+DE,BDEN_LarDe,1,3,1,General_CC,Clear-cut
+DE,BDEN_LarKa,1,3,1,General_CC,Clear-cut
+DE,BDEN_MIX01,1,3,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_MIX02,1,1,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_MIX02,1,1,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_MIX02,2,3,1,BLSCON_GSC,Group selection or target-diameter
+DE,BDEN_PicAb-AbiAl-FagSy,1,1,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-AbiAl-FagSy,2,3,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-AbiAl,1,1,1,PicAb_AbiAl_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-AbiAl,2,3,1,PicAb_AbiAl_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-BetPe,1,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb-DouFi,1,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb-FagSy,1,1,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-FagSy,2,3,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-LarDe,1,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb-PinSy,1,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb-QueRo,1,2,1,FagSy_PicAb_GSC_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb1,2,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb2,1,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb3,1,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb4,1,1,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb4,2,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb5,1,1,1,PicAb_CC,Clear-cut
+DE,BDEN_PicAb5,2,3,1,PicAb_CC,Clear-cut
+DE,BDEN_PinNi,1,1,1,PinSP_SS,Shelterwood
+DE,BDEN_PinSy-BetPe,1,3,1,PinSP_SS,Shelterwood
+DE,BDEN_PinSy-FagSy,1,3,1,FagSy_PinSy_GSC,Group selection or target-diameter
+DE,BDEN_PinSy-PicAb,1,3,1,PicAb_PinSy_GSC,Group selection or target-diameter
+DE,BDEN_PinSy-QueRo,1,1,1,QueSp_PinSP_SS,Shelterwood
+DE,BDEN_PinSy,1,3,1,PinSP_SS,Shelterwood
+DE,BDEN_PopSp,1,1,1,General_CC_80,Clear-cut
+DE,BDEN_PopTr,1,1,1,General_CC_80,Clear-cut
+DE,BDEN_QuePe-CarBe,1,2,1,QueSp_SS,Shelterwood
+DE,BDEN_QuePe-FagSy,1,2,1,QueSp_FagSy_SS,Shelterwood
+DE,BDEN_QuePe,1,2,1,QueSp_SS,Shelterwood
+DE,BDEN_QueRo-BetSp,1,1,1,QueSp_SS,Shelterwood
+DE,BDEN_QueRo-CarBe,1,1,1,QueSp_SS,Shelterwood
+DE,BDEN_QueRo-FagSy,1,1,1,QueSp_FagSy_SS,Shelterwood
+DE,BDEN_QueRo-PinSy,1,1,1,QueSp_PinSP_SS,Shelterwood
+DE,BDEN_QueRo,1,2,1,QueSp_SS,Shelterwood
+DE,BDEN_QueRu,1,1,1,QueSp_SS,Shelterwood
+DE,BDEN_SalAl,1,3,1,General_CC_80,Clear-cut
+DE,BDEN_BetPe-PinSy,1,2,1,PinSy_SS,Shelterwood
+DE,BDEN_CONBLS02,1,3,2,General_SS,Shelterwood
+DE,BDEN_DouFi-PicAb,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_DouFi,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_FagSy-AcePs,1,3,2,FagSy_SS,Shelterwood
+DE,BDEN_FagSy-FraEx,1,3,2,FagSy_SS,Shelterwood
+DE,BDEN_FagSy,1,1,2,FagSy_SS_ZSN,Group selection or target-diameter
+DE,BDEN_FagSy,1,1,2,FagSy_SS_ZSN,Group selection or target-diameter
+DE,BDEN_FagSy,2,3,2,FagSy_SS_ZSN,Group selection or target-diameter
+DE,BDEN_PicAb-BetPe,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb-DouFi,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb-FagSy,1,1,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb-FagSy,2,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb-LarDe,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb-PinSy,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb-QueRo,1,2,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb1,1,1,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb1,1,1,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb1,2,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb2,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb3,1,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb4,1,1,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb4,2,3,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb5,1,1,2,PicAb_SC,Strip cut
+DE,BDEN_PicAb5,2,3,2,PicAb_SC,Strip cut
+DE,BDEN_PinNi,1,1,2,PinSP_CC,Clear-cut
+DE,BDEN_PinSy-BetPe,1,3,2,PinSP_CC,Clear-cut
+DE,BDEN_PinSy-PicAb,1,3,2,CON_SS,Shelterwood
+DE,BDEN_PinSy,1,3,2,PinSP_CC,Clear-cut
+DE,BDEN_PinSy-PicAb,1,3,3,CON_SC,Strip cut
+DK,BDEN_AcePs,1,3,1,AceSp_CC,Clear-cut
+DK,BDEN_AlnGl,1,3,1,AlnSp_CC,Clear-cut
+DK,BDEN_BetPe,1,3,1,BetSp_CC,Clear-cut
+DK,BDEN_BetPu,1,1,1,BetSp_CC,Clear-cut
+DK,BDEN_BLS01,1,3,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_BLS02,1,3,1,QueSp_SW,Shelterwood
+DK,BDEN_BLSCON01,1,3,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_BLSCON02,1,3,1,QueSp_SW,Shelterwood
+DK,BDEN_CON01,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_CON02,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_CONBLS01,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_CONBLS01,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_CONBLS02,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_DouFi-PicAb,1,3,1,DouFi_SW,Shelterwood
+DK,BDEN_DouFi,1,3,1,DouFi_SW,Shelterwood
+DK,BDEN_FagSy-AcePs,1,3,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FagSy-FraEx,1,3,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FagSy-PicAb,1,3,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FagSy-QuePe,1,3,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FagSy-QueRo,1,2,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FagSy,1,1,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FagSy,1,1,1,FagSy_SW_Low,Shelterwood
+DK,BDEN_FraEx,1,3,1,FraEx_CC,Clear-cut
+DK,BDEN_LarDe,1,3,1,LarDe_CC,Clear-cut
+DK,BDEN_LarKa,1,3,1,LarDe_CC,Clear-cut
+DK,BDEN_MIX01,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_MIX02,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_MIX02,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb-FagSy,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb-LarDe,1,3,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb-PinSy,1,3,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb-QueRo,1,2,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb3,1,3,1,PicAb_CC,Clear-cut
+DK,BDEN_PicAb5,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_PinSy-BetPe,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_PinSy-FagSy,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_PinSy-QueRo,1,1,1,PinSy_CC,Clear-cut
+DK,BDEN_PinSy,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_PopTr,1,1,1,PopTr_CC,Clear-cut
+DK,BDEN_QueRo-FagSy,1,1,1,QueSp_SW,Shelterwood
+DK,BDEN_QueRo,1,2,1,QueSp_SW,Shelterwood
+DK,BDEN_SalAl,1,3,1,AlnSp_CC,Clear-cut
+DK,BDEN_BetPe-PinSy,1,2,1,BetSp_CC,Clear-cut
+DK,BDEN_PicAb4,1,1,1,PicAb_CC,Clear-cut
+DK,BDEN_PinSy-PicAb,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_QueRo-PinSy,1,1,1,QueSp_SW,Shelterwood
+DK,CZE_CON04,1,3,1,LarDe_CC,Clear-cut
+DK,CZE_CONBLS02,1,3,1,PicAb_CC,Clear-cut
+DK,CZE_PinSy,1,3,1,PinSy_CC,Clear-cut
+DK,BDEN_BLS01,1,3,2,FagSy_SW_High,Shelterwood
+DK,BDEN_BLSCON01,1,3,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy-AcePs,1,3,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy-FraEx,1,3,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy-PicAb,1,3,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy-QuePe,1,3,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy-QueRo,1,2,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy,1,1,2,FagSy_SW_High,Shelterwood
+DK,BDEN_FagSy,1,1,2,FagSy_SW_High,Shelterwood
+DK,CZE_CONBLS02,1,3,2,PinSy_CC,Clear-cut
+ES,FRA_AbiAl-FagSy,2,3,1,AbiAl_FagSy_SS,Shelterwood
+ES,FRA_BetPe,1,3,1,General_CC_short,Clear-cut
+ES,FRA_BLS01,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS02,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS06,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS07,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS08,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS09,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS10,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS12,1,3,1,General_SS,Shelterwood
+ES,FRA_BLS13,1,3,1,General_SS,Shelterwood
+ES,FRA_BLSCON10,1,3,1,General_CC_long,Clear-cut
+ES,FRA_BLSCON11,1,3,1,General_CC_long,Clear-cut
+ES,FRA_CasSa,1,3,1,General_SS,Shelterwood
+ES,FRA_CON11,1,3,1,General_SS,Shelterwood
+ES,FRA_CONBLS08,1,3,1,General_SS,Shelterwood
+ES,FRA_FagSy-AbiAl,1,3,1,AbiAl-FagSy_SS,Shelterwood
+ES,FRA_FagSy,1,1,1,General_SS,Shelterwood
+ES,FRA_FagSy,2,2,1,General_SS,Shelterwood
+ES,FRA_FagSy,3,3,1,General_SS,Shelterwood
+ES,FRA_PinMed,1,3,1,General_SS,Shelterwood
+ES,FRA_PinNi,2,3,1,PinNi_SS,Shelterwood
+ES,FRA_PinSy,3,3,1,PinSy_CC_long,Clear-cut
+ES,FRA_PinUn,1,3,1,NoMgt,No management
+ES,FRA_QueMed,1,3,1,QueSp_cop,Coppice
+ES,FRA_QuePe,1,3,1,QueSp_cop,Coppice
+ES,FRA_QueRo,1,3,1,QueSp_cop,Coppice
+ES,FRA_QueSu,1,2,1,General_SS,Shelterwood
+ES,ITA_BLS01,1,3,1,General_SS,Shelterwood
+ES,ITA_BLS01,1,3,1,General_SS,Shelterwood
+ES,ITA_BLS02,1,3,1,General_SS,Shelterwood
+ES,ITA_BLS06,1,3,1,General_SS,Shelterwood
+ES,ITA_MIX01,1,3,1,General_SS,Shelterwood
+ES,ITA_QueMed,1,3,1,General_SS,Shelterwood
+ES,ITA_QuePu,1,3,1,General_SS,Shelterwood
+ES,ITA_QueSu,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS01,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS01,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS02,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS02,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS03,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS04,1,3,1,General_SS,Shelterwood
+ES,ESP_BLS05,1,2,1,General_SS,Shelterwood
+ES,ESP_BLS05,3,3,1,General_SS,Shelterwood
+ES,ESP_BLS06,1,2,1,General_SS,Shelterwood
+ES,ESP_BLS06,3,3,1,General_SS,Shelterwood
+ES,ESP_BLSCON01,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_BLSCON02,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_BLSCON03,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_BLSCON05,1,3,1,General_CC_short,Clear-cut
+ES,ESP_BLSCON06,1,2,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_BLSCON07,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_BLSCON08,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CasSa,1,3,1,General_SS,Shelterwood
+ES,ESP_CON01,1,3,1,General_SS,Shelterwood
+ES,ESP_CON02,1,2,1,General_SS,Shelterwood
+ES,ESP_CON03,1,3,1,General_SS,Shelterwood
+ES,ESP_CON04,1,2,1,General_SS,Shelterwood
+ES,ESP_CON04,1,2,1,General_SS,Shelterwood
+ES,ESP_CON04,3,3,1,General_SS,Shelterwood
+ES,ESP_CON05,1,2,1,General_SS,Shelterwood
+ES,ESP_CON05,3,3,1,General_SS,Shelterwood
+ES,ESP_CONBLS02,1,3,1,General_SS,Shelterwood
+ES,ESP_CONBLS03,1,3,1,General_SS,Shelterwood
+ES,ESP_CONBLS04,1,3,1,General_SS,Shelterwood
+ES,ESP_CONBLS04,1,3,1,General_SS,Shelterwood
+ES,ESP_CONBLS06,1,2,1,General_SS,Shelterwood
+ES,ESP_CONBLS06,1,2,1,General_SS,Shelterwood
+ES,ESP_CONBLS06,3,3,1,General_SS,Shelterwood
+ES,ESP_CONBLS07,1,2,1,General_SS,Shelterwood
+ES,ESP_CONBLS07,3,3,1,General_SS,Shelterwood
+ES,ESP_EucSp-PinMed,1,2,1,General_CC_short,Clear-cut
+ES,ESP_EucSp,1,3,1,EucSp_cop,Coppice
+ES,ESP_FagSy,1,1,1,General_SS,Shelterwood
+ES,ESP_FagSy,2,2,1,General_SS,Shelterwood
+ES,ESP_FagSy,3,3,1,General_SS,Shelterwood
+ES,ESP_FraSp,1,3,1,General_SS,Shelterwood
+ES,ESP_JunSp-QueMed,1,3,1,QueSp_cop_long,Coppice
+ES,ESP_JunSp,1,3,1,NoMgt,No management
+ES,ESP_MIX01,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX02,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX03,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX04,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX05,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX06,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX07,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX08,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_MIX09,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_OleEu,1,3,1,General_CC_long,Clear-cut
+ES,ESP_PinMed-EucSp,1,2,1,EucSp_CC,Clear-cut
+ES,ESP_PinMed-OleEu,1,3,1,EucSp_CC,Clear-cut
+ES,ESP_PinMed-PinNi,1,3,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed-PinSy,1,3,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed-QueMed,1,1,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed-QueMed,1,1,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed-QueMed,2,3,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed-QueRo,1,2,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed-QueSu,1,3,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed,1,1,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed,1,1,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed,2,2,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed,2,2,1,PinPi_CC,Clear-cut
+ES,ESP_PinMed,3,3,1,PinPi_CC,Clear-cut
+ES,ESP_PinNi-JunSp,1,3,1,General_CC_long,Clear-cut
+ES,ESP_PinNi-PinMed,1,3,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi-PinSy,1,3,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi-QueMed,1,3,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi,1,1,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi,1,1,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi,2,2,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi,2,2,1,PinNi_SS,Shelterwood
+ES,ESP_PinNi,3,3,1,PinNi_SS,Shelterwood
+ES,ESP_PinRa,1,3,1,PinRa_CC,Clear-cut
+ES,ESP_PinSy-PinMed,1,3,1,PinSy_SS,Shelterwood
+ES,ESP_PinSy-PinNi,1,2,1,PinSy_SS,Shelterwood
+ES,ESP_PinSy-PinNi,3,3,1,PinSy_SS,Shelterwood
+ES,ESP_PinSy-QueMed,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_PinSy-QuePy,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_PinSy,1,1,1,PinSy_CC_long,Clear-cut
+ES,ESP_PinSy,2,2,1,PinSy_CC_long,Clear-cut
+ES,ESP_PinSy,2,2,1,PinSy_CC_long,Clear-cut
+ES,ESP_PinSy,3,3,1,PinSy_CC_long,Clear-cut
+ES,ESP_PinSy,3,3,1,PinSy_CC_long,Clear-cut
+ES,ESP_PinUn,2,3,1,General_CC_long,Clear-cut
+ES,ESP_PopNi,1,3,1,General_CC_short,Clear-cut
+ES,ESP_PopX,1,1,1,General_CC_short,Clear-cut
+ES,ESP_PopX,2,3,1,General_CC_short,Clear-cut
+ES,ESP_QueMed-JunSp,1,3,1,General_CC_long,Clear-cut
+ES,ESP_QueMed-PinMed,1,1,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_QueMed-PinMed,2,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_QueMed-PinNi,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_QueMed-PinSy,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_QueMed-QueSu,1,3,1,QueSp_SS,Shelterwood
+ES,ESP_QueMed,1,1,1,QueSp_cop,Coppice
+ES,ESP_QueMed,1,1,1,QueSp_cop,Coppice
+ES,ESP_QueMed,2,2,1,QueSp_cop,Coppice
+ES,ESP_QueMed,2,2,1,QueSp_cop,Coppice
+ES,ESP_QueMed,3,3,1,QueSp_cop,Coppice
+ES,ESP_QuePe,1,3,1,QueSp_cop,Coppice
+ES,ESP_QuePu,1,3,1,QueSp_cop,Coppice
+ES,ESP_QuePy-QueMed,1,3,1,QueSp_cop,Coppice
+ES,ESP_QuePy,1,1,1,QueSp_cop,Coppice
+ES,ESP_QuePy,2,2,1,QueSp_cop,Coppice
+ES,ESP_QuePy,3,3,1,QueSp_cop,Coppice
+ES,ESP_QueRo,1,3,1,QueSp_cop,Coppice
+ES,ESP_QueSu-QueMed,1,3,1,General_CC_long,Clear-cut
+ES,ESP_QueSu,1,3,1,General_CC_long,Clear-cut
+ES,FRA_CasSa-QueRo,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ITA_BLSCON01,1,1,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ITA_PinMed,1,3,1,General_CC_short,Clear-cut
+ES,ESP_BLSCON04,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS01,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS05,1,3,1,CON-BLS_GSC,Group selection or target-diameter
+ES,FRA_BLS01,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS02,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS06,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS07,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS08,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS09,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS10,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS12,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLS13,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_BLSCON10,1,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,FRA_BLSCON11,1,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,FRA_CasSa,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_CON11,1,3,2,General_CC_long,Clear-cut
+ES,FRA_CONBLS08,1,3,2,General_CC_long,Clear-cut
+ES,FRA_PinSy,3,3,2,PinSy_CC_short,Clear-cut
+ES,FRA_QueMed,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_QuePe,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_QueRo,1,3,2,QueSp_cop_long,Coppice
+ES,ITA_BLS01,1,3,2,General_cop_long,Coppice
+ES,ITA_BLS01,1,3,2,General_cop_long,Coppice
+ES,ITA_QueMed,1,3,2,QueSp_cop_long,Coppice
+ES,ITA_QuePu,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS01,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS01,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS02,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS02,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS03,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS04,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS05,1,2,2,QueSp_cop_long,Coppice
+ES,ESP_BLS05,3,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLS06,1,2,2,QueSp_cop_long,Coppice
+ES,ESP_BLS06,3,3,2,QueSp_cop_long,Coppice
+ES,ESP_BLSCON01,1,3,2,General_CC_long,Clear-cut
+ES,ESP_BLSCON02,1,3,2,General_CC_long,Clear-cut
+ES,ESP_BLSCON03,1,3,2,General_CC_long,Clear-cut
+ES,ESP_BLSCON06,1,2,2,General_CC_long,Clear-cut
+ES,ESP_BLSCON07,1,3,2,General_CC_long,Clear-cut
+ES,ESP_BLSCON08,1,3,2,General_CC_long,Clear-cut
+ES,ESP_CasSa,1,3,2,General_CC_long,Clear-cut
+ES,ESP_CON01,1,3,2,General_CC_long,Clear-cut
+ES,ESP_CON02,1,2,2,General_CC_long,Clear-cut
+ES,ESP_CON03,1,3,2,General_CC_long,Clear-cut
+ES,ESP_CON04,1,2,2,General_CC_long,Clear-cut
+ES,ESP_CON04,1,2,2,General_CC_long,Clear-cut
+ES,ESP_CON04,3,3,2,General_CC_long,Clear-cut
+ES,ESP_CON05,1,2,2,General_CC_long,Clear-cut
+ES,ESP_CON05,3,3,2,General_CC_long,Clear-cut
+ES,ESP_CONBLS02,1,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS03,1,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS04,1,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS04,1,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS06,1,2,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS06,1,2,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS06,3,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS07,1,2,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_CONBLS07,3,3,2,CON-BLS_GSC,Group selection or target-diameter
+ES,ESP_EucSp,1,3,2,EucSp_CC,Clear-cut
+ES,ESP_MIX01,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX02,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX03,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX04,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX05,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX06,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX07,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX08,1,3,2,General_SS,Shelterwood
+ES,ESP_MIX09,1,3,2,General_SS,Shelterwood
+ES,ESP_PinMed-PinNi,1,3,2,PinNi_SS,Shelterwood
+ES,ESP_PinMed-PinSy,1,3,2,PinSy_SS,Shelterwood
+ES,ESP_PinMed,1,1,2,PinPi_GSC,Group selection or target-diameter
+ES,ESP_PinMed,1,1,2,PinPi_GSC,Group selection or target-diameter
+ES,ESP_PinMed,2,2,2,PinPi_GSC,Group selection or target-diameter
+ES,ESP_PinMed,2,2,2,PinPi_GSC,Group selection or target-diameter
+ES,ESP_PinMed,3,3,2,PinPi_GSC,Group selection or target-diameter
+ES,ESP_PinSy-PinMed,1,3,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy-PinNi,1,2,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy-PinNi,3,3,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy,1,1,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy,2,2,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy,2,2,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy,3,3,2,PinSy_SS,Shelterwood
+ES,ESP_PinSy,3,3,2,PinSy_SS,Shelterwood
+ES,ESP_QueMed,1,1,2,QueSp_cop_long,Coppice
+ES,ESP_QueMed,1,1,2,QueSp_cop_long,Coppice
+ES,ESP_QueMed,2,2,2,QueSp_cop_long,Coppice
+ES,ESP_QueMed,2,2,2,QueSp_cop_long,Coppice
+ES,ESP_QueMed,3,3,2,QueSp_cop_long,Coppice
+ES,ESP_QuePe,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_QuePu,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_QuePy-QueMed,1,3,2,QueSp_cop_long,Coppice
+ES,ESP_QuePy,1,1,2,QueSp_cop_long,Coppice
+ES,ESP_QuePy,2,2,2,QueSp_cop_long,Coppice
+ES,ESP_QuePy,3,3,2,QueSp_cop_long,Coppice
+ES,ESP_QueRo,1,3,2,QueSp_cop_long,Coppice
+ES,FRA_CasSa-QueRo,1,3,2,General_CC_long,Clear-cut
+ES,ITA_BLSCON01,1,1,2,General_CC_long,Clear-cut
+ES,ESP_BLSCON04,1,3,2,General_CC_long,Clear-cut
+ES,ESP_CONBLS01,1,3,2,General_CC_long,Clear-cut
+ES,ESP_CONBLS05,1,3,2,General_CC_long,Clear-cut
+ES,FRA_BLS07,1,3,3,QueSp_cop,Coppice
+ES,FRA_BLS08,1,3,3,QueSp_cop,Coppice
+ES,FRA_PinSy,3,3,3,PinSy_SS,Shelterwood
+ES,FRA_QueMed,1,3,3,General_SS,Shelterwood
+ES,FRA_QuePe,1,3,3,General_SS,Shelterwood
+ES,FRA_QueRo,1,3,3,General_SS,Shelterwood
+ES,ESP_CasSa,1,3,3,General_CC_short,Clear-cut
+ES,ESP_CON01,1,3,3,General_CC_short,Clear-cut
+ES,ESP_CON02,1,2,3,General_CC_short,Clear-cut
+ES,ESP_CON03,1,3,3,General_CC_short,Clear-cut
+ES,ESP_CON04,3,3,3,General_CC_short,Clear-cut
+ES,ESP_CON05,1,2,3,General_CC_short,Clear-cut
+ES,ESP_CON05,3,3,3,General_CC_short,Clear-cut
+ES,ESP_PinMed,1,1,3,PinPi_SS,Shelterwood
+ES,ESP_PinMed,1,1,3,PinPi_SS,Shelterwood
+ES,ESP_PinMed,2,2,3,PinPi_SS,Shelterwood
+ES,ESP_PinMed,2,2,3,PinPi_SS,Shelterwood
+ES,ESP_PinMed,3,3,3,PinPi_SS,Shelterwood
+ES,ESP_QuePe,1,3,3,General_SS,Shelterwood
+ES,ESP_QueRo,1,3,3,General_SS,Shelterwood
+FR,FRA_AbiAl-FagSy,1,1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_AbiAl-FagSy,2,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_AbiAl-PicAb,1,1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_AbiAl-PicAb,2,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_AbiAl,1,1,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_AbiAl,2,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_AcePs,1,3,1,General_CC,Clear-cut
+FR,FRA_AlnGl,1,3,1,General_CC,Clear-cut
+FR,FRA_BetPe-QueRo,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_BetPe,1,3,1,General_CC_short,Clear-cut
+FR,FRA_BLS01,1,3,1,General_CC_short,Clear-cut
+FR,FRA_BLS01,1,2,1,General_SS,Shelterwood
+FR,FRA_BLS02,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS03,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS03,1,2,1,General_SS,Shelterwood
+FR,FRA_BLS04,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS04,1,2,1,General_SS,Shelterwood
+FR,FRA_BLS05,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS05,1,1,1,General_SS,Shelterwood
+FR,FRA_BLS06,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS06,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS07,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS07,1,2,1,General_SS,Shelterwood
+FR,FRA_BLS08,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS08,1,2,1,General_SS,Shelterwood
+FR,FRA_BLS09,1,3,1,General_CC,Clear-cut
+FR,FRA_BLS09,1,2,1,General_CC,Clear-cut
+FR,FRA_BLS10,1,3,1,General_CC,Clear-cut
+FR,FRA_BLS10,1,2,1,General_CC,Clear-cut
+FR,FRA_BLS11,1,3,1,General_CC,Clear-cut
+FR,FRA_BLS12,1,3,1,FagSy_SS,Shelterwood
+FR,FRA_BLS13,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS14,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_BLS15,1,3,1,General_SS,Shelterwood
+FR,FRA_BLS16,1,3,1,General_SS,Shelterwood
+FR,FRA_BLSCON01,1,3,1,General_SS,Shelterwood
+FR,FRA_BLSCON02,1,3,1,General_SS,Shelterwood
+FR,FRA_BLSCON03,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_BLSCON03,1,2,1,QueSp_SS,Shelterwood
+FR,FRA_BLSCON04,1,3,1,FagSy_SS,Shelterwood
+FR,FRA_BLSCON05,1,3,1,General_SS,Shelterwood
+FR,FRA_BLSCON06,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_BLSCON06,1,1,1,QueSp_SS,Shelterwood
+FR,FRA_BLSCON07,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_BLSCON08,1,3,1,General_CC,Clear-cut
+FR,FRA_BLSCON09,1,2,1,General_CC_short,Clear-cut
+FR,FRA_BLSCON10,1,3,1,General_SS,Shelterwood
+FR,FRA_BLSCON11,1,3,1,FagSy_SS,Shelterwood
+FR,FRA_CarBe-QuePe,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_CarBe-QueRo,1,2,1,QueSp_SS,Shelterwood
+FR,FRA_CarBe-QueRo,1,1,1,QueSp_SS,Shelterwood
+FR,FRA_CarBe,1,3,1,QueSp_cop,Coppice
+FR,FRA_CasSa-PinMed,1,3,1,General_CC,Clear-cut
+FR,FRA_CasSa-QuePe,1,3,1,General_SS,Shelterwood
+FR,FRA_CasSa-QueRo,1,3,1,General_SS,Shelterwood
+FR,FRA_CasSa,1,3,1,General_CC,Clear-cut
+FR,FRA_CON01,1,3,1,PseMe_CC,Clear-cut
+FR,FRA_CON02,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CON03,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CON04,1,2,1,General_CC,Clear-cut
+FR,FRA_CON05,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CON06,1,3,1,General_CC,Clear-cut
+FR,FRA_CON08,1,3,1,General_CC,Clear-cut
+FR,FRA_CON09,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CON10,1,3,1,General_CC,Clear-cut
+FR,FRA_CON11,1,3,1,General_CC,Clear-cut
+FR,FRA_CONBLS01,1,3,1,General_CC,Clear-cut
+FR,FRA_CONBLS02,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CONBLS02,1,2,1,PinSy_CC,Clear-cut
+FR,FRA_CONBLS03,1,2,1,PinSy_CC,Clear-cut
+FR,FRA_CONBLS03,1,2,1,PinSy_CC,Clear-cut
+FR,FRA_CONBLS04,1,3,1,PseMe_CC,Clear-cut
+FR,FRA_CONBLS05,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CONBLS06,1,3,1,PicAb_CC,Clear-cut
+FR,FRA_CONBLS07,1,3,1,PicAb_CC,Clear-cut
+FR,FRA_CONBLS08,1,3,1,General_CC,Clear-cut
+FR,FRA_CONBLS09,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_CONBLS10,1,3,1,General_CC,Clear-cut
+FR,FRA_DouFi,1,1,1,PseMe_CC,Clear-cut
+FR,FRA_DouFi,1,1,1,PseMe_CC,Clear-cut
+FR,FRA_DouFi,2,3,1,PseMe_CC,Clear-cut
+FR,FRA_FagSy-AbiAl,1,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_FagSy-CarBe,1,3,1,General_SS,Shelterwood
+FR,FRA_FagSy-PicAb,1,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_FagSy-PinSy,1,3,1,General_SS,Shelterwood
+FR,FRA_FagSy-QuePe,1,3,1,General_SS,Shelterwood
+FR,FRA_FagSy-QueRo,1,3,1,General_SS,Shelterwood
+FR,FRA_FagSy,1,1,1,FagSy_SS,Shelterwood
+FR,FRA_FagSy,2,2,1,FagSy_SS,Shelterwood
+FR,FRA_FagSy,3,3,1,FagSy_SS,Shelterwood
+FR,FRA_FraEx-QueRo,1,3,1,General_SS,Shelterwood
+FR,FRA_FraEx,1,3,1,General_CC,Clear-cut
+FR,FRA_LarDe,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX01,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX02,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX03,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX03,1,2,1,General_CC,Clear-cut
+FR,FRA_MIX04,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX05,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX06,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX07,1,2,1,General_CC,Clear-cut
+FR,FRA_MIX08,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX08,1,1,1,General_CC,Clear-cut
+FR,FRA_MIX09,1,3,1,General_CC,Clear-cut
+FR,FRA_MIX10,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_MIX11,1,3,1,General_SS,Shelterwood
+FR,FRA_MIX12,1,3,1,General_SS,Shelterwood
+FR,FRA_MIX13,1,3,1,General_SS,Shelterwood
+FR,FRA_PicAb-AbiAl-FagSy,1,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_PicAb-AbiAl,1,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_PicAb-FagSy,1,3,1,AbiAl_FagSy_PicAb_CCF,Continuous cover (selection)
+FR,FRA_PicAb1,1,1,1,PicAb_CC,Clear-cut
+FR,FRA_PicAb1,2,2,1,PicAb_CC,Clear-cut
+FR,FRA_PicAb1,3,3,1,PicAb_CC,Clear-cut
+FR,FRA_PicAb3,1,3,1,PicAb_CC,Clear-cut
+FR,FRA_PicAb4,1,1,1,PicAb_CC,Clear-cut
+FR,FRA_PicAb4,2,3,1,PicAb_CC,Clear-cut
+FR,FRA_PicAb5,1,3,1,PicAb_CC,Clear-cut
+FR,FRA_PicSi,1,3,1,PicAb_CC,Clear-cut
+FR,FRA_PinMed-QueMed,1,3,1,General_SS,Shelterwood
+FR,FRA_PinMed-QueRo,1,1,1,General_SS,Shelterwood
+FR,FRA_PinMed,1,3,1,PinPi_CC,Clear-cut
+FR,FRA_PinNi,1,1,1,PinSy_CC,Clear-cut
+FR,FRA_PinNi,1,1,1,PinSy_CC,Clear-cut
+FR,FRA_PinNi,2,3,1,PinSy_CC,Clear-cut
+FR,FRA_PinSy-FagSy,1,3,1,General_CC,Clear-cut
+FR,FRA_PinSy-QuePe,1,3,1,General_CC,Clear-cut
+FR,FRA_PinSy-QuePu,1,3,1,General_CC,Clear-cut
+FR,FRA_PinSy,1,1,1,PinSy_CC,Clear-cut
+FR,FRA_PinSy,1,1,1,PinSy_CC,Clear-cut
+FR,FRA_PinSy,2,2,1,PinSy_CC,Clear-cut
+FR,FRA_PinSy,3,3,1,PinSy_CC,Clear-cut
+FR,FRA_PinUn,1,3,1,PinSy_CC,Clear-cut
+FR,FRA_PopTr,1,3,1,General_CC_short,Clear-cut
+FR,FRA_PopX,1,3,1,General_CC_short,Clear-cut
+FR,FRA_PopX,1,2,1,General_CC_short,Clear-cut
+FR,FRA_PruAv,1,3,1,General_CC_short,Clear-cut
+FR,FRA_QueMed-QuePu,1,3,1,General_SS,Shelterwood
+FR,FRA_QueMed,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePe-BetPe,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePe-CarBe,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePe-CasSa,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePe-FagSy,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePe-PinSy,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePe-QueRo,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_QuePe,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_QuePu-AceSp,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePu-PinSy,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePu-QueMed,1,3,1,General_SS,Shelterwood
+FR,FRA_QuePu-QueRo,1,2,1,General_SS,Shelterwood
+FR,FRA_QuePu,1,1,1,General_SS,Shelterwood
+FR,FRA_QuePu,1,1,1,General_SS,Shelterwood
+FR,FRA_QuePu,2,3,1,General_SS,Shelterwood
+FR,FRA_QuePy,1,2,1,General_SS,Shelterwood
+FR,FRA_QueRo-BetPe,1,3,1,QueSp_CC,Clear-cut
+FR,FRA_QueRo-CarBe,1,2,1,QueSp_SS,Shelterwood
+FR,FRA_QueRo-CarBe,1,1,1,QueSp_SS,Shelterwood
+FR,FRA_QueRo-CasSa,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_QueRo-FagSy,1,3,1,General_SS,Shelterwood
+FR,FRA_QueRo-FraEx,1,3,1,General_SS,Shelterwood
+FR,FRA_QueRo-PinMed,1,1,1,General_SS,Shelterwood
+FR,FRA_QueRo-PinSy,1,3,1,General_SS,Shelterwood
+FR,FRA_QueRo-QuePe,1,3,1,General_SS,Shelterwood
+FR,FRA_QueRo-QuePu,1,1,1,QueSp_SS,Shelterwood
+FR,FRA_QueRo,1,3,1,QueSp_SS,Shelterwood
+FR,FRA_QueRu,1,3,1,General_SS,Shelterwood
+FR,FRA_QueSu,1,2,1,General_SS,Shelterwood
+FR,FRA_RobPs,1,3,1,General_CC,Clear-cut
+FR,FRA_RobPs,1,2,1,General_CC,Clear-cut
+FR,FRA_SalSp,1,3,1,General_CC_short,Clear-cut
+FR,FRA_BLSCON02,1,3,1,General_CC,Clear-cut
+FR,FRA_CON07,1,3,1,General_CC,Clear-cut
+FR,FRA_BLS04,1,3,2,QueSp_SS,Shelterwood
+FR,FRA_BLS04,1,2,2,QueSp_SS,Shelterwood
+FR,FRA_BLS07,1,3,2,QueSp_SS,Shelterwood
+FR,FRA_BLS07,1,2,2,QueSp_SS,Shelterwood
+FR,FRA_BLS13,1,3,2,General_CC,Clear-cut
+FR,FRA_BLS16,1,3,2,General_CC,Clear-cut
+FR,FRA_BLSCON05,1,3,2,General_CC,Clear-cut
+FR,FRA_BLSCON06,1,3,2,QueSp_cop,Coppice
+FR,FRA_BLSCON06,1,1,2,QueSp_cop,Coppice
+FR,FRA_BLSCON07,1,3,2,QueSp_cop,Coppice
+FR,FRA_BLSCON10,1,3,2,General_CC,Clear-cut
+FR,FRA_CarBe-QuePe,1,3,2,QueSp_cop,Coppice
+FR,FRA_CarBe-QueRo,1,2,2,QueSp_cop,Coppice
+FR,FRA_CarBe-QueRo,1,1,2,QueSp_cop,Coppice
+FR,FRA_CasSa-QuePe,1,3,2,QueSp_cop,Coppice
+FR,FRA_CasSa-QueRo,1,3,2,QueSp_cop,Coppice
+FR,FRA_CasSa,1,3,2,CasSa_cop,Coppice
+FR,FRA_CON01,1,3,2,General_CC,Clear-cut
+FR,FRA_CONBLS03,1,2,2,PinPi_CC,Clear-cut
+FR,FRA_CONBLS03,1,2,2,PinPi_CC,Clear-cut
+FR,FRA_FraEx-QueRo,1,3,2,QueSp_CC,Clear-cut
+FR,FRA_MIX01,1,3,2,General_SS,Shelterwood
+FR,FRA_MIX02,1,3,2,General_SS,Shelterwood
+FR,FRA_MIX03,1,3,2,General_SS,Shelterwood
+FR,FRA_MIX03,1,2,2,General_SS,Shelterwood
+FR,FRA_MIX08,1,3,2,General_SS,Shelterwood
+FR,FRA_MIX08,1,1,2,General_SS,Shelterwood
+FR,FRA_PinMed-QueMed,1,3,2,General_CC,Clear-cut
+FR,FRA_PinMed-QueRo,1,1,2,General_CC,Clear-cut
+FR,FRA_PinSy-FagSy,1,3,2,General_SS,Shelterwood
+FR,FRA_PinSy-QuePe,1,3,2,General_SS,Shelterwood
+FR,FRA_PinSy-QuePu,1,3,2,General_SS,Shelterwood
+FR,FRA_QuePe-CarBe,1,3,2,QueSp_cop,Coppice
+FR,FRA_QuePe-CasSa,1,3,2,QueSp_cop,Coppice
+FR,FRA_QuePe-QueRo,1,3,2,QueSp_CC,Clear-cut
+FR,FRA_QuePe,1,3,2,QueSp_CC,Clear-cut
+FR,FRA_QuePu-QueRo,1,2,2,QueSp_cop,Coppice
+FR,FRA_QuePu,1,1,2,QueSp_cop,Coppice
+FR,FRA_QuePu,1,1,2,QueSp_cop,Coppice
+FR,FRA_QuePu,2,3,2,QueSp_cop,Coppice
+FR,FRA_QuePy,1,2,2,QueSp_cop,Coppice
+FR,FRA_QueRo-CarBe,1,2,2,QueSp_CC,Clear-cut
+FR,FRA_QueRo-CarBe,1,1,2,QueSp_CC,Clear-cut
+FR,FRA_QueRo-CasSa,1,3,2,QueSp_CC,Clear-cut
+FR,FRA_QueRo-FraEx,1,3,2,General_CC,Clear-cut
+FR,FRA_QueRo-QuePe,1,3,2,QueSp_CC,Clear-cut
+FR,FRA_QueRo-QuePu,1,1,2,QueSp_CC,Clear-cut
+FR,FRA_QueRo,1,3,2,QueSp_CC,Clear-cut
+FR,FRA_RobPs,1,3,2,General_CC_short,Clear-cut
+FR,FRA_RobPs,1,2,2,General_CC_short,Clear-cut
+IT,ITA_BLS01,1,3,1,Qu_cop,Coppice
+IT,ITA_BLS01,1,3,1,Qu_cop,Coppice
+IT,ITA_BLS02,1,3,1,Qu_cop,Coppice
+IT,ITA_BLS02,1,3,1,Qu_cop,Coppice
+IT,ITA_BLS03,1,3,1,Qu_cop,Coppice
+IT,ITA_BLS04,1,3,1,Qu_cop,Coppice
+IT,ITA_BLS05,1,3,1,FS_cop,Coppice
+IT,ITA_BLS06,1,3,1,CS_cop,Coppice
+IT,ITA_BLS07,1,3,1,FS_cop,Coppice
+IT,ITA_BLS08,1,3,1,Qu_cop,Coppice
+IT,ITA_BLSCON01,1,1,1,FS_cop,Coppice
+IT,ITA_BLSCON01,2,3,1,FS_cop,Coppice
+IT,ITA_BLSCON02,1,3,1,Qu_cop,Coppice
+IT,ITA_CasSa,1,3,1,CS_cop,Coppice
+IT,ITA_CON01,1,3,1,PA_LD_CC,Clear-cut
+IT,ITA_CON02,1,1,1,PinPi_GSC,Group selection or target-diameter
+IT,ITA_CON02,2,3,1,PN_CC,Clear-cut
+IT,ITA_CON03,1,3,1,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_CON04,1,3,1,PA_LD_CC,Clear-cut
+IT,ITA_CONBLS01,1,1,1,PinPi_GSC,Group selection or target-diameter
+IT,ITA_CONBLS01,2,3,1,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_CONBLS02,1,3,1,PN_CC,Clear-cut
+IT,ITA_FagSy,1,2,1,FS_SW,Shelterwood
+IT,ITA_FagSy,3,3,1,FS_SW,Shelterwood
+IT,ITA_LarDe,1,3,1,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_MIX01,1,3,1,PinPi_GSC,Group selection or target-diameter
+IT,ITA_MIX02,1,3,1,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_PicAb1,1,3,1,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_PinMed,1,3,1,PinPi_CC,Clear-cut
+IT,ITA_PinNi,1,3,1,PN_CC,Clear-cut
+IT,ITA_QueCe,1,3,1,Qu_cop,Coppice
+IT,ITA_QueMed,1,3,1,Qu_cop,Coppice
+IT,ITA_QuePu,1,3,1,Qu_cop,Coppice
+IT,ITA_QueSu,1,3,1,Qu_SW,Shelterwood
+IT,ITA_BLS01,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLS01,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLS02,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLS02,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLS03,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLS04,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLS05,1,3,2,FS_SW,Shelterwood
+IT,ITA_BLS07,1,3,2,FS_SW,Shelterwood
+IT,ITA_BLS08,1,3,2,Qu_SW,Shelterwood
+IT,ITA_BLSCON01,1,1,2,FS_SW,Shelterwood
+IT,ITA_BLSCON01,2,3,2,FS_SW,Shelterwood
+IT,ITA_BLSCON02,1,3,2,Qu_SW,Shelterwood
+IT,ITA_CON01,1,3,2,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_CON02,1,1,2,PinPi_CC,Clear-cut
+IT,ITA_CON02,2,3,2,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_CON03,1,3,2,PA_FS_AA_CCF,Continuous cover (selection)
+IT,ITA_CON04,1,3,2,PA_FS_AA_GSC,Group selection or target-diameter
+IT,ITA_CONBLS01,2,3,2,PA_FS_AA_CCF,Continuous cover (selection)
+IT,ITA_CONBLS02,1,3,2,PN_GSC,Group selection or target-diameter
+IT,ITA_FagSy,1,2,2,FS_cop,Coppice
+IT,ITA_FagSy,3,3,2,FS_cop,Coppice
+IT,ITA_PicAb1,1,3,2,PA_FS_AA_CCF,Continuous cover (selection)
+IT,ITA_PinNi,1,3,2,PN_GSC,Group selection or target-diameter
+IT,ITA_QueCe,1,3,2,Qu_SW,Shelterwood
+IT,ITA_QueMed,1,3,2,Qu_SW,Shelterwood
+IT,ITA_QuePu,1,3,2,Qu_SW,Shelterwood
+IT,ITA_QueSu,1,3,2,Qu_no_man,No management
+IT,ITA_BLS01,1,3,3,Qu_no_man,No management
+IT,ITA_BLS01,1,3,3,Qu_no_man,No management
+IT,ITA_BLS02,1,3,3,Qu_no_man,No management
+IT,ITA_BLS02,1,3,3,Qu_no_man,No management
+IT,ITA_BLS03,1,3,3,Qu_no_man,No management
+IT,ITA_BLS04,1,3,3,Qu_no_man,No management
+IT,ITA_BLS05,1,3,3,FS_no_man,No management
+IT,ITA_BLS07,1,3,3,FS_no_man,No management
+IT,ITA_BLS08,1,3,3,Qu_no_man,No management
+IT,ITA_BLSCON01,1,1,3,FS_no_man,No management
+IT,ITA_BLSCON01,2,3,3,FS_no_man,No management
+IT,ITA_BLSCON02,1,3,3,Qu_no_man,No management
+IT,ITA_CON01,1,3,3,PA_FS_AA_CCF,Continuous cover (selection)
+IT,ITA_CON04,1,3,3,PA_FS_AA_CCF,Continuous cover (selection)
+IT,ITA_FagSy,1,2,3,FS_no_man,No management
+IT,ITA_FagSy,3,3,3,FS_no_man,No management
+IT,ITA_QueCe,1,3,3,Qu_no_man,No management
+IT,ITA_QueMed,1,3,3,Qu_no_man,No management
+IT,ITA_QuePu,1,3,3,Qu_no_man,No management
+LT,EST_AlnGl-AlnIn,1,1,1,AlnGl_CC,Clear-cut
+LT,EST_AlnGl-BetPe,1,1,1,AlnGl_CC,Clear-cut
+LT,EST_AlnGl-PicAb,1,1,1,AlnGl_CC,Clear-cut
+LT,EST_AlnGl,1,1,1,AlnGl_CC,Clear-cut
+LT,EST_AlnIn-BetPe,1,1,1,AlnIn_CC,Clear-cut
+LT,EST_AlnIn-PicAb,1,1,1,AlnIn_CC,Clear-cut
+LT,EST_AlnIn,1,1,1,AlnIn_CC,Clear-cut
+LT,EST_BetPe-AlnGl,1,1,1,BetSp_AlnGl_SW,Shelterwood
+LT,EST_BetPe-AlnIn,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BetPe-PicAb,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BetPe-PinSy,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BetPe-PopTr,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BetPe,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BLS01,1,1,1,PopTr_BetPe_CC,Clear-cut
+LT,EST_BLS02,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BLS03,1,1,1,AlnIn_CC,Clear-cut
+LT,EST_BLS04,1,1,1,AlnSp_BetSp_CC,Clear-cut
+LT,EST_BLS05,1,1,1,BetPe_AlnSp_CC,Clear-cut
+LT,EST_BLS07,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BLS08,1,1,1,PopTr_CC,Clear-cut
+LT,EST_BLS09,1,1,1,AlnGl_CC,Clear-cut
+LT,EST_BLS10,1,1,1,QueSp_CC,Clear-cut
+LT,EST_BLSCON01,1,1,1,AlnIn_CC,Clear-cut
+LT,EST_BLSCON02,1,1,1,BetPe_AlnSp_CC,Clear-cut
+LT,EST_BLSCON03,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BLSCON05,1,1,1,BetSp_CC,Clear-cut
+LT,EST_BLSCON06,1,1,1,AlnSp_BetSp_CC,Clear-cut
+LT,EST_BLSCON08,1,1,1,AlnGl_CC,Clear-cut
+LT,EST_BLSCON09,1,1,1,PopTr_CC,Clear-cut
+LT,EST_BLSCON10,1,1,1,BetPe_AlnSp_CC,Clear-cut
+LT,EST_CON06,1,1,1,PicAb_CC,Clear-cut
+LT,EST_CON07,1,1,1,PinSy_SW,Shelterwood
+LT,EST_CONBLS02,1,1,1,PinSy_SW,Shelterwood
+LT,EST_CONBLS06,1,1,1,PicAb_BetSp_CC,Clear-cut
+LT,EST_CONBLS07,1,1,1,PinSy_SW,Shelterwood
+LT,EST_MIX01,1,1,1,BetSp_CC,Clear-cut
+LT,EST_MIX02,1,1,1,PicAb_BetSp_CC,Clear-cut
+LT,EST_MIX03,1,1,1,PinSy_BetPe_CC,Clear-cut
+LT,EST_MIX04,1,1,1,PicAb_BetSp_CC,Clear-cut
+LT,EST_MIX06,1,1,1,PicAb_BetSp_CC,Clear-cut
+LT,EST_MIX07,1,1,1,PinSy_BetPe_CC,Clear-cut
+LT,EST_MIX09,1,1,1,PinSy_BetPe_CC,Clear-cut
+LT,EST_MIX10,1,1,1,AlnSp_PinSy_CC,Clear-cut
+LT,EST_PicAb-AlnIn,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb-BetPe,1,1,1,PicAb_BetSp_CC,Clear-cut
+LT,EST_PicAb-PinSy,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb-PopTr,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb1,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb3,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb4,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb5,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PicAb6,1,1,1,PicAb_CC,Clear-cut
+LT,EST_PinSy-BetPe,1,1,1,PinSy_CC,Clear-cut
+LT,EST_PinSy-PicAb,1,1,1,PinSy_CC,Clear-cut
+LT,EST_PinSy,1,1,1,PinSy_CC,Clear-cut
+LT,EST_PopTr-AlnIn,1,1,1,PopTr_AlnIn_GSC,Group selection or target-diameter
+LT,EST_PopTr-BetPe,1,1,1,PopTr_CC,Clear-cut
+LT,EST_PopTr-PicAb,1,1,1,PopTr_CC,Clear-cut
+LT,EST_PopTr,1,1,1,PopTr_CC,Clear-cut
+LT,EST_BLS10,1,1,2,QueSp_SW,Shelterwood
+LT,EST_CON06,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_CON07,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_CONBLS02,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_CONBLS06,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_MIX06,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_MIX07,1,1,2,PinSy_SW,Shelterwood
+LT,EST_PicAb-AlnIn,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_PicAb-BetPe,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_PicAb-PinSy,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_PicAb-PopTr,1,1,2,PicAb_GSC,Group selection or target-diameter
+LT,EST_PinSy-BetPe,1,1,2,PinSy_SW,Shelterwood
+LT,EST_PinSy-PicAb,1,1,2,PinSy_SW,Shelterwood
+NL,BDEN_AlnGl,1,3,1,General_CC,Clear-cut
+NL,BDEN_BLS01,1,3,1,General_SS,Shelterwood
+NL,BDEN_BLS02,1,3,1,General_SS,Shelterwood
+NL,BDEN_BLSCON01,1,3,1,General_SS,Shelterwood
+NL,BDEN_BLSCON02,1,3,1,General_CC,Clear-cut
+NL,BDEN_CarBe,1,1,1,General_SS,Shelterwood
+NL,BDEN_CON01,1,1,1,General_CC,Clear-cut
+NL,BDEN_CON02,1,3,1,PinSy_CC,Clear-cut
+NL,BDEN_CONBLS01,1,1,1,General_CC,Clear-cut
+NL,BDEN_CONBLS01,1,1,1,General_CC,Clear-cut
+NL,BDEN_CONBLS02,1,3,1,PinSy_CC,Clear-cut
+NL,BDEN_DouFi-PicAb,1,3,1,General_CC,Clear-cut
+NL,BDEN_DouFi,1,3,1,General_CC,Clear-cut
+NL,BDEN_FagSy-PicAb,1,3,1,General_SS,Shelterwood
+NL,BDEN_FagSy-PinSy,1,3,1,General_SS,Shelterwood
+NL,BDEN_FagSy-QueRo,1,2,1,General_SS_long,Shelterwood
+NL,BDEN_FagSy,1,1,1,FagSy_SS,Shelterwood
+NL,BDEN_FagSy,1,1,1,FagSy_SS,Shelterwood
+NL,BDEN_FraEx,1,3,1,General_CC,Clear-cut
+NL,BDEN_LarKa,1,3,1,General_CC,Clear-cut
+NL,BDEN_MIX01,1,3,1,PinSy_CC,Clear-cut
+NL,BDEN_MIX02,1,1,1,General_CC,Clear-cut
+NL,BDEN_MIX02,1,1,1,General_CC,Clear-cut
+NL,BDEN_PicAb-DouFi,1,3,1,General_CC,Clear-cut
+NL,BDEN_PicAb-PinSy,1,3,1,General_CC,Clear-cut
+NL,BDEN_PicAb-QueRo,1,2,1,General_CC,Clear-cut
+NL,BDEN_PicAb1,1,1,1,General_CC,Clear-cut
+NL,BDEN_PicAb3,1,3,1,General_CC,Clear-cut
+NL,BDEN_PicAb4,1,1,1,General_CC,Clear-cut
+NL,BDEN_PicAb5,1,1,1,General_CC,Clear-cut
+NL,BDEN_PinNi,1,1,1,PinSy_CC,Clear-cut
+NL,BDEN_PinSy-FagSy,1,3,1,General_SS,Shelterwood
+NL,BDEN_PinSy-PicAb,1,3,1,General_CC,Clear-cut
+NL,BDEN_PinSy-QueRo,1,1,1,General_SS,Shelterwood
+NL,BDEN_PinSy,1,3,1,PinSy_CC,Clear-cut
+NL,BDEN_PopSp,1,1,1,General_CC_short,Clear-cut
+NL,BDEN_PopTr,1,1,1,General_CC_short,Clear-cut
+NL,BDEN_QueRo-BetSp,1,1,1,General_SS,Shelterwood
+NL,BDEN_QueRo-CarBe,1,1,1,General_SS,Shelterwood
+NL,BDEN_QueRo-FagSy,1,1,1,General_SS,Shelterwood
+NL,BDEN_QueRo-PinSy,1,1,1,General_SS,Shelterwood
+NL,BDEN_QueRo,1,2,1,QueSp_SS,Shelterwood
+NL,BDEN_QueRu,1,1,1,General_SS,Shelterwood
+NL,BDEN_SalAl,1,3,1,General_CC_short,Clear-cut
+NL,BDEN_BetPu,1,1,1,General_CC_short,Clear-cut
+NL,BDEN_BLS01,1,3,2,General_SS_long,Shelterwood
+NL,BDEN_BLSCON01,1,3,2,General_CC,Clear-cut
+NL,BDEN_CarBe,1,1,2,QueSp_cop,Coppice
+NL,BDEN_CON02,1,3,2,PinSy_SS,Shelterwood
+NL,BDEN_FagSy-PinSy,1,3,2,FagSy_SS,Shelterwood
+NL,BDEN_FraEx,1,3,2,General_SS,Shelterwood
+NL,BDEN_PinNi,1,1,2,PinSy_SS,Shelterwood
+NL,BDEN_PinSy,1,3,2,PinSy_SS,Shelterwood
+NL,BDEN_QueRo-CarBe,1,1,2,QueSp_SS,Shelterwood
+NL,BDEN_QueRo,1,2,2,QueSp_cop,Coppice
+NL,BDEN_QueRu,1,1,2,General_CC,Clear-cut
+PL,BDEN_AbiAl-FagSy,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_AbiAl-PicAb,1,3,1,AbiAl_SW,Shelterwood
+PL,BDEN_AbiAl,1,3,1,AbiAl_SW,Shelterwood
+PL,BDEN_AcePs,1,3,1,BL_SW_long,Shelterwood
+PL,BDEN_AlnGl,1,3,1,AlnSp_CC,Clear-cut
+PL,BDEN_BetPe,1,3,1,BL_CC_short,Clear-cut
+PL,BDEN_BetPu,1,1,1,BL_CC_short,Clear-cut
+PL,BDEN_BLS01,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_BLS02,1,3,1,QueSp_SW,Shelterwood
+PL,BDEN_BLSCON01,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_BLSCON02,1,3,1,QueSp_SW,Shelterwood
+PL,BDEN_CarBe,1,1,1,BL_CC,Clear-cut
+PL,BDEN_CON01,1,1,1,CON_CC,Clear-cut
+PL,BDEN_CON01,2,3,1,CON_CC,Clear-cut
+PL,BDEN_CON02,1,3,1,CON_CC,Clear-cut
+PL,BDEN_CONBLS01,1,1,1,CON_CC,Clear-cut
+PL,BDEN_CONBLS01,1,1,1,CON_CC,Clear-cut
+PL,BDEN_CONBLS01,2,3,1,FagSy_SW,Shelterwood
+PL,BDEN_CONBLS02,1,3,1,QueSp_SW,Shelterwood
+PL,BDEN_DouFi-PicAb,1,3,1,CON_CC,Clear-cut
+PL,BDEN_DouFi,1,3,1,CON_CC,Clear-cut
+PL,BDEN_FagSy-AcePs,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy-FraEx,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy-LarDe,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy-PicAb,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy-PinSy,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy-QuePe,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy-QueRo,1,2,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy,1,1,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy,1,1,1,FagSy_SW,Shelterwood
+PL,BDEN_FagSy,2,3,1,FagSy_SW,Shelterwood
+PL,BDEN_FraEx,1,3,1,BL_SW_long,Shelterwood
+PL,BDEN_LarDe,1,3,1,CON_CC,Clear-cut
+PL,BDEN_LarKa,1,3,1,CON_CC,Clear-cut
+PL,BDEN_MIX01,1,3,1,QueSp_SW,Shelterwood
+PL,BDEN_MIX02,1,1,1,QueSp_SW,Shelterwood
+PL,BDEN_MIX02,1,1,1,QueSp_SW,Shelterwood
+PL,BDEN_MIX02,2,3,1,FagSy_SW,Shelterwood
+PL,BDEN_PicAb-AbiAl-FagSy,1,1,1,General_SW,Shelterwood
+PL,BDEN_PicAb-AbiAl-FagSy,2,3,1,General_SW,Shelterwood
+PL,BDEN_PicAb-AbiAl,1,1,1,CON_CC,Clear-cut
+PL,BDEN_PicAb-AbiAl,2,3,1,CON_CC,Clear-cut
+PL,BDEN_PicAb-BetPe,1,3,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb-DouFi,1,3,1,CON_CC,Clear-cut
+PL,BDEN_PicAb-FagSy,1,1,1,FagSy_SW,Shelterwood
+PL,BDEN_PicAb-FagSy,2,3,1,FagSy_SW,Shelterwood
+PL,BDEN_PicAb-LarDe,1,3,1,CON_CC,Clear-cut
+PL,BDEN_PicAb-PinSy,1,3,1,CON_CC,Clear-cut
+PL,BDEN_PicAb-QueRo,1,2,1,QueSp_SW,Shelterwood
+PL,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb1,2,3,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb2,1,3,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb3,1,3,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb4,1,1,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb4,2,3,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb5,1,1,1,PicAb_CC,Clear-cut
+PL,BDEN_PicAb5,2,3,1,PicAb_CC,Clear-cut
+PL,BDEN_PinNi,1,1,1,PinSy_CC,Clear-cut
+PL,BDEN_PinSy-BetPe,1,3,1,PinSy_CC,Clear-cut
+PL,BDEN_PinSy-FagSy,1,3,1,FagSy_SW,Shelterwood
+PL,BDEN_PinSy-PicAb,1,3,1,CON_CC,Clear-cut
+PL,BDEN_PinSy-QueRo,1,1,1,QueSp_SW,Shelterwood
+PL,BDEN_PinSy,1,3,1,PinSy_CC,Clear-cut
+PL,BDEN_PopTr,1,1,1,BL_CC_short,Clear-cut
+PL,BDEN_QuePe-CarBe,1,2,1,QueSp_SW,Shelterwood
+PL,BDEN_QuePe-FagSy,1,2,1,QueSp_SW,Shelterwood
+PL,BDEN_QuePe,1,2,1,QueSp_SW,Shelterwood
+PL,BDEN_QueRo-CarBe,1,1,1,QueSp_SW,Shelterwood
+PL,BDEN_QueRo-FagSy,1,1,1,General_SW,Shelterwood
+PL,BDEN_QueRo-PinSy,1,1,1,QueSp_SW,Shelterwood
+PL,BDEN_QueRo,1,2,1,QueSp_SW,Shelterwood
+PL,BDEN_QueRu,1,1,1,QueSp_SW,Shelterwood
+PL,BDEN_SalAl,1,3,1,BL_CC_short,Clear-cut
+PL,CZE_BetPe,1,3,1,BL_CC_short,Clear-cut
+PL,CZE_BLS01,1,3,1,BL_CC_short,Clear-cut
+PL,CZE_BLS03,1,2,1,QueSp_SW,Shelterwood
+PL,CZE_BLS04,1,3,1,BL_SW_long,Shelterwood
+PL,CZE_BLSCON01,1,3,1,QueSp_SW,Shelterwood
+PL,CZE_BLSCON02,1,3,1,FagSy_SW,Shelterwood
+PL,CZE_CON04,1,3,1,CON_CC,Clear-cut
+PL,CZE_FagSy-PicAb,1,3,1,FagSy_SW,Shelterwood
+PL,CZE_FagSy,1,3,1,FagSy_SW,Shelterwood
+PL,CZE_MIX01,1,3,1,General_SW,Shelterwood
+PL,CZE_MIX03,1,3,1,FagSy_SW,Shelterwood
+PL,CZE_PicAb1,1,1,1,PicAb_CC,Clear-cut
+PL,CZE_PicAb1,2,3,1,PicAb_CC,Clear-cut
+PL,CZE_PicAb2,1,3,1,PicAb_CC,Clear-cut
+PL,CZE_PicAb3,1,3,1,PicAb_CC,Clear-cut
+PL,CZE_PicAb4,1,3,1,PicAb_CC,Clear-cut
+PL,CZE_PicAb5,1,3,1,PicAb_CC,Clear-cut
+PL,AUT_BLS01,1,1,1,General_SW,Shelterwood
+PL,AUT_PicAb1,2,2,1,PicAb_CC,Clear-cut
+PL,AUT_PicAb1,3,3,1,PicAb_CC,Clear-cut
+PL,BDEN_BetPe-PinSy,1,2,1,General_SW,Shelterwood
+PL,BDEN_QueRo-BetSp,1,1,1,QueSp_SW,Shelterwood
+PL,CZE_AlnGl,1,2,1,AlnSp_CC,Clear-cut
+PL,CZE_BLS02,1,3,1,BL_CC_short,Clear-cut
+PL,CZE_BLS06,1,2,1,QueSp_SW,Shelterwood
+PL,CZE_CON01,1,3,1,General_SW,Shelterwood
+PL,CZE_CON02,1,3,1,General_SW,Shelterwood
+PL,CZE_CONBLS02,1,3,1,General_SW,Shelterwood
+PL,CZE_CONBLS04,1,3,1,General_SW,Shelterwood
+PL,CZE_MIX02,1,3,1,QueSp_SW,Shelterwood
+PL,CZE_PicAb-FagSy,1,3,1,General_SW,Shelterwood
+PL,CZE_PicAb-LarDe,1,3,1,CON_CC,Clear-cut
+PL,CZE_PicAb-PinSy,1,3,1,CON_CC,Clear-cut
+PL,CZE_PicAb1,1,1,1,PicAb_CC,Clear-cut
+PL,CZE_PicAb6,1,3,1,PicAb_CC,Clear-cut
+PL,CZE_PinSy,1,3,1,PinSy_CC,Clear-cut
+PL,FRA_BLS01,1,3,1,QueSp_SW,Shelterwood
+PL,FRA_BLS04,1,3,1,QueSp_SW,Shelterwood
+PL,FRA_PicAb1,1,1,1,PicAb_CC,Clear-cut
+PL,BDEN_AbiAl-PicAb,1,3,2,PicAb_CC,Clear-cut
+PL,BDEN_CONBLS01,1,1,2,FagSy_SW,Shelterwood
+PL,BDEN_CONBLS01,1,1,2,FagSy_SW,Shelterwood
+PL,BDEN_MIX02,1,1,2,FagSy_SW,Shelterwood
+PL,BDEN_MIX02,1,1,2,FagSy_SW,Shelterwood
+PL,BDEN_PicAb-AbiAl,1,1,2,General_SW,Shelterwood
+PL,BDEN_PicAb-AbiAl,2,3,2,General_SW,Shelterwood
+PL,BDEN_PinNi,1,1,2,General_SW,Shelterwood
+PL,BDEN_PinSy-BetPe,1,3,2,General_SW,Shelterwood
+PL,BDEN_PinSy,1,3,2,General_SW,Shelterwood
+PL,BDEN_QuePe-FagSy,1,2,2,General_SW,Shelterwood
+PL,BDEN_BetPe-PinSy,1,2,2,PinSy_CC,Clear-cut
+PL,CZE_CON01,1,3,2,CON_CC,Clear-cut
+PL,CZE_CON02,1,3,2,CON_CC,Clear-cut
+PT,ITA_BLS03,1,3,1,General_SS,Shelterwood
+PT,ITA_BLS04,1,3,1,General_SS,Shelterwood
+PT,ITA_BLS05,1,3,1,General_SS,Shelterwood
+PT,ITA_BLS06,1,3,1,General_SS,Shelterwood
+PT,ITA_BLS08,1,3,1,General_SS,Shelterwood
+PT,ITA_BLSCON01,1,1,1,General_SS,Shelterwood
+PT,ITA_CasSa,1,3,1,General_SS,Shelterwood
+PT,ITA_CON02,1,1,1,PinMed_CC,Clear-cut
+PT,ITA_CON02,2,3,1,PinMed_CC,Clear-cut
+PT,ITA_CONBLS01,1,1,1,PinMed_CC,Clear-cut
+PT,ITA_CONBLS02,1,3,1,PinMed_CC,Clear-cut
+PT,ITA_FagSy,1,2,1,General_SS,Shelterwood
+PT,ITA_MIX01,1,3,1,General_SS,Shelterwood
+PT,ITA_MIX02,1,3,1,General_SS,Shelterwood
+PT,ITA_PinMed,1,3,1,PinMed_CC,Clear-cut
+PT,ITA_PinNi,1,3,1,PinMed_CC,Clear-cut
+PT,ITA_QueCe,1,3,1,General_SS,Shelterwood
+PT,ITA_QueMed,1,3,1,General_SS,Shelterwood
+PT,ITA_QuePu,1,3,1,General_SS,Shelterwood
+PT,ITA_QueSu,1,3,1,QueSu_cork,Uneven-aged (no final felling)
+PT,ESP_BLS01,1,3,1,General_SS,Shelterwood
+PT,ESP_BLS01,1,3,1,General_SS,Shelterwood
+PT,ESP_BLS03,1,3,1,General_SS,Shelterwood
+PT,ESP_BLS04,1,3,1,QueSu_cork,Uneven-aged (no final felling)
+PT,ESP_BLS05,1,2,1,General_SS,Shelterwood
+PT,ESP_BLS06,1,2,1,General_SS,Shelterwood
+PT,ESP_BLSCON01,1,3,1,General_SS,Shelterwood
+PT,ESP_BLSCON02,1,3,1,General_SS,Shelterwood
+PT,ESP_BLSCON03,1,3,1,General_SS,Shelterwood
+PT,ESP_BLSCON06,1,2,1,General_SS,Shelterwood
+PT,ESP_BLSCON07,1,3,1,General_SS,Shelterwood
+PT,ESP_BLSCON08,1,3,1,General_SS,Shelterwood
+PT,ESP_CasSa,1,3,1,QueSp_cop,Coppice
+PT,ESP_CON01,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_CON02,1,2,1,PinMed_CC,Clear-cut
+PT,ESP_CON03,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_CON04,1,2,1,PinMed_CC,Clear-cut
+PT,ESP_CON05,1,2,1,PinMed_CC,Clear-cut
+PT,ESP_CONBLS02,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_CONBLS03,1,3,1,General_SS,Shelterwood
+PT,ESP_CONBLS04,1,3,1,General_SS,Shelterwood
+PT,ESP_CONBLS06,1,2,1,General_SS,Shelterwood
+PT,ESP_CONBLS07,1,2,1,General_SS,Shelterwood
+PT,ESP_EucSp-PinMed,1,2,1,EucSp_CC,Clear-cut
+PT,ESP_EucSp,1,3,1,EucSp_CC,Clear-cut
+PT,ESP_FagSy,1,1,1,General_SS,Shelterwood
+PT,ESP_FagSy,2,2,1,General_SS,Shelterwood
+PT,ESP_FraSp,1,3,1,General_SS,Shelterwood
+PT,ESP_JunSp-QueMed,1,3,1,QueSp_cop,Coppice
+PT,ESP_JunSp,1,3,1,General_CC_short,Clear-cut
+PT,ESP_MIX01,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX02,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX03,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX04,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX05,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX06,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX07,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX08,1,3,1,General_SS,Shelterwood
+PT,ESP_MIX09,1,3,1,General_SS,Shelterwood
+PT,ESP_OleEu,1,3,1,General_SS,Shelterwood
+PT,ESP_PinMed-EucSp,1,2,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed-OleEu,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed-PinNi,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed-PinSy,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed-QueMed,1,1,1,General_SS,Shelterwood
+PT,ESP_PinMed-QueMed,1,1,1,General_SS,Shelterwood
+PT,ESP_PinMed-QueMed,2,3,1,General_SS,Shelterwood
+PT,ESP_PinMed-QueRo,1,2,1,General_SS,Shelterwood
+PT,ESP_PinMed-QueSu,1,3,1,General_SS,Shelterwood
+PT,ESP_PinMed,1,1,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed,1,1,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed,2,2,1,PinMed_CC,Clear-cut
+PT,ESP_PinMed,2,2,1,PinMed_CC,Clear-cut
+PT,ESP_PinNi-PinMed,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinNi-PinSy,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinNi-QueMed,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinNi,1,1,1,PinMed_CC,Clear-cut
+PT,ESP_PinNi,2,2,1,PinMed_CC,Clear-cut
+PT,ESP_PinRa,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinSy-PinMed,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinSy-PinNi,1,2,1,PinMed_CC,Clear-cut
+PT,ESP_PinSy-QueMed,1,3,1,PinMed_CC,Clear-cut
+PT,ESP_PinSy,1,1,1,General_CC_short,Clear-cut
+PT,ESP_PinSy,2,2,1,General_CC_short,Clear-cut
+PT,ESP_PopNi,1,3,1,General_CC_short,Clear-cut
+PT,ESP_PopX,1,1,1,General_CC_short,Clear-cut
+PT,ESP_PopX,2,3,1,General_CC_short,Clear-cut
+PT,ESP_QueMed-JunSp,1,3,1,General_SS,Shelterwood
+PT,ESP_QueMed-PinMed,1,1,1,General_SS,Shelterwood
+PT,ESP_QueMed-PinMed,2,3,1,General_SS,Shelterwood
+PT,ESP_QueMed-PinSy,1,3,1,General_SS,Shelterwood
+PT,ESP_QueMed-QueSu,1,3,1,General_SS,Shelterwood
+PT,ESP_QueMed,1,1,1,General_SS,Shelterwood
+PT,ESP_QueMed,1,1,1,General_SS,Shelterwood
+PT,ESP_QuePe,1,3,1,General_SS,Shelterwood
+PT,ESP_QuePu,1,3,1,General_SS,Shelterwood
+PT,ESP_QuePy-QueMed,1,3,1,General_SS,Shelterwood
+PT,ESP_QuePy,1,1,1,General_SS,Shelterwood
+PT,ESP_QuePy,2,2,1,General_SS,Shelterwood
+PT,ESP_QueRo,1,3,1,General_SS,Shelterwood
+PT,ESP_QueSu-QueMed,1,3,1,General_SS,Shelterwood
+PT,ESP_QueSu,1,3,1,QueSu_cork,Uneven-aged (no final felling)
+PT,ITA_BLS07,1,3,1,General_CC_long,Clear-cut
+PT,ITA_BLSCON01,2,3,1,General_SS,Shelterwood
+PT,ITA_BLSCON02,1,3,1,General_SS,Shelterwood
+PT,ITA_CON01,1,3,1,General_SS,Shelterwood
+PT,ESP_BLSCON04,1,3,1,General_SS,Shelterwood
+PT,ESP_CONBLS01,1,3,1,General_SS,Shelterwood
+PT,ESP_CONBLS05,1,3,1,General_CC_short,Clear-cut
+PT,ESP_PinSy-QuePy,1,3,1,General_SS,Shelterwood
+PT,ESP_PinSy,3,3,1,General_SS,Shelterwood
+PT,ITA_CasSa,1,3,2,QueSp_acorn,Uneven-aged (no final felling)
+PT,ITA_QueCe,1,3,2,QueSp_cop,Coppice
+PT,ITA_QueMed,1,3,2,QueSp_cop,Coppice
+PT,ITA_QuePu,1,3,2,QueSp_cop,Coppice
+PT,ITA_QueSu,1,3,2,QueSp_cop,Coppice
+PT,ESP_BLS01,1,3,2,QueSp_cop,Coppice
+PT,ESP_BLS01,1,3,2,QueSp_cop,Coppice
+PT,ESP_BLS03,1,3,2,QueSp_cop,Coppice
+PT,ESP_BLS04,1,3,2,QueSp_cop,Coppice
+PT,ESP_BLS06,1,2,2,General_CC_short,Clear-cut
+PT,ESP_BLSCON01,1,3,2,General_CC_short,Clear-cut
+PT,ESP_BLSCON02,1,3,2,General_CC_short,Clear-cut
+PT,ESP_BLSCON03,1,3,2,General_CC_short,Clear-cut
+PT,ESP_BLSCON06,1,2,2,General_CC_short,Clear-cut
+PT,ESP_BLSCON07,1,3,2,General_CC_short,Clear-cut
+PT,ESP_BLSCON08,1,3,2,General_CC_short,Clear-cut
+PT,ESP_CasSa,1,3,2,General_SS,Shelterwood
+PT,ESP_EucSp-PinMed,1,2,2,EucSp_cop,Coppice
+PT,ESP_EucSp,1,3,2,EucSp_cop,Coppice
+PT,ESP_JunSp,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX01,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX02,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX03,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX04,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX05,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX06,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX07,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX08,1,3,2,General_CC_short,Clear-cut
+PT,ESP_MIX09,1,3,2,General_CC_short,Clear-cut
+PT,ESP_OleEu,1,3,2,QueSu_cork,Uneven-aged (no final felling)
+PT,ESP_PinSy-QueMed,1,3,2,General_SS,Shelterwood
+PT,ESP_PinSy,1,1,2,General_SS,Shelterwood
+PT,ESP_PinSy,2,2,2,General_SS,Shelterwood
+PT,ESP_QueMed-QueSu,1,3,2,QueSp_cop,Coppice
+PT,ESP_QueMed,1,1,2,QueSp_cop,Coppice
+PT,ESP_QueMed,1,1,2,QueSp_cop,Coppice
+PT,ESP_QuePe,1,3,2,QueSp_cop,Coppice
+PT,ESP_QuePu,1,3,2,QueSp_cop,Coppice
+PT,ESP_QuePy-QueMed,1,3,2,QueSp_cop,Coppice
+PT,ESP_QuePy,1,1,2,QueSp_cop,Coppice
+PT,ESP_QuePy,2,2,2,QueSp_cop,Coppice
+PT,ESP_QueRo,1,3,2,QueSp_cop,Coppice
+PT,ESP_QueSu-QueMed,1,3,2,QueSp_cop,Coppice
+PT,ITA_CON01,1,3,2,General_CC_long,Clear-cut
+PT,ESP_CONBLS01,1,3,2,General_CC_long,Clear-cut
+PT,ESP_PinSy,3,3,2,General_CC_long,Clear-cut
+RO,ABCS_QueRo-CarBe,1,2,1,QueSp_SW,Shelterwood
+RO,AUT_BLS02,1,3,1,QueSp_SW,Shelterwood
+RO,AUT_BLSCON01,1,3,1,BLS_SW,Shelterwood
+RO,AUT_BLSCON02,1,3,1,FagSy_SW,Shelterwood
+RO,AUT_CON01,1,1,1,CON_SW,Shelterwood
+RO,AUT_CON01,2,2,1,PicAb_SW,Shelterwood
+RO,AUT_CON01,3,3,1,CON_SW,Shelterwood
+RO,AUT_CON02,1,3,1,AbiAl_SW,Shelterwood
+RO,AUT_CONBLS01,1,3,1,PinSy_SW,Shelterwood
+RO,AUT_CONBLS02,1,1,1,PicAb_SW,Shelterwood
+RO,AUT_CONBLS02,2,3,1,PicAb_SW,Shelterwood
+RO,AUT_FagSy-PicAb,1,3,1,FagSy_SW,Shelterwood
+RO,AUT_FagSy,1,1,1,FagSy_SW,Shelterwood
+RO,AUT_FagSy,2,3,1,FagSy_SW,Shelterwood
+RO,AUT_LarDe-PicAb,1,3,1,LarDe_SW,Shelterwood
+RO,AUT_LarDe,1,3,1,LarDe_SW,Shelterwood
+RO,AUT_MIX01,1,3,1,PicAb_SW,Shelterwood
+RO,AUT_MIX02,1,3,1,PinSy_SW,Shelterwood
+RO,AUT_MIX03,1,3,1,FagSy_SW,Shelterwood
+RO,AUT_MIX04,1,3,1,FagSy_SW,Shelterwood
+RO,AUT_MIX05,1,3,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb-AbiAl,1,3,1,PicAb_AbAl_CC,Clear-cut
+RO,AUT_PicAb-FagSy,1,3,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb-LarDe,1,2,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb-LarDe,3,3,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb-PinSy,1,3,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb1,1,1,1,PicAb_CC,Clear-cut
+RO,AUT_PicAb1,2,2,1,PicAb_CC,Clear-cut
+RO,AUT_PicAb1,3,3,1,PicAb_CC,Clear-cut
+RO,AUT_PicAb2,1,3,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb3,1,3,1,PicAb_CC,Clear-cut
+RO,AUT_PicAb4,1,1,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb4,2,3,1,PicAb_SW,Shelterwood
+RO,AUT_PicAb5,1,3,1,PicAb_AbAl_CC,Clear-cut
+RO,AUT_PinSy-PicAb,1,3,1,PinSy_SW,Shelterwood
+RO,AUT_PinSy,1,3,1,PinSy_SW,Shelterwood
+RO,BDEN_CON01,1,1,1,CON_SW,Shelterwood
+RO,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+RO,BDEN_PicAb1,1,1,1,PicAb_CC,Clear-cut
+RO,BDEN_PicAb1,2,3,1,PicAb_CC,Clear-cut
+RO,BDEN_PicAb4,1,1,1,PicAb_SW,Shelterwood
+RO,BDEN_PicAb4,2,3,1,PicAb_SW,Shelterwood
+RO,BDEN_PicAb5,1,1,1,PicAb_SW,Shelterwood
+RO,BDEN_PinSy-PicAb,1,3,1,PinSy_SW,Shelterwood
+RO,BDEN_PinSy,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_BLS01,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS01,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS02,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS02,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS03,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS03,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS04,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS04,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS05,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS05,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS06,1,3,1,RobPs_CC,Clear-cut
+RO,BGR_BLS06,1,3,1,RobPs_CC,Clear-cut
+RO,BGR_BLS07,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS07,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS08,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS08,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS09,1,3,1,FagSy_SW,Shelterwood
+RO,BGR_BLS09,1,3,1,FagSy_SW,Shelterwood
+RO,BGR_BLS10,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS10,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS11,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLS12,1,3,1,FagSy_SW,Shelterwood
+RO,BGR_BLS13,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLS14,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_BLSCON01,1,3,1,BLS_SW,Shelterwood
+RO,BGR_BLSCON02,1,3,1,FagSy_SW,Shelterwood
+RO,BGR_CarBe-FagSy,1,3,1,BLS_SW,Shelterwood
+RO,BGR_CarBe-QuePe,1,3,1,BLS_SW,Shelterwood
+RO,BGR_CarBe,1,3,1,BLS_SW,Shelterwood
+RO,BGR_CarOr,1,3,1,BLS_SW,Shelterwood
+RO,BGR_CON01,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_CON02,1,3,1,PinNi_SW,Shelterwood
+RO,BGR_CON03,1,3,1,CON_SW,Shelterwood
+RO,BGR_CON04,1,3,1,CON_SW,Shelterwood
+RO,BGR_CON05,1,3,1,PinNi_SW,Shelterwood
+RO,BGR_CON06,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_CON06,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_CON07,1,3,1,PicAb_AbAl_CC,Clear-cut
+RO,BGR_CON07,1,3,1,PicAb_AbAl_CC,Clear-cut
+RO,BGR_CON08,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_CONBLS01,1,3,1,PinNi_SW,Shelterwood
+RO,BGR_CONBLS02,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_CONBLS03,1,3,1,PicAb_SW,Shelterwood
+RO,BGR_CONBLS04,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_DouFi,1,3,1,DouFi_SW,Shelterwood
+RO,BGR_FagSy-CarBe,1,1,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy-CarBe,2,3,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy-QuePe,1,3,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy,1,1,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy,1,1,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy,2,2,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy,2,2,1,FagSy_SW,Shelterwood
+RO,BGR_FagSy,3,3,1,FagSy_SW,Shelterwood
+RO,BGR_FraEx,1,3,1,FraEx_CC,Clear-cut
+RO,BGR_FraSp,1,3,1,FraEx_CC,Clear-cut
+RO,BGR_JugRe,1,3,1,FraEx_CC,Clear-cut
+RO,BGR_MIX01,1,3,1,PinNi_SW,Shelterwood
+RO,BGR_MIX02,1,3,1,PinSy_CCF,Continuous cover (selection)
+RO,BGR_MIX03,1,3,1,PicAb_CCF,Continuous cover (selection)
+RO,BGR_MIX04,1,3,1,FagSy_SW,Shelterwood
+RO,BGR_PicAb-PinSy,1,3,1,PicAb_SW,Shelterwood
+RO,BGR_PicAb1,1,2,1,PicAb_CC,Clear-cut
+RO,BGR_PicAb1,3,3,1,PicAb_CC,Clear-cut
+RO,BGR_PicAb5,1,3,1,PicAb_SW,Shelterwood
+RO,BGR_PinNi-PinSy,1,1,1,PinNi_SW,Shelterwood
+RO,BGR_PinNi-PinSy,2,3,1,PinNi_SW,Shelterwood
+RO,BGR_PinNi,1,1,1,PinNi_SW,Shelterwood
+RO,BGR_PinNi,1,1,1,PinNi_SW,Shelterwood
+RO,BGR_PinNi,2,3,1,PinNi_SW,Shelterwood
+RO,BGR_PinSy-FagSy,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy-PicAb,1,3,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy-PinNi,1,1,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy-PinNi,2,3,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy,1,1,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy,1,1,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy,2,2,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy,2,2,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy,3,3,1,PinSy_SW,Shelterwood
+RO,BGR_PinSy,3,3,1,PinSy_SW,Shelterwood
+RO,BGR_PopTr,1,3,1,PopTr_CC,Clear-cut
+RO,BGR_PopX,1,3,1,PopSp_CC,Clear-cut
+RO,BGR_QueCe-CarBe,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QueCe-CarOr,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QueCe-QuePe,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QueCe-QuePu,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QueCe,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QueCe,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QueCe,2,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-CarBe,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-CarOr,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-FagSy,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-FagSy,2,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-QueCe,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-QueCe,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-QueCe,2,2,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe-QuePu,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe,1,1,1,QueSp_SW,Shelterwood
+RO,BGR_QuePe,2,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePu-QueCe,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePu-QuePe,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QuePu,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_QueRu,1,3,1,QueSp_SW,Shelterwood
+RO,BGR_RobPs,1,3,1,RobPs_CC,Clear-cut
+RO,BGR_TilTo,1,3,1,BLS_SW,Shelterwood
+RO,CZE_AlnGl,1,2,1,AlnSp_CC,Clear-cut
+RO,CZE_BetPe,1,3,1,AlnSp_CC,Clear-cut
+RO,CZE_BLS02,1,3,1,FraEx_CC,Clear-cut
+RO,CZE_BLS03,1,2,1,QueSp_SW,Shelterwood
+RO,CZE_BLS04,1,3,1,BLS_SW,Shelterwood
+RO,CZE_BLS05,1,3,1,FagSy_SW,Shelterwood
+RO,CZE_BLS06,1,2,1,QueSp_SW,Shelterwood
+RO,CZE_BLSCON02,1,3,1,FagSy_SW,Shelterwood
+RO,CZE_BLSCON03,1,2,1,QueSp_SW,Shelterwood
+RO,CZE_CON01,1,3,1,PicAb_AbAl_CC,Clear-cut
+RO,CZE_CON02,1,3,1,CON_SW,Shelterwood
+RO,CZE_CON03,1,3,1,PinSy_SW,Shelterwood
+RO,CZE_CON04,1,3,1,LarDe_SW,Shelterwood
+RO,CZE_CONBLS01,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_CONBLS02,1,3,1,CON_SW,Shelterwood
+RO,CZE_CONBLS03,1,2,1,PinSy_SW,Shelterwood
+RO,CZE_CONBLS04,1,3,1,LarDe_SW,Shelterwood
+RO,CZE_FagSy-PicAb,1,3,1,FagSy_SW,Shelterwood
+RO,CZE_FagSy,1,3,1,FagSy_SW,Shelterwood
+RO,CZE_MIX01,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_MIX02,1,3,1,PinSy_SW,Shelterwood
+RO,CZE_MIX03,1,3,1,FagSy_SW,Shelterwood
+RO,CZE_MIX04,1,3,1,LarDe_CCF,Continuous cover (selection)
+RO,CZE_MIX05,1,2,1,QueSp_PicAb_SW,Shelterwood
+RO,CZE_PicAb-FagSy,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_PicAb-LarDe,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_PicAb-PinSy,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_PicAb2,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_PicAb3,1,3,1,PicAb_CC,Clear-cut
+RO,CZE_PicAb4,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_PicAb5,1,3,1,PicAb_SW,Shelterwood
+RO,CZE_PicAb6,1,3,1,PicAb_CC,Clear-cut
+RO,CZE_PinSy-PicAb,1,3,1,PinSy_SW,Shelterwood
+RO,CZE_PinSy,1,3,1,PinSy_SW,Shelterwood
+RO,CZE_QuePe,1,2,1,QueSp_SW,Shelterwood
+RO,CZE_QueRo,1,2,1,QueSp_SW,Shelterwood
+RO,ABCS_BLS04,1,3,1,QueSp_SW,Shelterwood
+RO,ABCS_BLS04,1,3,1,BLS_SW,Shelterwood
+RO,ABCS_BLS05,1,3,1,QueSp_SW,Shelterwood
+RO,ABCS_BLS05,1,2,1,QueSp_SW,Shelterwood
+RO,AUT_BLSCON02,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,AUT_CON02,1,3,2,Abi_Al_CCF,Continuous cover (selection)
+RO,AUT_CONBLS01,1,3,2,AbiAl_SW,Shelterwood
+RO,AUT_CONBLS02,1,1,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_CONBLS02,2,3,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_FagSy-PicAb,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,AUT_MIX01,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_MIX03,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,AUT_MIX04,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,AUT_MIX05,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_PicAb-AbiAl,1,3,2,PicAb_SW,Shelterwood
+RO,AUT_PicAb-FagSy,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_PicAb1,1,1,2,PicAb_SW,Shelterwood
+RO,AUT_PicAb1,2,2,2,PicAb_SW,Shelterwood
+RO,AUT_PicAb1,3,3,2,PicAb_SW,Shelterwood
+RO,AUT_PicAb3,1,3,2,PicAb_SW,Shelterwood
+RO,AUT_PicAb4,1,1,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_PicAb4,2,3,2,PicAb_CCF,Continuous cover (selection)
+RO,AUT_PicAb5,1,3,2,PicAb_SW,Shelterwood
+RO,BDEN_PicAb1,1,1,2,PicAb_SW,Shelterwood
+RO,BDEN_PicAb1,1,1,2,PicAb_SW,Shelterwood
+RO,BDEN_PicAb1,2,3,2,PicAb_SW,Shelterwood
+RO,BDEN_PicAb4,1,1,2,PicAb_CCF,Continuous cover (selection)
+RO,BDEN_PicAb4,2,3,2,PicAb_CCF,Continuous cover (selection)
+RO,BGR_BLS09,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_BLS09,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_BLS12,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_BLSCON02,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_CON07,1,3,2,PicAb_SW,Shelterwood
+RO,BGR_CON07,1,3,2,PicAb_SW,Shelterwood
+RO,BGR_CONBLS01,1,3,2,PinNi_CCF,Continuous cover (selection)
+RO,BGR_CONBLS03,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,BGR_CONBLS04,1,3,2,PinSy_CCF,Continuous cover (selection)
+RO,BGR_FagSy-CarBe,1,1,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_FagSy-CarBe,2,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_FagSy-QuePe,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_MIX01,1,3,2,PinNi_CCF,Continuous cover (selection)
+RO,BGR_MIX04,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,BGR_PicAb1,1,2,2,PicAb_SW,Shelterwood
+RO,BGR_PicAb1,3,3,2,PicAb_SW,Shelterwood
+RO,BGR_PinSy-FagSy,1,3,2,PinSy_CCF,Continuous cover (selection)
+RO,CZE_BLS05,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,CZE_BLSCON02,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,CZE_CON01,1,3,2,PicAb_SW,Shelterwood
+RO,CZE_CONBLS01,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,CZE_FagSy-PicAb,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,CZE_MIX01,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,CZE_MIX02,1,3,2,PinSy_CCF,Continuous cover (selection)
+RO,CZE_MIX03,1,3,2,FagSy_CCF,Continuous cover (selection)
+RO,CZE_PicAb-FagSy,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,CZE_PicAb3,1,3,2,PicAb_SW,Shelterwood
+RO,CZE_PicAb4,1,3,2,PicAb_CCF,Continuous cover (selection)
+RO,CZE_PicAb6,1,3,2,PicAb_SW,Shelterwood
+RO,AUT_CONBLS01,1,3,3,Abi_Al_CCF,Continuous cover (selection)
+SI,ABCS_AbiAl-FagSy,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_AbiAl-PicAb,1,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,ABCS_AbiAl,1,3,1,AbiAl_GSC,Group selection or target-diameter
+SI,ABCS_BLS01,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_BLS02,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_BLS03,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLS04,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLS05,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLS06,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_BLS07,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLS09,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLS10,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_BLS11,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLSCON01,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_BLSCON02,1,1,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_BLSCON02,2,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_CarBe-FagSy,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_CarBe,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_CON01,1,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,ABCS_CON02,1,1,1,PinSy_GSC<1000m,Group selection or target-diameter
+SI,ABCS_CON02,2,3,1,PinSy_GSC<1000m,Group selection or target-diameter
+SI,ABCS_CON03,1,3,1,AbiAl_GSC,Group selection or target-diameter
+SI,ABCS_CONBLS02,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_CONBLS03,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_CONBLS04,1,3,1,AbiAl_GSC,Group selection or target-diameter
+SI,ABCS_FagSy-AbiAl,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy-AcePs,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy-CarBe,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy-PicAb,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy-QuePe,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy,1,1,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy,1,1,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy,2,2,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_FagSy,3,3,1,FagSy_GSC,Group selection or target-diameter
+SI,ABCS_MIX01,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_MIX02,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_MIX03,1,3,1,Fagus_GSC,Group selection or target-diameter
+SI,ABCS_MIX04,1,3,1,Fagus_GSC,Group selection or target-diameter
+SI,ABCS_OstCa,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_PicAb-AbiAl-FagSy,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_PicAb-AbiAl,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_PicAb-FagSy,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_PicAb1,1,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,ABCS_PicAb4,1,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,ABCS_PinNi,1,1,1,PinSy_GSC<1000m,Group selection or target-diameter
+SI,ABCS_PinNi,2,3,1,PinSy_GSC<1000m,Group selection or target-diameter
+SI,ABCS_PinSy,1,3,1,PinSy_GSC<1000m,Group selection or target-diameter
+SI,ABCS_QueCe,1,1,1,QueSp_SW,Shelterwood
+SI,ABCS_QuePe-FagSy,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_QuePe,1,1,1,QueSp_SW,Shelterwood
+SI,ABCS_QuePu,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_QueRo,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_RobPs,1,2,1,General_GSC,Group selection or target-diameter
+SI,AUT_BLS01,1,1,1,General_GSC,Group selection or target-diameter
+SI,AUT_BLS01,2,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_BLS02,1,3,1,QueSp_SW,Shelterwood
+SI,AUT_BLSCON02,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,AUT_CON01,2,2,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_CON01,3,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_CON02,1,3,1,AbiAl_GSC,Group selection or target-diameter
+SI,AUT_CONBLS01,1,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_CONBLS02,2,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_FagSy-PicAb,1,3,1,FagSy_GSC,Group selection or target-diameter
+SI,AUT_FagSy,2,3,1,FagSy_GSC,Group selection or target-diameter
+SI,AUT_LarDe-PicAb,1,3,1,LarDe_GSC,Group selection or target-diameter
+SI,AUT_MIX03,1,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_MIX04,1,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_MIX05,1,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_PicAb-FagSy,1,3,1,General_GSC,Group selection or target-diameter
+SI,AUT_PicAb1,1,1,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_PicAb1,2,2,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_PicAb1,3,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_PicAb2,1,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_PicAb3,1,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,AUT_PicAb4,2,3,1,PicAb_GSC>1000m,Group selection or target-diameter
+SI,ITA_BLS01,1,3,1,QueSp_SW,Shelterwood
+SI,ITA_BLS02,1,3,1,QueSp_SW,Shelterwood
+SI,ITA_BLSCON01,1,1,1,QueSp_SW,Shelterwood
+SI,ITA_CONBLS02,1,3,1,QueSp_SW,Shelterwood
+SI,ABCS_FraSp,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_QueCe,2,3,1,QueSp_SW,Shelterwood
+SI,AUT_LarDe,1,3,1,LarDe_GSC,Group selection or target-diameter
+SI,ITA_BLS07,1,3,1,General_GSC,Group selection or target-diameter
+SI,ITA_MIX01,1,3,1,General_GSC,Group selection or target-diameter
+SI,ABCS_AbiAl-PicAb,1,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,ABCS_AbiAl,1,3,2,AbiAl_CCF,Continuous cover (selection)
+SI,ABCS_BLS10,1,3,2,FagSy_CCF,Continuous cover (selection)
+SI,ABCS_BLSCON01,1,3,2,General_GSC,Group selection or target-diameter
+SI,ABCS_CarBe-FagSy,1,3,2,FagSy_CCF,Continuous cover (selection)
+SI,ABCS_CON01,1,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,ABCS_CON02,1,1,2,PinSy_GSC>1000m,Group selection or target-diameter
+SI,ABCS_CON02,2,3,2,PinSy_GSC>1000m,Group selection or target-diameter
+SI,ABCS_CON03,1,3,2,AbiAl_CCF,Continuous cover (selection)
+SI,ABCS_FagSy,1,1,2,FagSy_CCF,Continuous cover (selection)
+SI,ABCS_FagSy,1,1,2,FagSy_CCF,Continuous cover (selection)
+SI,ABCS_FagSy,2,2,2,FagSy_CCF,Continuous cover (selection)
+SI,ABCS_FagSy,3,3,2,FagSy_CCF,Continuous cover (selection)
+SI,ABCS_MIX02,1,3,2,General_GSC,Group selection or target-diameter
+SI,ABCS_PicAb-AbiAl-FagSy,1,3,2,AbiAl_CCF,Continuous cover (selection)
+SI,ABCS_PicAb-AbiAl,1,3,2,AbiAl_CCF,Continuous cover (selection)
+SI,ABCS_PicAb1,1,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,ABCS_PicAb4,1,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,ABCS_PinNi,1,1,2,PinSy_GSC>1000m,Group selection or target-diameter
+SI,ABCS_PinNi,2,3,2,PinSy_GSC>1000m,Group selection or target-diameter
+SI,ABCS_PinSy,1,3,2,PinSy_GSC>1000m,Group selection or target-diameter
+SI,AUT_BLSCON02,1,3,2,FagSy_CCF,Continuous cover (selection)
+SI,AUT_CON01,2,2,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,AUT_FagSy,2,3,2,FagSy_CCF,Continuous cover (selection)
+SI,AUT_PicAb1,1,1,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,AUT_PicAb1,2,2,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,AUT_PicAb1,3,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,AUT_PicAb2,1,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,AUT_PicAb3,1,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,AUT_PicAb4,2,3,2,PicAb_GSC<1000m,Group selection or target-diameter
+SI,ITA_CONBLS02,1,3,2,PinSy_GSC<1000m,Group selection or target-diameter
+SK,AUT_BLS01,1,1,1,GeneraL_BLS_GSC,Group selection or target-diameter
+SK,AUT_BLS01,2,3,1,GeneraL_BLS_GSC,Group selection or target-diameter
+SK,AUT_BLS02,1,3,1,QueSp_SW,Shelterwood
+SK,AUT_BLSCON01,1,3,1,GeneraL_BLS_GSC,Group selection or target-diameter
+SK,AUT_BLSCON02,1,3,1,GeneraL_BLS_GSC,Group selection or target-diameter
+SK,AUT_CON01,1,1,1,General_GSC,Group selection or target-diameter
+SK,AUT_CON01,2,2,1,General_GSC,Group selection or target-diameter
+SK,AUT_CON01,3,3,1,General_GSC,Group selection or target-diameter
+SK,AUT_CON02,1,3,1,AbiAl_SSW,Strip shelterwood
+SK,AUT_CONBLS01,1,3,1,General_GSC,Group selection or target-diameter
+SK,AUT_CONBLS02,1,1,1,General_BLS_GSC,Group selection or target-diameter
+SK,AUT_CONBLS02,2,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,AUT_FagSy-PicAb,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,AUT_FagSy,1,1,1,FagSy_TDH_SW,Shelterwood
+SK,AUT_FagSy,2,3,1,FagSy_TDH_SW,Shelterwood
+SK,AUT_LarDe-PicAb,1,3,1,LarDe_SSW,Strip shelterwood
+SK,AUT_LarDe,1,3,1,LarDe_SSW,Strip shelterwood
+SK,AUT_MIX01,1,3,1,General_GSC,Group selection or target-diameter
+SK,AUT_MIX02,1,3,1,QueSp_SW,Shelterwood
+SK,AUT_MIX03,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,AUT_MIX04,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,AUT_MIX05,1,3,1,General_GSC,Group selection or target-diameter
+SK,AUT_PicAb-AbiAl,1,3,1,General_GSC,Group selection or target-diameter
+SK,AUT_PicAb-FagSy,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,AUT_PicAb-LarDe,1,2,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb-LarDe,3,3,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb-PinSy,1,3,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb2,1,3,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb3,1,3,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb4,1,1,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb4,2,3,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb5,1,3,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PinSy-PicAb,1,3,1,PinSy_GSC,Group selection or target-diameter
+SK,AUT_PinSy,1,3,1,PinSy_CC,Clear-cut
+SK,BDEN_FagSy,1,1,1,FagSy_TDH_SW,Shelterwood
+SK,BDEN_FagSy,2,3,1,FagSy_TDH_SW,Shelterwood
+SK,BDEN_MIX02,1,1,1,General_BLS_GSC,Group selection or target-diameter
+SK,BDEN_MIX02,2,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BDEN_PicAb-PinSy,1,3,1,PicAb_SSW,Strip shelterwood
+SK,BDEN_PicAb1,1,1,1,PicAb_SSW,Strip shelterwood
+SK,BDEN_PicAb1,2,3,1,PicAb_SSW,Strip shelterwood
+SK,BGR_BLS07,1,3,1,QueSp_SW,Shelterwood
+SK,BGR_BLS09,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_BLS12,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_BLSCON02,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_CarBe-FagSy,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_CarBe,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_CONBLS03,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_CONBLS04,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_FagSy-CarBe,1,1,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_FagSy-CarBe,2,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_FagSy,1,1,1,FagSy_TDH_SW,Shelterwood
+SK,BGR_FagSy,2,2,1,FagSy_TDH_SW,Shelterwood
+SK,BGR_MIX02,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_MIX03,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_MIX04,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_PinSy,2,2,1,PinSy_CC,Clear-cut
+SK,CZE_AlnGl,1,2,1,General_CC,Clear-cut
+SK,CZE_BetPe,1,3,1,General_CC,Clear-cut
+SK,CZE_BLS01,1,3,1,General_CC,Clear-cut
+SK,CZE_BLS02,1,3,1,General_CC,Clear-cut
+SK,CZE_BLS03,1,2,1,QueSp_SW,Shelterwood
+SK,CZE_BLS04,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_BLS05,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_BLS06,1,2,1,QueSp_SW,Shelterwood
+SK,CZE_BLSCON02,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_BLSCON03,1,2,1,QueSp_SW,Shelterwood
+SK,CZE_CON01,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_CON02,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_CON03,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_CON04,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_CONBLS01,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_CONBLS02,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_CONBLS03,1,2,1,PinSy_GSC,Group selection or target-diameter
+SK,CZE_CONBLS04,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_FagSy-PicAb,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_FagSy,1,3,1,FagSy_GSC,Group selection or target-diameter
+SK,CZE_MIX01,1,3,1,General_GSC,Group selection or target-diameter
+SK,CZE_MIX02,1,3,1,General_GSC,Group selection or target-diameter
+SK,CZE_MIX03,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_MIX04,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_MIX05,1,2,1,General_GSC,Group selection or target-diameter
+SK,CZE_PicAb-FagSy,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,CZE_PicAb-LarDe,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb-PinSy,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb1,1,1,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb1,1,1,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb1,2,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb2,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb3,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb4,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb5,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb6,1,3,1,PicAb_SSW,Strip shelterwood
+SK,CZE_PinSy-PicAb,1,3,1,PinSy_GSC,Group selection or target-diameter
+SK,CZE_PinSy,1,3,1,PinSy_GSC,Group selection or target-diameter
+SK,CZE_QuePe,1,2,1,QueSp_SW,Shelterwood
+SK,CZE_QueRo,1,2,1,QueSp_SW,Shelterwood
+SK,AUT_PicAb1,1,1,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb1,2,2,1,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb1,3,3,1,PicAb_SSW,Strip shelterwood
+SK,BDEN_BLS02,1,3,1,General_GSC,Group selection or target-diameter
+SK,BDEN_FraEx,1,3,1,General_CC,Clear-cut
+SK,BGR_BLS11,1,3,1,General_BLS_GSC,Group selection or target-diameter
+SK,BGR_CON01,1,3,1,PinSy_GSC,Group selection or target-diameter
+SK,CZE_BLSCON01,1,3,1,General_GSC,Group selection or target-diameter
+SK,AUT_CON01,1,1,2,PinSy_CC,Clear-cut
+SK,AUT_CON01,2,2,2,PicAb_SSW,Strip shelterwood
+SK,AUT_CON01,3,3,2,PicAb_SSW,Strip shelterwood
+SK,AUT_CON02,1,3,2,General_GSC,Group selection or target-diameter
+SK,AUT_FagSy,1,1,2,FagSy_GSC,Group selection or target-diameter
+SK,AUT_FagSy,2,3,2,FagSy_GSC,Group selection or target-diameter
+SK,AUT_MIX02,1,3,2,General_GSC,Group selection or target-diameter
+SK,AUT_MIX04,1,3,2,AbiAl_SSW,Strip shelterwood
+SK,AUT_MIX05,1,3,2,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb-AbiAl,1,3,2,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb-FagSy,1,3,2,PicAb_SSW,Strip shelterwood
+SK,AUT_PicAb2,1,3,2,PicAb_CC,Clear-cut
+SK,AUT_PicAb3,1,3,2,PicAb_CC,Clear-cut
+SK,AUT_PicAb4,1,1,2,PicAb_CC,Clear-cut
+SK,AUT_PicAb4,2,3,2,PicAb_CC,Clear-cut
+SK,AUT_PicAb5,1,3,2,PicAb_CC,Clear-cut
+SK,BDEN_FagSy,1,1,2,FagSy_GSC,Group selection or target-diameter
+SK,BDEN_FagSy,2,3,2,FagSy_GSC,Group selection or target-diameter
+SK,BDEN_PicAb1,1,1,2,PicAb_CC,Clear-cut
+SK,BDEN_PicAb1,2,3,2,PicAb_CC,Clear-cut
+SK,BGR_CarBe,1,3,2,General_CC,Clear-cut
+SK,BGR_FagSy,1,1,2,FagSy_GSC,Group selection or target-diameter
+SK,BGR_FagSy,2,2,2,FagSy_GSC,Group selection or target-diameter
+SK,BGR_PinSy,2,2,2,PinSY_GSC,Group selection or target-diameter
+SK,CZE_BLS04,1,3,2,General_CC,Clear-cut
+SK,CZE_CONBLS04,1,3,2,General_CC,Clear-cut
+SK,CZE_FagSy,1,3,2,FagSy_TDH_SW,Shelterwood
+SK,CZE_PicAb-FagSy,1,3,2,PicAb_SSW,Strip shelterwood
+SK,CZE_PicAb1,1,1,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb1,1,1,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb1,2,3,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb2,1,3,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb3,1,3,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb4,1,3,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb5,1,3,2,PicAb_CC,Clear-cut
+SK,CZE_PicAb6,1,3,2,PicAb_CC,Clear-cut
+SK,CZE_PinSy-PicAb,1,3,2,PicAb_SSW,Strip shelterwood
+SK,CZE_PinSy,1,3,2,PinSy_CC,Clear-cut
+SK,AUT_PicAb1,1,1,2,PicAb_CC,Clear-cut
+SK,AUT_PicAb1,2,2,2,PicAb_CC,Clear-cut
+SK,AUT_PicAb1,3,3,2,PicAb_CC,Clear-cut
+SK,BGR_CON01,1,3,2,PinSy_CC,Clear-cut
+FI,FIN_BetPe-BetPu,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPe-PicAb,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPe-PinSy,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPe,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPe,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPu-PicAb,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPu-PicAb,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPu-PinSy,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPu-PinSy,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPu,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BetPu,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLS01,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLS02,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLS03,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLSCON01,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLSCON02,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLSCON02,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLSCON03,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLSCON03,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_BLSCON04,1,1,1,Poptr_CC,Clear-cut
+FI,FIN_BLSCON05,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_CON01,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CON01,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CON02,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CON02,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CON03,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CON03,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CON04,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_CON05,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_CONBLS01,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_CONBLS01,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_CONBLS02,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS02,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS03,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS03,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS04,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS04,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS05,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_CONBLS05,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_MIX01,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_MIX01,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_MIX02,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_MIX03,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_MIX04,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_MIX04,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_MIX05,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_MIX05,1,1,1,Betsp_CC_south,Clear-cut
+FI,FIN_PicAb-BetPe,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb-BetPe,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb-BetPu,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb-BetPu,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb-PinSy,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb-PinSy,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb1,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb1,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb3,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb3,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb4,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb4,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb5,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb5,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PicAb6,1,1,1,PicAb_CC_south,Clear-cut
+FI,FIN_PinSy-BetPe,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy-BetPe,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy-BetPu,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy-BetPu,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy-PicAb,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy-PicAb,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_PinSy,1,1,1,PinSy_CC_south,Clear-cut
+FI,FIN_BetPe-BetPu,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPe-PicAb,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPe-PinSy,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPe,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPe,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPu-PicAb,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPu-PicAb,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPu-PinSy,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPu-PinSy,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPu,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BetPu,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLS01,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLS02,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLS03,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLSCON01,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLSCON02,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLSCON02,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLSCON03,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLSCON03,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_BLSCON05,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_CON01,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CON01,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CON02,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CON02,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CON03,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CON03,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CON04,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_CON05,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_CONBLS01,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_CONBLS01,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_CONBLS02,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS02,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS03,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS03,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS04,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS04,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS05,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_CONBLS05,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_MIX01,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_MIX01,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_MIX02,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_MIX03,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_MIX04,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_MIX04,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_MIX05,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_MIX05,1,1,2,Betsp_CC_north,Clear-cut
+FI,FIN_PicAb-BetPe,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb-BetPe,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb-BetPu,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb-BetPu,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb-PinSy,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb-PinSy,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb1,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb1,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb3,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb3,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb4,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb4,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb5,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb5,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PicAb6,1,1,2,Picab_CC_north,Clear-cut
+FI,FIN_PinSy-BetPe,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy-BetPe,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy-BetPu,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy-BetPu,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy-PicAb,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy-PicAb,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy,1,1,2,PinSy_CC_north,Clear-cut
+FI,FIN_PinSy,1,1,2,PinSy_CC_north,Clear-cut
+SE,SWE_AlnGl,1,1,1,AlnSp_CC,Clear-cut
+SE,SWE_BetPu,1,1,1,BetSp_CC,Clear-cut
+SE,SWE_BetSp-BetPu,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BetSp-PicAb,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BetSp-PicAb,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BetSp,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BetSp,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BLS02,1,1,1,QueSp_SW,Shelterwood
+SE,SWE_BLS03,1,3,1,BetSp_CC,Clear-cut
+SE,SWE_BLS04,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BLS05,1,1,1,AlnSp_CC,Clear-cut
+SE,SWE_BLS06,1,1,1,AlnSp_CC,Clear-cut
+SE,SWE_BLS07,1,2,1,AlnSp_CC,Clear-cut
+SE,SWE_BLSCON01,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BLSCON02,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BLSCON02,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BLSCON03,1,1,1,PopTr_CC,Clear-cut
+SE,SWE_CON01,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_CON01,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_CON02,1,1,1,PicAb_CC_High,Clear-cut
+SE,SWE_CON03,1,3,1,PinCo_CC,Clear-cut
+SE,SWE_CONBLS01,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_CONBLS01,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_CONBLS02,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_CONBLS02,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_CONBLS03,1,3,1,PicAb_CC_High,Clear-cut
+SE,SWE_CONBLS04,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_CONBLS04,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_FagSy,1,1,1,FagSy_SW,Shelterwood
+SE,SWE_MIX01,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_MIX01,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_MIX02,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_MIX03,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_MIX03,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_MIX04,1,3,1,PicAb_CC_High,Clear-cut
+SE,SWE_MIX05,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_MIX05,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_PicAb-BetSp,1,3,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb-PinSy,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb-PinSy,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb1,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb1,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb3,1,3,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb4,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb4,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb5,1,2,1,PicAb_CC_High,Clear-cut
+SE,SWE_PicAb5,1,1,1,PicAb_CC_High,Clear-cut
+SE,SWE_PinCo,1,2,1,PinCo_CC,Clear-cut
+SE,SWE_PinCo,1,2,1,PinCo_CC,Clear-cut
+SE,SWE_PinSy-BetSp,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_PinSy-BetSp,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_PinSy-PicAb,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_PinSy-PicAb,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_PinSy,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_PinSy,1,2,1,PynSy_CC_High,Clear-cut
+SE,SWE_PopTr,1,1,1,PopTr_CC,Clear-cut
+SE,SWE_QueSp,1,1,1,QueSp_SW,Shelterwood
+SE,SWE_BetSp-PinSy,1,2,1,BetSp_CC,Clear-cut
+SE,SWE_BLS01,1,2,1,PopTr_CC,Clear-cut
+SE,SWE_PicAb6,1,2,1,PicAb_CC_high,Clear-cut
+SE,SWE_CON01,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_CON01,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_CON02,1,1,2,PicAb_CC_Low,Clear-cut
+SE,SWE_CONBLS01,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_CONBLS01,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_CONBLS02,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_CONBLS02,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_CONBLS03,1,3,2,PicAb_CC_Low,Clear-cut
+SE,SWE_CONBLS04,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_CONBLS04,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_MIX01,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_MIX01,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_MIX02,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_MIX03,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_MIX03,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_MIX04,1,3,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb-BetSp,1,3,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb-PinSy,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb-PinSy,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb1,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb1,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb3,1,3,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb4,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb4,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb5,1,2,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PicAb5,1,1,2,PicAb_CC_Low,Clear-cut
+SE,SWE_PinSy-BetSp,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_PinSy-BetSp,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_PinSy-PicAb,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_PinSy-PicAb,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_PinSy,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_PinSy,1,2,2,PynSy_CC_Low,Clear-cut
+SE,SWE_BetSp-PinSy,1,2,2,General_CC_High,Clear-cut
+SE,SWE_PicAb6,1,2,2,PicAb_CC_Low,Clear-cut

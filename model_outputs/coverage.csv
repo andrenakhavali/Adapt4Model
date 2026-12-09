@@ -1,0 +1,23 @@
+model,country,am_plots,bau_regimes,am_runs_with_two_elevation_variants,variant_choice,status,compared_plots,forest_types,pairs
+PICUS,AT,182,BAU_Mgt_1;BAU_Mgt_2,696,"by elevation, threshold 800 m fitted (agreement 97.9%)",compared,182,8,7
+PICUS,BE,35,BAU_Mgt_1;BAU_Mgt_2,0,not needed (one variant per plot),compared,35,4,8
+PICUS,BG,44,BAU_Mgt_1;BAU_Mgt_2,336,"by elevation, 800 m (AM zone limit; threshold not identifiable from the data)",compared,44,13,8
+PICUS,CZ,282,BAU_Mgt_1;BAU_Mgt_2;BAU_Mgt_3,3520,"by elevation, threshold 800 m fitted (agreement 98.4%)",compared,282,24,12
+PICUS,DE,1048,BAU_Mgt_1;BAU_Mgt_2;BAU_Mgt_3,16768,"by elevation, 800 m (AM zone limit; threshold not identifiable from the data)",compared,1048,30,12
+PICUS,DK,11,BAU_Mgt_1,0,not needed (one variant per plot),compared,11,2,4
+PICUS,FR,923,BAU_Mgt_1;BAU_Mgt_2,1580,"by elevation, threshold 1775 m fitted (agreement 99.1%)",compared,923,46,8
+PICUS,IT,227,BAU_Mgt_1;BAU_Mgt_2;BAU_Mgt_3,1976,"by elevation, threshold 800 m fitted (agreement 100.0%)",compared,227,7,12
+PICUS,LT,23,BAU_Mgt_1;BAU_Mgt_2,0,not needed (one variant per plot),compared,23,14,8
+PICUS,NL,33,BAU_Mgt_1;BAU_Mgt_2,0,not needed (one variant per plot),compared,33,5,8
+PICUS,PL,782,BAU_Mgt_1;BAU_Mgt_2,12512,"by elevation, 800 m (AM zone limit; threshold not identifiable from the data)",compared,782,22,8
+PICUS,RO,110,BAU_Mgt_1;BAU_Mgt_2,1456,"by elevation, threshold 1450 m fitted (agreement 89.5%)",compared,110,20,8
+PICUS,SI,75,BAU_Mgt_1;BAU_Mgt_2,380,"by elevation, 800 m (AM zone limit; threshold not identifiable from the data)",compared,75,4,8
+PICUS,SK,196,BAU_Mgt_1;BAU_Mgt_2,3136,"by elevation, 800 m (AM zone limit; threshold not identifiable from the data)",compared,196,18,8
+3D-CMCC-FEM,BG,32,BAU_Mgt1;BAU_Mgt2,0,not needed (one variant per plot),compared,32,10,41
+3D-CMCC-FEM,ES,334,BAU_Mgt1;BAU_Mgt2;BAU_Mgt3,0,not needed (one variant per plot),compared,184,10,24
+3D-CMCC-FEM,IT,898,BAU_Mgt1;BAU_Mgt2;BAU_Mgt3,0,not needed (one variant per plot),compared,893,12,80
+3D-CMCC-FEM,PT,6,BAU_Mgt1;BAU_Mgt2,0,not needed (one variant per plot),compared,6,1,12
+3D-CMCC-FEM,SI,117,BAU_Mgt1;BAU_Mgt2,0,not needed (one variant per plot),compared,117,10,54
+PREBAS,FI,3266,BAU,,not applicable (one run per AM),compared,3266,42,4
+PREBAS,NO,215,BAU,,not applicable (one run per AM),compared,215,10,4
+PREBAS,SE,3939,BAU,,not applicable (one run per AM),compared,3939,38,4
